@@ -13,6 +13,10 @@ except ImportError:  # pragma: no cover
 import faiss  # noqa: E402
 import numpy as np
 
+# Single-query exact search over <40k vectors takes a few ms on one thread; using one thread avoids running
+# faiss's bundled OpenMP runtime in parallel next to torch's (observed intermittent segfaults on macOS).
+faiss.omp_set_num_threads(1)
+
 from .chunking import Chunk, read_chunks_jsonl
 
 
@@ -30,8 +34,9 @@ def build_index(vectors: np.ndarray) -> faiss.Index:
 @dataclass
 class SearchHit:
     chunk: Chunk
-    score: float     # cosine similarity in [-1, 1]
+    score: float     # cosine similarity in [-1, 1] (BM25 score when score_type == "bm25")
     rank: int        # 1-based
+    score_type: str = "cosine"
 
 
 class ChunkIndex:
@@ -46,6 +51,7 @@ class ChunkIndex:
         for i, c in enumerate(self.chunks):
             self._by_doc.setdefault(c.doc_id, []).append(i)
         self._by_doc = {k: np.array(v, dtype=np.int64) for k, v in self._by_doc.items()}
+        self._row_of = {c.chunk_id: i for i, c in enumerate(self.chunks)}
 
     @property
     def dim(self) -> int:
@@ -53,6 +59,19 @@ class ChunkIndex:
 
     def doc_ids(self) -> list[str]:
         return sorted(self._by_doc)
+
+    def rows_for(self, doc_ids: Sequence[str] | None) -> np.ndarray | None:
+        if not doc_ids:
+            return None
+        rows = [self._by_doc[d] for d in doc_ids if d in self._by_doc]
+        return np.concatenate(rows) if rows else np.array([], dtype=np.int64)
+
+    def cosine(self, query_vec: np.ndarray, row: int) -> float:
+        return float(self.index.reconstruct(int(row)) @ query_vec.reshape(-1))
+
+    def search_rows(self, query_vec: np.ndarray, k: int, doc_ids: Sequence[str] | None = None) -> list[tuple[int, float]]:
+        """Like search() but returns (row, cosine) pairs."""
+        return [(self._row_of[h.chunk.chunk_id], h.score) for h in self.search(query_vec, k, doc_ids)]
 
     def search(self, query_vec: np.ndarray, k: int, doc_ids: Sequence[str] | None = None) -> list[SearchHit]:
         q = np.ascontiguousarray(query_vec.reshape(1, -1), dtype=np.float32)

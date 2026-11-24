@@ -13,10 +13,12 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 from bankrag.benchmark import RELEVANCE_PATH, load_questions  # noqa: E402
-from bankrag.config import EMBEDDING_MODELS, RESULTS_DIR, TOP_KS  # noqa: E402
+from bankrag.config import CACHE_DIR, EMBEDDING_MODELS, RESULTS_DIR, TOP_KS  # noqa: E402
+from bankrag.embeddings import embed_query  # noqa: E402
 from bankrag.metrics import first_relevant_rank, group_coverage_at_k, latency_summary  # noqa: E402
 from bankrag.retrieval import Retriever, available_chunk_sets  # noqa: E402
 
@@ -27,12 +29,13 @@ LATENCY_REPEATS = 3
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--filters", nargs="+", default=["on", "off"], choices=["on", "off"])
+    ap.add_argument("--modes", nargs="+", default=["dense", "bm25", "hybrid"], choices=["dense", "bm25", "hybrid"])
     args = ap.parse_args()
     qs = [q for q in load_questions() if q["answerable"]]
     rel = json.loads(RELEVANCE_PATH.read_text())
     out_dir = RESULTS_DIR / "retrieval"
     out_dir.mkdir(parents=True, exist_ok=True)
-    rows = []
+    rows, sanity = [], []
     for mk, size in available_chunk_sets():
         name = f"{mk}_c{size}"
         if name not in rel:
@@ -40,12 +43,24 @@ def main():
             continue
         retr = Retriever.from_disk(EMBEDDING_MODELS.get(mk, mk), size)
         retr.retrieve("warm-up query about net interest income", k=MAX_K)  # exclude one-off warm-up cost
-        for filt in args.filters:
+        # Sanity check: FAISS top-10 must equal an exact NumPy cosine ranking (guards the macOS OpenMP workaround).
+        vecs = np.load(CACHE_DIR / name / "embeddings.npy")
+        for q in qs[:5]:
+            qv = embed_query(retr.model, q["question"])[0]
+            expect = [retr.index.chunks[i].chunk_id for i in np.argsort(-(vecs @ qv))[:MAX_K]]
+            got = [h.chunk.chunk_id for h in retr.index.search(qv, MAX_K)]
+            if got != expect:
+                raise SystemExit(f"FAISS/NumPy mismatch for {name} {q['id']}: {got[:3]} vs {expect[:3]}")
+        sanity.append(name)
+        del vecs
+        for filt, mode in [(f, m) for f in args.filters for m in args.modes]:
             use = filt == "on"
+            if mode == "bm25" and mk != "minilm":
+                continue  # BM25 does not depend on the embedding model; chunk sets are identical in practice
             for q in qs:
                 lat_e, lat_s = [], []
                 for _ in range(LATENCY_REPEATS):
-                    res = retr.retrieve(q["question"], k=MAX_K, use_filters=use)
+                    res = retr.retrieve(q["question"], k=MAX_K, use_filters=use, mode=mode)
                     lat_e.append(res.embed_ms)
                     lat_s.append(res.search_ms)
                 ranked = [h.chunk.chunk_id for h in res.hits]
@@ -58,7 +73,8 @@ def main():
                     fp = first_relevant_rank(ranked, r_pass, k)
                     fg = first_relevant_rank(ranked, r_page, k)
                     rows.append({
-                        "chunk_set": name, "model": mk, "chunk_size": size, "filters": filt, "qid": q["id"],
+                        "chunk_set": name, "model": mk if mode != "bm25" else "bm25", "chunk_size": size, "filters": filt,
+                        "mode": mode, "qid": q["id"],
                         "question_type": q["question_type"], "k": k,
                         "n_relevant_passage": len(r_pass), "n_relevant_page": len(r_page),
                         "hit_passage": int(fp is not None), "rr_passage": 0.0 if fp is None else 1.0 / fp,
@@ -69,14 +85,15 @@ def main():
                         "embed_ms": statistics.median(lat_e), "search_ms": statistics.median(lat_s),
                         "latency_ms": statistics.median(lat_e) + statistics.median(lat_s),
                     })
-            print(f"done {name} filters={filt}", flush=True)
+            print(f"done {name} filters={filt} mode={mode}", flush=True)
     df = pd.DataFrame(rows)
     df.to_csv(out_dir / "per_question.csv", index=False)
     summ = []
-    for (cs, mk, size, filt, k), g in df.groupby(["chunk_set", "model", "chunk_size", "filters", "k"]):
+    for (cs, mk, size, filt, mode, k), g in df.groupby(["chunk_set", "model", "chunk_size", "filters", "mode", "k"]):
         lat = latency_summary(g["latency_ms"].tolist())
         summ.append({
-            "chunk_set": cs, "model": mk, "chunk_size": size, "filters": filt, "k": k, "n_questions": len(g),
+            "chunk_set": cs, "model": mk, "chunk_size": size, "filters": filt, "mode": mode, "k": k,
+            "n_questions": len(g),
             "hit_rate_passage": round(g["hit_passage"].mean(), 4), "mrr_passage": round(g["rr_passage"].mean(), 4),
             "hit_rate_page": round(g["hit_page"].mean(), 4), "mrr_page": round(g["rr_page"].mean(), 4),
             "doc_coverage": round(g["doc_coverage"].mean(), 4),
@@ -87,7 +104,7 @@ def main():
     sdf = pd.DataFrame(summ)
     sdf.to_csv(out_dir / "summary.csv", index=False)
     (out_dir / "summary.json").write_text(json.dumps({"generated": time.strftime("%Y-%m-%d %H:%M:%S"),
-                                                      "rows": summ}, indent=2))
+                                                      "faiss_numpy_check_passed": sanity, "rows": summ}, indent=2))
     print(sdf.to_string())
 
 

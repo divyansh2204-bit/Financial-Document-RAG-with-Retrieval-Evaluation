@@ -66,6 +66,7 @@ class Settings:
     )
     chunk_size: int = field(default_factory=lambda: int(os.getenv("CHUNK_SIZE", "250")))
     top_k: int = field(default_factory=lambda: int(os.getenv("TOP_K", "5")))
+    retrieval_mode: str = field(default_factory=lambda: os.getenv("RETRIEVAL_MODE", "dense"))
     device: str = field(default_factory=lambda: os.getenv("EMBEDDING_DEVICE", "auto"))
 
 

@@ -27,6 +27,7 @@ NOT_IN_CORPUS_MSG = (
 class PipelineConfig:
     top_k: int = 5
     use_filters: bool = True
+    mode: str = "dense"          # dense | bm25 | hybrid
     max_context_chars: int = 30000
 
 
@@ -41,9 +42,9 @@ class RAGPipeline:
         question = (question or "").strip()
         if not question:
             raise ValueError("question must be a non-empty string")
-        ret = self.retriever.retrieve(question, k=cfg.top_k, use_filters=cfg.use_filters)
+        ret = self.retriever.retrieve(question, k=cfg.top_k, use_filters=cfg.use_filters, mode=cfg.mode)
         retrieved = [
-            {"rank": h.rank, "score": round(h.score, 4), "chunk_id": h.chunk.chunk_id, "doc_id": h.chunk.doc_id,
+            {"rank": h.rank, "score": round(h.score, 4), "score_type": h.score_type, "chunk_id": h.chunk.chunk_id, "doc_id": h.chunk.doc_id,
              "company": h.chunk.company, "fy_label": h.chunk.fy_label, "filename": h.chunk.filename,
              "page_start": h.chunk.page_start, "page_end": h.chunk.page_end, "pages": h.chunk.pages,
              "page_ref": h.chunk.page_ref, "flags": h.chunk.flags, "units": h.chunk.units,
@@ -56,7 +57,7 @@ class RAGPipeline:
             "filters": {"banks": ret.filters.banks, "years": ret.filters.years, "doc_ids": ret.filter_doc_ids},
             "retrieval_ms": round(ret.total_ms, 2),
             "config": {"embedding_model": self.retriever.model_name, "top_k": cfg.top_k,
-                       "use_filters": cfg.use_filters, "llm": getattr(self.llm, "model", None)},
+                       "use_filters": cfg.use_filters, "mode": cfg.mode, "llm": getattr(self.llm, "model", None)},
         }
         if ret.missing_documents or not ret.hits:
             return base | {"answer": NOT_IN_CORPUS_MSG if ret.missing_documents else "No passages were retrieved.",
@@ -106,7 +107,7 @@ def get_pipeline(settings: Settings | None = None) -> RAGPipeline:
     if _default_pipeline is None:
         s = settings or Settings()
         _default_pipeline = RAGPipeline(Retriever.from_disk(s.embedding_model, s.chunk_size, s.device),
-                                        OllamaClient(s), PipelineConfig(top_k=s.top_k))
+                                        OllamaClient(s), PipelineConfig(top_k=s.top_k, mode=s.retrieval_mode))
     return _default_pipeline
 
 

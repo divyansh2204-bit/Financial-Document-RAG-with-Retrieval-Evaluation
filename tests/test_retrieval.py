@@ -55,3 +55,27 @@ def test_parse_query_formats_used_in_benchmark():
     assert parse_query("deposits at March 31, 2026").years == [2026]
     assert parse_query("as at 31st March 2026").years == [2026]
     assert parse_query("for fiscal 2026 ICICI").years == [2026]
+
+
+def test_bm25_and_rrf():
+    from bankrag.bm25 import BM25, rrf, tokenize
+    assert tokenize("Net profit of ₹80,032 crore in the year") == ["net", "profit", "80032", "crore", "year"]
+    bm = BM25(["casa ratio was 52.8%", "net profit grew", "the casa deposits"])
+    top = bm.top_k("CASA ratio", 2)
+    assert top[0][0] == 0 and len(top) == 2
+    assert [i for i, _ in bm.top_k("casa", 5, allowed=__import__("numpy").array([1, 2]))] == [2]
+    fused = rrf([[1, 2, 3], [3, 1]])
+    assert fused[0][0] == 1 and {d for d, _ in fused} == {1, 2, 3}
+
+
+def test_hybrid_and_bm25_modes(demo_chunks):
+    r = make_retriever(demo_chunks)
+    for mode in ("bm25", "hybrid"):
+        res = r.retrieve("Demo Bank capital adequacy ratio FY2024-25", k=3, mode=mode)
+        assert res.hits and all(h.chunk.doc_id == "demo_fy2025" for h in res.hits)
+        assert any(2 in h.chunk.pages for h in res.hits)
+    assert r.retrieve("Demo Bank deposits", k=2, mode="bm25").hits[0].score_type == "bm25"
+    assert r.retrieve("zzzz qqqq", k=2, mode="bm25").hits == []  # no lexical match -> no hits
+    import pytest
+    with pytest.raises(ValueError):
+        r.retrieve("x", mode="magic")

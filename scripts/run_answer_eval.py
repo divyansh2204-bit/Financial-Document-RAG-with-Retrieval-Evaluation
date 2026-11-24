@@ -1,7 +1,7 @@
 """Generate answers for all benchmark questions under one or more configurations and score them.
 
-Config syntax:  <model>:<chunk_size>:<top_k>:<filters on|off>[:<temperature>]
-Example:        python scripts/run_answer_eval.py --configs mpnet:500:5:on minilm:250:5:on --judge
+Config syntax:  <model>:<chunk_size>:<top_k>:<filters on|off>:<mode dense|bm25|hybrid>[:<temperature>]
+Example:        python scripts/run_answer_eval.py --configs mpnet:500:5:on:hybrid minilm:250:5:on:dense --judge
 
 Outputs (committed; retrieved passage TEXT is not stored, only ids/pages/scores):
   results/answers/<config>.jsonl      raw pipeline outputs per question
@@ -28,7 +28,8 @@ from bankrag.retrieval import Retriever  # noqa: E402
 def parse_config(s: str) -> dict:
     parts = s.split(":")
     return {"model": parts[0], "chunk_size": int(parts[1]), "top_k": int(parts[2]), "filters": parts[3] == "on",
-            "temperature": float(parts[4]) if len(parts) > 4 else 0.0, "name": s.replace(":", "_")}
+            "mode": parts[4] if len(parts) > 4 else "dense",
+            "temperature": float(parts[5]) if len(parts) > 5 else 0.0, "name": s.replace(":", "_")}
 
 
 def summarise(name: str, cfg: dict, df: pd.DataFrame, judge: bool) -> dict:
@@ -36,7 +37,7 @@ def summarise(name: str, cfg: dict, df: pd.DataFrame, judge: bool) -> dict:
     una = df[~df.answerable]
     row = {
         "config": name, "model": cfg["model"], "chunk_size": cfg["chunk_size"], "top_k": cfg["top_k"],
-        "filters": "on" if cfg["filters"] else "off", "temperature": cfg["temperature"],
+        "filters": "on" if cfg["filters"] else "off", "mode": cfg["mode"], "temperature": cfg["temperature"],
         "n_answerable": len(ans), "n_unanswerable": len(una),
         "factual_correct_rate": round(ans.factual_correct.mean(), 4),
         "number_match_rate": round(ans.number_match.dropna().astype(float).mean(), 4),
@@ -75,7 +76,7 @@ def main():
         cfg = parse_config(cs)
         retr = Retriever.from_disk(EMBEDDING_MODELS.get(cfg["model"], cfg["model"]), cfg["chunk_size"])
         pipe = RAGPipeline(retr, OllamaClient(settings, temperature=cfg["temperature"]),
-                           PipelineConfig(top_k=cfg["top_k"], use_filters=cfg["filters"]))
+                           PipelineConfig(top_k=cfg["top_k"], use_filters=cfg["filters"], mode=cfg["mode"]))
         rows, raw_path = [], out_dir / f"{cfg['name']}.jsonl"
         with open(raw_path, "w") as f:
             for q in qs:
