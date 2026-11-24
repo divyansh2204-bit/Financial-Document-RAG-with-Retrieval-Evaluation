@@ -1,0 +1,21 @@
+qid,question_type,answerable,abstained,abstention_reason,number_match,number_groups_matched,string_match,unit_match,citation_page_match,citation_doc_match,n_citations,n_unsupported_numbers,unsupported_numbers,n_numbers_not_in_cited,error,factual_correct,correct_abstention,over_abstention,generation_ms,prompt_tokens,n_sources_in_prompt,judge_verdict,judge_reason
+Q01,direct_retrieval,True,False,,True,1/1,,True,False,True,1,0,,1,,True,,False,26542.6,7536.0,5.0,correct,The key figure and unit match the reference answer.
+Q02,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,26620.2,7477.0,5.0,correct,The key figure matches the reference answer.
+Q03,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,27007.7,7347.0,5.0,abstained,"The answer states that there is insufficient evidence to provide the CASA ratio, which is a valid response given the information provided."
+Q04,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,25688.5,7050.0,5.0,correct,The dividend amount and year match the reference answer.
+Q05,direct_retrieval,True,False,,True,1/1,,True,False,True,1,0,,0,,True,,False,23610.1,6632.0,5.0,correct,The capital adequacy ratio and the year match the reference answer.
+Q06,direct_retrieval,True,False,,,,True,,False,True,2,0,,0,,True,,False,21665.5,6085.0,5.0,correct,The date matches the reference answer.
+Q07,direct_retrieval,True,False,,,,True,,True,True,2,0,,0,,True,,False,22944.4,6638.0,5.0,correct,The date matches the reference answer.
+Q08,direct_retrieval,True,False,,True,1/1,,True,True,True,3,0,,0,,True,,False,26248.1,7251.0,5.0,correct,The answer matches the reference value and context.
+Q09,comparison,True,False,,True,2/2,,True,False,True,2,0,,0,,True,,False,25769.0,7183.0,5.0,correct,The percentage growth and the net profit value match the reference answer.
+Q10,comparison,True,False,,True,2/2,,True,True,True,1,1,3.98,1,,True,,False,24815.9,6583.0,5.0,correct,The answer matches the reference with the correct percentage values and the decline in basis points.
+Q11,comparison,True,False,,True,2/2,,True,True,True,1,0,,0,,True,,False,24500.2,6720.0,5.0,correct,The key facts and figures match the reference answer.
+Q12,comparison,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,18561.4,5218.0,4.0,abstained,The answer does not provide the required comparison and is based on insufficient evidence.
+Q13,comparison,True,False,,True,2/2,,True,True,True,1,0,,0,,True,,False,25808.8,6956.0,5.0,correct,The key facts and figures match the reference answer.
+Q14,comparison,True,False,,True,2/2,,True,True,True,2,0,,0,,True,,False,33263.8,6924.0,5.0,partially_correct,The answer correctly identifies the increase in PAT on a comparable basis but incorrectly states the absolute values and the reason for the decrease.
+Q15,numerical_interpretation,True,False,,True,1/1,,True,False,True,1,1,"1,794.625",2,,True,,False,27792.3,7453.0,5.0,incorrect,"The answer incorrectly states the figure in crore without the billion to crore conversion, and the trailing digits after the decimal point are incorrect."
+Q16,numerical_interpretation,True,False,,True,1/1,,True,False,True,1,0,,0,,True,,False,31756.6,7438.0,5.0,correct,The key facts and figures match the reference answer.
+Q17,numerical_interpretation,True,False,,False,1/2,,True,True,True,2,0,,0,,False,,False,20865.6,7586.0,5.0,incorrect,The standalone and consolidated PAT figures are reversed and the difference is not mentioned.
+Q18,unsupported,False,True,model_abstained,,,,,,,0,0,,0,,,True,,26045.0,7674.0,5.0,n/a (unanswerable; scored by abstention),
+Q19,unsupported,False,True,requested_document_not_in_corpus,,,,,,,0,0,,0,,,True,,0.0,,,n/a (unanswerable; scored by abstention),
+Q20,unsupported,False,True,model_abstained,,,,,,,0,0,,1,,,True,,23703.1,6770.0,5.0,n/a (unanswerable; scored by abstention),

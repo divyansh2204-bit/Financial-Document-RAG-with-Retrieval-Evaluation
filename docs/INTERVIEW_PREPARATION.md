@@ -46,7 +46,7 @@ the chunk, not from the LLM's text.
 ### 8. How did you create the evaluation benchmark without inventing gold answers?
 I searched the extracted text for facts and took gold answers from the page text. I stored the exact document,
 PDF page, a verbatim evidence quote and a short anchor. A script checks that every quote occurs on its stated
-page (35/35 pass). Every gold answer is marked "NEEDS HUMAN VERIFICATION" for the owner to check against the
+page (38/38 pass). Every gold answer is marked "NEEDS HUMAN VERIFICATION" for the owner to check against the
 PDF. Unsupported questions were checked with text searches (e.g. no senior-citizen FD rate in HDFC's FY2026
 report).
 
@@ -61,10 +61,21 @@ relevant chunk, so it rewards putting it first. NDCG needs graded relevance (hig
 labels are binary and most questions have one or a few relevant chunks, so NDCG would add little beyond MRR.
 
 ### 11. What did the experiments show?
-See the implementation report for exact numbers. The main findings: (a) metadata filtering by bank/FY is the
-biggest single lever, because the right *document* is found almost always but the right *page* is not;
-(b) BM25 beats both dense models on this benchmark, since questions contain exact financial terms;
-(c) larger chunks don't help dense retrieval when most of the chunk is truncated.
+Measured on 17 answerable questions (passage-level Hit@5, metadata filters on):
+(a) **Filtering by bank/FY is the biggest single lever.** Without filters, dense MiniLM Hit@5 is 0.06–0.18;
+with filters, 0.29–0.41. The right *document* is found almost always (doc coverage ≈ 1.0 with filters), but
+the right *page* often isn't.
+(b) **The best BM25 configuration beats the best dense configuration at every k** (Hit@3 0.71 vs 0.53, Hit@5
+0.76 vs 0.65, Hit@10 0.82 vs 0.65), with sub-millisecond search and no embedding cost.
+(c) **MPNet beats MiniLM** at 500 and 1,000 tokens (Hit@5 0.47 vs 0.29, 0.65 vs 0.35) and ties at 250 (0.41).
+At Hit@10 and MRR, MPNet is ahead at all sizes.
+(d) **The chunk-size effect depends on the model.** MiniLM is best at 250 tokens. MPNet is best at 1,000
+(0.65 vs 0.41 at 250), even though only 38 % of a 1,000-token chunk is embedded. Larger chunks cover more
+pages, so the gold page is more likely to sit inside a retrieved chunk.
+(e) **For end-to-end answers**, MPNet/1,000/dense/top-5 had the highest deterministic factual correctness
+(14/17). BM25 and hybrid reached 12/17. MiniLM/250 reached 7/17, mostly because it abstained on 8 answerable
+questions. All configurations abstained on all 3 unsupported questions.
+With 17 questions, differences of one or two questions (0.06–0.12) are within noise.
 
 ### 12. Why might BM25 outperform sentence embeddings here?
 The questions contain rare, exact terms ("CASA ratio", "capital adequacy", "Citibank") that BM25 rewards via

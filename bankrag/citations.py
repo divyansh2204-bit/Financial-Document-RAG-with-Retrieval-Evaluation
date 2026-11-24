@@ -8,21 +8,25 @@ from .index import SearchHit
 
 CITE_RE = re.compile(r"\[S(\d+)(?:\s*[,;]\s*S?(\d+))*\]")
 CITE_ANY_RE = re.compile(r"S(\d+)")
+FY_RANGE_RE = re.compile(r"(?<!\d)(?:19|20)\d{2}\s*[-–/]\s*(?:\d{2}|(?:19|20)\d{2})(?!\d)")
 NUMBER_RE = re.compile(r"(?<![\w.])[-–]?\d[\d,]*(?:\.\d+)?(?![\d])")
 
 
+_BRACKET_RE = re.compile(r"[\[(]\s*(S\d+[^\[\]()]*)[\])]")
+
+
 def parse_citation_ids(answer: str) -> list[int]:
-    """Return source numbers cited as [S1], [S1, S3], [S2; S4] in order of first appearance."""
+    """Source numbers cited as [S1], [S1, S3], [S2; S4], (S1) or [S5, Table IV ...], in order of first appearance."""
     out: list[int] = []
-    for m in re.finditer(r"\[(S\d+(?:\s*[,;]\s*S?\d+)*)\]", answer):
-        for n in CITE_ANY_RE.findall(m.group(1)) or re.findall(r"\d+", m.group(1)):
+    for m in _BRACKET_RE.finditer(answer):
+        for n in re.findall(r"\bS(\d+)\b", m.group(1)):
             if int(n) not in out:
                 out.append(int(n))
     return out
 
 
 def strip_citations(answer: str) -> str:
-    return re.sub(r"\[(S\d+(?:\s*[,;]\s*S?\d+)*)\]", " ", answer)
+    return _BRACKET_RE.sub(" ", answer)
 
 
 def format_citation(hit: SearchHit, source_no: int | None = None) -> str:
@@ -51,7 +55,10 @@ def digits_key(num: str) -> str:
 
 def extract_numbers(text: str, ignore_years: bool = True) -> list[str]:
     nums = []
-    for m in NUMBER_RE.finditer(strip_citations(text)):
+    text = strip_citations(text)
+    if ignore_years:  # financial-year labels such as "2025-26", "FY 2024-25", "2025–2026" are not claims
+        text = FY_RANGE_RE.sub(" ", text)
+    for m in NUMBER_RE.finditer(text):
         raw = m.group(0).strip(",")
         key = digits_key(raw)
         if not key or not any(ch.isdigit() for ch in key):

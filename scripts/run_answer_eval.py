@@ -49,6 +49,7 @@ def summarise(name: str, cfg: dict, df: pd.DataFrame, judge: bool) -> dict:
         "answers_with_unsupported_numbers": int((df.n_unsupported_numbers > 0).sum()),
         "mean_generation_s": round(df.generation_ms.mean() / 1000, 1),
         "errors": int(df.error.notna().sum()),
+        "max_prompt_tokens": int(df.prompt_tokens.max()) if df.prompt_tokens.notna().any() else None,
     }
     if judge:
         j = ans.judge_verdict.value_counts().to_dict()
@@ -87,6 +88,8 @@ def main():
                     rc.pop("text", None)  # do not store extracted report text in results
                 sc = score_answer(q, res)
                 sc["generation_ms"] = res["generation_ms"]
+                sc["prompt_tokens"] = (res.get("llm_usage") or {}).get("prompt_tokens")
+                sc["n_sources_in_prompt"] = res.get("n_sources_in_prompt")
                 if judge_llm and q["answerable"]:
                     sc |= llm_judge(judge_llm, q, res["answer"])
                 elif args.judge:

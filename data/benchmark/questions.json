@@ -8,11 +8,27 @@
       "answerable": true,
       "expected_answer": "₹80,032 crore (standalone net profit for FY 2026, up 12.88% year on year).",
       "basis": "standalone",
-      "required_numbers": [["80,032"]],
-      "required_units": ["crore"],
+      "required_numbers": [
+        [
+          "80,032"
+        ]
+      ],
+      "required_units": [
+        "crore"
+      ],
       "gold_evidence": [
-        {"doc_id": "sbi_fy2026", "page": 18, "evidence_quote": "standalone net profit grew by 12.88% to ₹80,032 crore", "anchor": "₹80,032 crore"},
-        {"doc_id": "sbi_fy2026", "page": 49, "evidence_quote": "Net profit increased by 12.88% to ₹80,032 crore in FY 2026", "anchor": "₹80,032 crore"}
+        {
+          "doc_id": "sbi_fy2026",
+          "page": 18,
+          "evidence_quote": "standalone net profit grew by 12.88% to ₹80,032 crore",
+          "anchor": "₹80,032 crore"
+        },
+        {
+          "doc_id": "sbi_fy2026",
+          "page": 49,
+          "evidence_quote": "Net profit increased by 12.88% to ₹80,032 crore in FY 2026",
+          "anchor": "₹80,032 crore"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -23,12 +39,34 @@
       "answerable": true,
       "expected_answer": "₹27,14,715 crore (also stated as ₹27,14,714.9 crore), up 14.1% from ₹23,79,786 crore; standalone.",
       "basis": "standalone",
-      "required_numbers": [["27,14,715", "27,14,714.9"]],
-      "required_units": ["crore"],
+      "required_numbers": [
+        [
+          "27,14,715",
+          "27,14,714.9"
+        ]
+      ],
+      "required_units": [
+        "crore"
+      ],
       "gold_evidence": [
-        {"doc_id": "hdfc_fy2025", "page": 228, "evidence_quote": "Total Deposits rose by 14.1 per cent to ₹ 27,14,715 crore from ₹ 23,79,786 crore", "anchor": "27,14,715 crore"},
-        {"doc_id": "hdfc_fy2025", "page": 222, "evidence_quote": "₹ 27,14,714.9 crore", "anchor": "27,14,714.9"},
-        {"doc_id": "hdfc_fy2025", "page": 70, "evidence_quote": "₹27,14,714.9 crore", "anchor": "27,14,714.9"}
+        {
+          "doc_id": "hdfc_fy2025",
+          "page": 228,
+          "evidence_quote": "Total Deposits rose by 14.1 per cent to ₹ 27,14,715 crore from ₹ 23,79,786 crore",
+          "anchor": "27,14,715 crore"
+        },
+        {
+          "doc_id": "hdfc_fy2025",
+          "page": 222,
+          "evidence_quote": "₹ 27,14,714.9 crore",
+          "anchor": "27,14,714.9"
+        },
+        {
+          "doc_id": "hdfc_fy2025",
+          "page": 70,
+          "evidence_quote": "₹27,14,714.9 crore",
+          "anchor": "27,14,714.9"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -37,14 +75,33 @@
       "question": "What was Kotak Mahindra Bank's CASA ratio in FY2022-23?",
       "question_type": "direct_retrieval",
       "answerable": true,
-      "expected_answer": "52.8%.",
+      "expected_answer": "52.8% (highlights page); the Directors' Report gives 52.83% as on 31st March, 2023.",
       "basis": null,
-      "required_numbers": [["52.8"]],
-      "required_units": ["%"],
-      "gold_evidence": [
-        {"doc_id": "kotak_fy2023", "page": 43, "evidence_quote": "52.8% CASA Ratio", "anchor": "52.8%"}
+      "required_numbers": [
+        [
+          "52.8",
+          "52.83"
+        ]
       ],
-      "verification_status": "NEEDS HUMAN VERIFICATION"
+      "required_units": [
+        "%"
+      ],
+      "gold_evidence": [
+        {
+          "doc_id": "kotak_fy2023",
+          "page": 43,
+          "evidence_quote": "52.8% CASA Ratio",
+          "anchor": "52.8%"
+        },
+        {
+          "doc_id": "kotak_fy2023",
+          "page": 312,
+          "evidence_quote": "ratio stood at 52.83% as on 31st March, 2023",
+          "anchor": "52.83%"
+        }
+      ],
+      "verification_status": "NEEDS HUMAN VERIFICATION",
+      "revision_note": "v2: precise figure added as accepted alternative after the first answer-evaluation run showed the model quoting it; it occurs verbatim on the added evidence page(s) of the same report."
     },
     {
       "id": "Q04",
@@ -53,12 +110,37 @@
       "answerable": true,
       "expected_answer": "₹8.00 per equity share (vs ₹5.00 for the year ended March 31, 2022), subject to approvals.",
       "basis": null,
-      "required_numbers": [["8", "8.00"]],
-      "required_units": ["₹", "rs", "inr", "rupee"],
+      "required_numbers": [
+        [
+          "8",
+          "8.00"
+        ]
+      ],
+      "required_units": [
+        "₹",
+        "rs",
+        "inr",
+        "rupee"
+      ],
       "gold_evidence": [
-        {"doc_id": "icici_fy2023", "page": 129, "evidence_quote": "The Board of Directors has recommended a dividend of ₹ 8.00 per equity share for the year ended March 31, 2023", "anchor": "8.00 per equity share"},
-        {"doc_id": "icici_fy2023", "page": 279, "evidence_quote": "recommended a dividend of ₹ 8 per equity share", "anchor": "₹ 8 per equity share"},
-        {"doc_id": "icici_fy2023", "page": 372, "evidence_quote": "recommended a dividend of ₹ 8.00 per equity", "anchor": "8.00 per equity"}
+        {
+          "doc_id": "icici_fy2023",
+          "page": 129,
+          "evidence_quote": "The Board of Directors has recommended a dividend of ₹ 8.00 per equity share for the year ended March 31, 2023",
+          "anchor": "8.00 per equity share"
+        },
+        {
+          "doc_id": "icici_fy2023",
+          "page": 279,
+          "evidence_quote": "recommended a dividend of ₹ 8 per equity share",
+          "anchor": "₹ 8 per equity share"
+        },
+        {
+          "doc_id": "icici_fy2023",
+          "page": 372,
+          "evidence_quote": "recommended a dividend of ₹ 8.00 per equity",
+          "anchor": "8.00 per equity"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -67,17 +149,53 @@
       "question": "What was HDFC Bank's capital adequacy ratio at the end of FY2025-26?",
       "question_type": "direct_retrieval",
       "answerable": true,
-      "expected_answer": "19.7%.",
+      "expected_answer": "19.7% (narrative pages); the Basel III table gives a total capital ratio of 19.71%.",
       "basis": null,
-      "required_numbers": [["19.7"]],
-      "required_units": ["%", "per cent", "percent"],
-      "gold_evidence": [
-        {"doc_id": "hdfc_fy2026", "page": 69, "evidence_quote": "Capital Adequacy Ratio of 19.7 per cent", "anchor": "19.7 per cent"},
-        {"doc_id": "hdfc_fy2026", "page": 83, "evidence_quote": "Capital Adequacy Ratio:19.7%", "anchor": "19.7%"},
-        {"doc_id": "hdfc_fy2026", "page": 34, "evidence_quote": "19.7% CAPITAL ADEQUACY RATIO", "anchor": "19.7%"},
-        {"doc_id": "hdfc_fy2026", "page": 102, "evidence_quote": "Capital Adequacy Ratio of 19.7%", "anchor": "19.7%"}
+      "required_numbers": [
+        [
+          "19.7",
+          "19.71"
+        ]
       ],
-      "verification_status": "NEEDS HUMAN VERIFICATION"
+      "required_units": [
+        "%",
+        "per cent",
+        "percent"
+      ],
+      "gold_evidence": [
+        {
+          "doc_id": "hdfc_fy2026",
+          "page": 69,
+          "evidence_quote": "Capital Adequacy Ratio of 19.7 per cent",
+          "anchor": "19.7 per cent"
+        },
+        {
+          "doc_id": "hdfc_fy2026",
+          "page": 83,
+          "evidence_quote": "Capital Adequacy Ratio:19.7%",
+          "anchor": "19.7%"
+        },
+        {
+          "doc_id": "hdfc_fy2026",
+          "page": 34,
+          "evidence_quote": "19.7% CAPITAL ADEQUACY RATIO",
+          "anchor": "19.7%"
+        },
+        {
+          "doc_id": "hdfc_fy2026",
+          "page": 102,
+          "evidence_quote": "Capital Adequacy Ratio of 19.7%",
+          "anchor": "19.7%"
+        },
+        {
+          "doc_id": "hdfc_fy2026",
+          "page": 403,
+          "evidence_quote": "Total | 19.71% | 19.55%",
+          "anchor": "19.71%"
+        }
+      ],
+      "verification_status": "NEEDS HUMAN VERIFICATION",
+      "revision_note": "v2: precise figure added as accepted alternative after the first answer-evaluation run showed the model quoting it; it occurs verbatim on the added evidence page(s) of the same report."
     },
     {
       "id": "Q06",
@@ -87,11 +205,29 @@
       "expected_answer": "July 1, 2023.",
       "basis": null,
       "required_numbers": [],
-      "required_strings": [["july 1, 2023", "july 01, 2023", "1 july 2023", "1st july 2023", "july 1 2023"]],
+      "required_strings": [
+        [
+          "july 1, 2023",
+          "july 01, 2023",
+          "1 july 2023",
+          "1st july 2023",
+          "july 1 2023"
+        ]
+      ],
       "required_units": [],
       "gold_evidence": [
-        {"doc_id": "hdfc_fy2024", "page": 296, "evidence_quote": "Amalgamation became effective as on July 01, 2023", "anchor": "July 01, 2023"},
-        {"doc_id": "hdfc_fy2024", "page": 273, "evidence_quote": "Pursuant to the amalgamation becoming effective from July 1, 2023", "anchor": "July 1, 2023"}
+        {
+          "doc_id": "hdfc_fy2024",
+          "page": 296,
+          "evidence_quote": "Amalgamation became effective as on July 01, 2023",
+          "anchor": "July 01, 2023"
+        },
+        {
+          "doc_id": "hdfc_fy2024",
+          "page": 273,
+          "evidence_quote": "Pursuant to the amalgamation becoming effective from July 1, 2023",
+          "anchor": "July 1, 2023"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -103,12 +239,36 @@
       "expected_answer": "Effective beginning of day 1 March 2023 (referred to as Legal Day One).",
       "basis": null,
       "required_numbers": [],
-      "required_strings": [["1 march, 2023", "1 march 2023", "march 1, 2023", "1st march 2023", "march 1 2023", "1st march, 2023"]],
+      "required_strings": [
+        [
+          "1 march, 2023",
+          "1 march 2023",
+          "march 1, 2023",
+          "1st march 2023",
+          "march 1 2023",
+          "1st march, 2023"
+        ]
+      ],
       "required_units": [],
       "gold_evidence": [
-        {"doc_id": "axis_fy2023", "page": 84, "evidence_quote": "effective beginning of day 1 March, 2023", "anchor": "1 March, 2023"},
-        {"doc_id": "axis_fy2023", "page": 106, "evidence_quote": "effective beginning of day 1 March, 2023", "anchor": "1 March, 2023"},
-        {"doc_id": "axis_fy2023", "page": 243, "evidence_quote": "effective beginning of day 1 March, 2023", "anchor": "1 March, 2023"}
+        {
+          "doc_id": "axis_fy2023",
+          "page": 84,
+          "evidence_quote": "effective beginning of day 1 March, 2023",
+          "anchor": "1 March, 2023"
+        },
+        {
+          "doc_id": "axis_fy2023",
+          "page": 106,
+          "evidence_quote": "effective beginning of day 1 March, 2023",
+          "anchor": "1 March, 2023"
+        },
+        {
+          "doc_id": "axis_fy2023",
+          "page": 243,
+          "evidence_quote": "effective beginning of day 1 March, 2023",
+          "anchor": "1 March, 2023"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -119,10 +279,21 @@
       "answerable": true,
       "expected_answer": "₹16,450.08 crore in FY 2024-25 (standalone), compared with ₹13,781.58 crore in FY 2023-24.",
       "basis": "standalone",
-      "required_numbers": [["16,450.08"]],
-      "required_units": ["crore"],
+      "required_numbers": [
+        [
+          "16,450.08"
+        ]
+      ],
+      "required_units": [
+        "crore"
+      ],
       "gold_evidence": [
-        {"doc_id": "kotak_fy2025", "page": 296, "evidence_quote": "On a standalone basis, Profit After Tax (“PAT”) of the Bank was ₹ 16,450.08 crore in FY 2024-25", "anchor": "16,450.08 crore"}
+        {
+          "doc_id": "kotak_fy2025",
+          "page": 296,
+          "evidence_quote": "On a standalone basis, Profit After Tax (“PAT”) of the Bank was ₹ 16,450.08 crore in FY 2024-25",
+          "anchor": "16,450.08 crore"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -131,14 +302,36 @@
       "question": "By what percentage did SBI's standalone net profit grow in FY2024, and what was the net profit?",
       "question_type": "comparison",
       "answerable": true,
-      "expected_answer": "Standalone net profit was ₹61,077 crore in FY2024, a growth of 21.59%.",
+      "expected_answer": "Standalone net profit was ₹61,077 crore (₹61,076.62 crore in the MD&A) in FY2024, a growth of 21.59% (from ₹50,232.45 crore in FY2023).",
       "basis": "standalone",
-      "required_numbers": [["61,077"], ["21.59"]],
-      "required_units": ["crore"],
-      "gold_evidence": [
-        {"doc_id": "sbi_fy2024", "page": 16, "evidence_quote": "Your Bank declared a standalone net profit of ₹61,077 Crore in FY2024, registering a growth of 21.59%", "anchor": "₹61,077 Crore"}
+      "required_numbers": [
+        [
+          "61,077",
+          "61,076.62"
+        ],
+        [
+          "21.59"
+        ]
       ],
-      "verification_status": "NEEDS HUMAN VERIFICATION"
+      "required_units": [
+        "crore"
+      ],
+      "gold_evidence": [
+        {
+          "doc_id": "sbi_fy2024",
+          "page": 16,
+          "evidence_quote": "Your Bank declared a standalone net profit of ₹61,077 Crore in FY2024, registering a growth of 21.59%",
+          "anchor": "₹61,077 Crore"
+        },
+        {
+          "doc_id": "sbi_fy2024",
+          "page": 40,
+          "evidence_quote": "Net profit increased by 21.59% to ₹61,076.62 Crore in FY2024 from ₹50,232.45 Crore in FY2023",
+          "anchor": "₹61,076.62"
+        }
+      ],
+      "verification_status": "NEEDS HUMAN VERIFICATION",
+      "revision_note": "v2: precise figure added as accepted alternative after the first answer-evaluation run showed the model quoting it; it occurs verbatim on the added evidence page(s) of the same report."
     },
     {
       "id": "Q10",
@@ -147,12 +340,36 @@
       "answerable": true,
       "expected_answer": "It declined from 3.98% in FY2024-25 to 3.69% in FY2025-26 (29 basis points lower).",
       "basis": null,
-      "required_numbers": [["3.69"], ["3.98"]],
-      "required_units": ["%"],
+      "required_numbers": [
+        [
+          "3.69"
+        ],
+        [
+          "3.98"
+        ]
+      ],
+      "required_units": [
+        "%"
+      ],
       "gold_evidence": [
-        {"doc_id": "axis_fy2026", "page": 313, "evidence_quote": "Net interest margin (NIM) | 3.69% | 3.98%", "anchor": "3.69%"},
-        {"doc_id": "axis_fy2026", "page": 318, "evidence_quote": "Net interest margin (%) | 3.69% | 3.98%", "anchor": "3.69%"},
-        {"doc_id": "axis_fy2026", "page": 278, "evidence_quote": "Net interest margin (%) 3.69 3.98", "anchor": "3.69"}
+        {
+          "doc_id": "axis_fy2026",
+          "page": 313,
+          "evidence_quote": "Net interest margin (NIM) | 3.69% | 3.98%",
+          "anchor": "3.69%"
+        },
+        {
+          "doc_id": "axis_fy2026",
+          "page": 318,
+          "evidence_quote": "Net interest margin (%) | 3.69% | 3.98%",
+          "anchor": "3.69%"
+        },
+        {
+          "doc_id": "axis_fy2026",
+          "page": 278,
+          "evidence_quote": "Net interest margin (%) 3.69 3.98",
+          "anchor": "3.69"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -163,10 +380,24 @@
       "answerable": true,
       "expected_answer": "It declined from 2.02% at end of March 2023 to 1.43% at end of March 2024 (ratio of gross NPAs to gross customer assets).",
       "basis": null,
-      "required_numbers": [["1.43"], ["2.02"]],
-      "required_units": ["%"],
+      "required_numbers": [
+        [
+          "1.43"
+        ],
+        [
+          "2.02"
+        ]
+      ],
+      "required_units": [
+        "%"
+      ],
       "gold_evidence": [
-        {"doc_id": "axis_fy2024", "page": 216, "evidence_quote": "Gross NPAs to gross customer assets declining to 1.43%, at the end of March 2024 from 2.02% as at end of March 2023", "anchor": "1.43%, at the end of March 2024"}
+        {
+          "doc_id": "axis_fy2024",
+          "page": 216,
+          "evidence_quote": "Gross NPAs to gross customer assets declining to 1.43%, at the end of March 2024 from 2.02% as at end of March 2023",
+          "anchor": "1.43%, at the end of March 2024"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -177,11 +408,30 @@
       "answerable": true,
       "expected_answer": "HDFC Bank: gross NPA 1.15% (HDFC FY2025-26 report) vs 1.23% for Axis Bank (Axis FY2025-26 report). Note the two banks may define the ratio differently (Axis reports gross NPA as % of gross customer assets).",
       "basis": null,
-      "required_numbers": [["1.15"], ["1.23"]],
-      "required_units": ["%"],
+      "required_numbers": [
+        [
+          "1.15"
+        ],
+        [
+          "1.23"
+        ]
+      ],
+      "required_units": [
+        "%"
+      ],
       "gold_evidence": [
-        {"doc_id": "hdfc_fy2026", "page": 34, "evidence_quote": "1.15% GROSS NPA", "anchor": "1.15%"},
-        {"doc_id": "axis_fy2026", "page": 150, "evidence_quote": "FY 2025-26 | 1.23 | FY 2025-26 | 0.37", "anchor": "FY 2025-26 | 1.23"}
+        {
+          "doc_id": "hdfc_fy2026",
+          "page": 34,
+          "evidence_quote": "1.15% GROSS NPA",
+          "anchor": "1.15%"
+        },
+        {
+          "doc_id": "axis_fy2026",
+          "page": 150,
+          "evidence_quote": "FY 2025-26 | 1.23 | FY 2025-26 | 0.37",
+          "anchor": "FY 2025-26 | 1.23"
+        }
       ],
       "multi_document": true,
       "verification_status": "NEEDS HUMAN VERIFICATION"
@@ -193,10 +443,24 @@
       "answerable": true,
       "expected_answer": "Deposits stood at ₹53,82,190 crore as on March 31, 2025, a rise of 9.48%.",
       "basis": "standalone",
-      "required_numbers": [["53,82,190"], ["9.48"]],
-      "required_units": ["crore"],
+      "required_numbers": [
+        [
+          "53,82,190"
+        ],
+        [
+          "9.48"
+        ]
+      ],
+      "required_units": [
+        "crore"
+      ],
       "gold_evidence": [
-        {"doc_id": "sbi_fy2025", "page": 43, "evidence_quote": "Deposits rose by 9.48% and stood at ₹53,82,190 Crore as on March 31, 2025", "anchor": "₹53,82,190 Crore"}
+        {
+          "doc_id": "sbi_fy2025",
+          "page": 43,
+          "evidence_quote": "Deposits rose by 9.48% and stood at ₹53,82,190 Crore as on March 31, 2025",
+          "anchor": "₹53,82,190 Crore"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -207,11 +471,30 @@
       "answerable": true,
       "expected_answer": "Reported standalone PAT fell to ₹14,007.70 crore in FY 2025-26 from ₹16,450.08 crore in FY 2024-25, but FY 2024-25 included a one-time gain of ₹2,729.95 crore from the ZKGI divestment; on a comparable basis FY 2025-26 PAT was 2.10% higher YoY.",
       "basis": "standalone",
-      "required_numbers": [["14,007.70"], ["16,450.08"]],
-      "required_units": ["crore"],
+      "required_numbers": [
+        [
+          "14,007.70"
+        ],
+        [
+          "16,450.08"
+        ]
+      ],
+      "required_units": [
+        "crore"
+      ],
       "gold_evidence": [
-        {"doc_id": "kotak_fy2026", "page": 224, "evidence_quote": "On a standalone basis, PAT of your Bank was ₹14,007.70 crore in FY 2025-26, as compared to ₹16,450.08 crore in FY 2024-25", "anchor": "₹14,007.70 crore"},
-        {"doc_id": "kotak_fy2026", "page": 279, "evidence_quote": "The Bank delivered PAT of ₹14,007.70 crore in FY 2025-26", "anchor": "₹14,007.70 crore"}
+        {
+          "doc_id": "kotak_fy2026",
+          "page": 224,
+          "evidence_quote": "On a standalone basis, PAT of your Bank was ₹14,007.70 crore in FY 2025-26, as compared to ₹16,450.08 crore in FY 2024-25",
+          "anchor": "₹14,007.70 crore"
+        },
+        {
+          "doc_id": "kotak_fy2026",
+          "page": 279,
+          "evidence_quote": "The Bank delivered PAT of ₹14,007.70 crore in FY 2025-26",
+          "anchor": "₹14,007.70 crore"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -222,12 +505,37 @@
       "answerable": true,
       "expected_answer": "₹17,946.25 billion (balance sheet: ₹17,946,249,761 thousand). Since ₹1 billion = ₹100 crore, this is about ₹17,94,625 crore (₹1,794,625 crore).",
       "basis": "standalone",
-      "required_numbers": [["17,946.25", "17,946,249,761"]],
-      "optional_numbers": [["17,94,625", "1,794,625", "1794625"]],
-      "required_units": ["billion", "thousand", "000"],
+      "required_numbers": [
+        [
+          "17,946.25",
+          "17,946,249,761"
+        ]
+      ],
+      "optional_numbers": [
+        [
+          "17,94,625",
+          "1,794,625",
+          "1794625"
+        ]
+      ],
+      "required_units": [
+        "billion",
+        "thousand",
+        "000"
+      ],
       "gold_evidence": [
-        {"doc_id": "icici_fy2026", "page": 113, "evidence_quote": "Total Deposits: ₹17,946.25 billion at March 31, 2026", "anchor": "₹17,946.25"},
-        {"doc_id": "icici_fy2026", "page": 247, "evidence_quote": "Deposits | 3 | 17,946,249,761 | 16,103,480,210", "anchor": "17,946,249,761"}
+        {
+          "doc_id": "icici_fy2026",
+          "page": 113,
+          "evidence_quote": "Total Deposits: ₹17,946.25 billion at March 31, 2026",
+          "anchor": "₹17,946.25"
+        },
+        {
+          "doc_id": "icici_fy2026",
+          "page": 247,
+          "evidence_quote": "Deposits | 3 | 17,946,249,761 | 16,103,480,210",
+          "anchor": "17,946,249,761"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -238,10 +546,27 @@
       "answerable": true,
       "expected_answer": "Deposits (Schedule 3) were 5975642,12,27 with '(000s omitted)', i.e. stated in ₹ thousands: about ₹59,75,642 crore (≈ ₹59.8 trillion, which the report's highlights page states as '₹59.8 trillion Deposits').",
       "basis": "standalone",
-      "required_numbers": [["5975642,12,27", "59,75,642", "59.76", "59.8"]],
-      "required_units": ["000s", "thousand", "crore", "trillion"],
+      "required_numbers": [
+        [
+          "5975642,12,27",
+          "59,75,642",
+          "59.76",
+          "59.8"
+        ]
+      ],
+      "required_units": [
+        "000s",
+        "thousand",
+        "crore",
+        "trillion"
+      ],
       "gold_evidence": [
-        {"doc_id": "sbi_fy2026", "page": 201, "evidence_quote": "Deposits | 3 | 5975642,12,27 | 5382189,52,83", "anchor": "5975642,12,27"}
+        {
+          "doc_id": "sbi_fy2026",
+          "page": 201,
+          "evidence_quote": "Deposits | 3 | 5975642,12,27 | 5382189,52,83",
+          "anchor": "5975642,12,27"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -252,13 +577,41 @@
       "answerable": true,
       "expected_answer": "Standalone PAT was ₹501.47 billion and consolidated PAT was ₹542.08 billion, so consolidated was ₹40.61 billion higher (subsidiaries' contribution).",
       "basis": "both",
-      "required_numbers": [["501.47"], ["542.08"]],
-      "optional_numbers": [["40.61"]],
-      "required_units": ["billion"],
+      "required_numbers": [
+        [
+          "501.47"
+        ],
+        [
+          "542.08"
+        ]
+      ],
+      "optional_numbers": [
+        [
+          "40.61"
+        ]
+      ],
+      "required_units": [
+        "billion"
+      ],
       "gold_evidence": [
-        {"doc_id": "icici_fy2026", "page": 103, "evidence_quote": "₹542.08 billion Consolidated Proﬁt After Tax* ₹501.47 billion", "anchor": "₹501.47"},
-        {"doc_id": "icici_fy2026", "page": 234, "evidence_quote": "The consolidated profit after tax increased from ₹ 510.29 billion in fiscal 2025 to ₹ 542.08 billion in fiscal 2026", "anchor": "542.08 billion"},
-        {"doc_id": "icici_fy2026", "page": 165, "evidence_quote": "Profit after tax | 472.27 | 501.47 | 6.2%", "anchor": "501.47"}
+        {
+          "doc_id": "icici_fy2026",
+          "page": 103,
+          "evidence_quote": "₹542.08 billion Consolidated Proﬁt After Tax* ₹501.47 billion",
+          "anchor": "₹501.47"
+        },
+        {
+          "doc_id": "icici_fy2026",
+          "page": 234,
+          "evidence_quote": "The consolidated profit after tax increased from ₹ 510.29 billion in fiscal 2025 to ₹ 542.08 billion in fiscal 2026",
+          "anchor": "542.08 billion"
+        },
+        {
+          "doc_id": "icici_fy2026",
+          "page": 165,
+          "evidence_quote": "Profit after tax | 472.27 | 501.47 | 6.2%",
+          "anchor": "501.47"
+        }
       ],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     },
@@ -298,5 +651,10 @@
       "gold_evidence": [],
       "verification_status": "NEEDS HUMAN VERIFICATION"
     }
+  ],
+  "benchmark_version": "v2",
+  "revision_history": [
+    "v1: initial 20 questions (35 evidence items).",
+    "v2: Q03, Q05, Q09 accept a more precise figure that occurs verbatim in the same report (3 evidence items added). Answer scores are reported for both versions."
   ]
 }

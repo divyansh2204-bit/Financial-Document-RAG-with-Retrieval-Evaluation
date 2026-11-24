@@ -27,6 +27,7 @@ class OllamaClient:
         self.temperature = s.temperature if temperature is None else temperature
         self.num_ctx = num_ctx or s.num_ctx
         self.timeout = s.timeout_s
+        self.last_usage: dict = {}
 
     def generate(self, system: str, user: str) -> str:
         payload = {
@@ -42,7 +43,10 @@ class OllamaClient:
         if r.status_code != 200:
             raise LLMError(f"Ollama returned HTTP {r.status_code}: {r.text[:300]}. "
                            f"Is the model pulled? Try `ollama pull {self.model}`.")
-        return r.json()["message"]["content"]
+        data = r.json()
+        self.last_usage = {"prompt_tokens": data.get("prompt_eval_count"), "output_tokens": data.get("eval_count"),
+                           "num_ctx": self.num_ctx}
+        return data["message"]["content"]
 
 
 def list_ollama_models(settings: Settings | None = None) -> list[str]:

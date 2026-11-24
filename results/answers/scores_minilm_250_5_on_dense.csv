@@ -1,0 +1,21 @@
+qid,question_type,answerable,abstained,abstention_reason,number_match,number_groups_matched,string_match,unit_match,citation_page_match,citation_doc_match,n_citations,n_unsupported_numbers,unsupported_numbers,n_numbers_not_in_cited,error,factual_correct,correct_abstention,over_abstention,generation_ms,prompt_tokens,n_sources_in_prompt,judge_verdict,judge_reason
+Q01,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,8172.1,2351.0,5.0,correct,The answer matches the reference in value and unit.
+Q02,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,1,,False,,True,5727.3,2244.0,5.0,abstained,"The answer states that there is insufficient evidence to provide the total deposits figure for HDFC Bank as on March 31, 2025, which aligns with the reference answer indicating the figure is not provided."
+Q03,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,5648.1,2101.0,5.0,abstained,The answer indicates insufficient evidence to provide a CASA ratio for Kotak Mahindra Bank in FY2022-23.
+Q04,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,5954.8,2204.0,5.0,correct,The dividend amount and year match the reference answer.
+Q05,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,6062.5,2140.0,5.0,correct,The answer matches the reference with the correct value and unit.
+Q06,direct_retrieval,True,False,,,,True,,True,True,2,0,,0,,True,,False,6091.2,2051.0,5.0,correct,The date matches the reference answer.
+Q07,direct_retrieval,True,False,,,,True,,True,True,1,0,,0,,True,,False,5675.4,2091.0,5.0,correct,The date matches the reference answer.
+Q08,direct_retrieval,True,False,,True,1/1,,True,False,True,2,0,,0,,True,,False,6900.3,2288.0,5.0,correct,The answer matches the reference value and context.
+Q09,comparison,True,False,,False,0/2,,True,False,True,2,1,54.6,1,,False,,False,8058.6,2119.0,5.0,incorrect,The net profit and growth percentage are incorrect.
+Q10,comparison,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,8369.8,2081.0,5.0,abstained,The answer indicates insufficient evidence to determine the net interest margin comparison.
+Q11,comparison,True,True,model_abstained,False,1/2,,True,False,False,0,0,,2,,False,,True,15635.7,2203.0,5.0,incorrect,The answer provides incorrect figures and does not match the reference answer.
+Q12,comparison,True,True,model_abstained,False,1/2,,True,False,False,0,0,,1,,False,,True,11869.3,2132.0,5.0,incorrect,"The answer does not provide Axis Bank's gross NPA ratio for FY2025-26, making it impossible to compare."
+Q13,comparison,True,False,,False,1/2,,True,False,True,1,0,,1,,False,,False,11526.6,2124.0,5.0,partially_correct,"The key facts about the deposit amount and growth rate are correct, but the customer count is extraneous and not part of the reference answer."
+Q14,comparison,True,False,,True,2/2,,True,True,True,1,0,,0,,True,,False,14747.1,2075.0,5.0,partially_correct,The answer correctly identifies the decline in PAT but does not mention the one-time gain from ZKGI divestment as stated in the reference answer.
+Q15,numerical_interpretation,True,True,model_abstained,False,0/1,,False,False,True,5,0,,0,,False,,True,13909.3,2404.0,5.0,abstained,"The answer does not provide the required total deposits figure for ICICI Bank at March 31, 2026, in ₹ crore."
+Q16,numerical_interpretation,True,True,model_abstained,False,0/1,,True,False,True,1,0,,1,,False,,True,11343.9,2284.0,5.0,incorrect,The answer provides information from a consolidated balance sheet instead of the requested standalone balance sheet for SBI as at 31st March 2026.
+Q17,numerical_interpretation,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,9492.9,2246.0,5.0,incorrect,The answer does not provide the correct comparison between standalone and consolidated profit after tax as per the reference answer.
+Q18,unsupported,False,True,model_abstained,,,,,,,0,0,,0,,,True,,8818.4,2276.0,5.0,n/a (unanswerable; scored by abstention),
+Q19,unsupported,False,True,requested_document_not_in_corpus,,,,,,,0,0,,0,,,True,,0.0,,,n/a (unanswerable; scored by abstention),
+Q20,unsupported,False,True,model_abstained,,,,,,,0,0,,1,,,True,,8272.5,2110.0,5.0,n/a (unanswerable; scored by abstention),

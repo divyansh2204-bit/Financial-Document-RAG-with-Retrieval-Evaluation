@@ -1,0 +1,21 @@
+qid,question_type,answerable,abstained,abstention_reason,number_match,number_groups_matched,string_match,unit_match,citation_page_match,citation_doc_match,n_citations,n_unsupported_numbers,unsupported_numbers,n_numbers_not_in_cited,error,factual_correct,correct_abstention,over_abstention,generation_ms,prompt_tokens,n_sources_in_prompt,judge_verdict,judge_reason
+Q01,direct_retrieval,True,False,,False,0/1,,True,False,True,1,0,,0,,False,,False,19193.4,7036.0,10.0,incorrect,The profit figure and year are incorrect.
+Q02,direct_retrieval,True,False,,False,0/1,,True,True,True,2,0,,1,,False,,False,21253.4,7878.0,10.0,incorrect,The value and unit in the answer do not match the reference answer.
+Q03,direct_retrieval,True,False,,True,1/1,,True,False,True,1,0,,1,,True,,False,19503.2,7451.0,10.0,correct,The CASA ratio value matches the reference answer.
+Q04,direct_retrieval,True,False,,True,1/1,,True,True,True,2,0,,0,,True,,False,20169.4,7360.0,10.0,correct,The dividend per equity share matches the reference answer.
+Q05,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,17468.3,6855.0,10.0,correct,The capital adequacy ratio matches the reference answer.
+Q06,direct_retrieval,True,False,,,,True,,True,True,2,0,,0,,True,,False,14521.7,5953.0,9.0,correct,The date matches the reference answer.
+Q07,direct_retrieval,True,False,,,,True,,True,True,3,0,,0,,True,,False,17825.4,6962.0,10.0,correct,The date matches the reference answer.
+Q08,direct_retrieval,True,True,model_abstained,False,0/1,,False,True,True,10,0,,0,,False,,True,21389.7,7481.0,10.0,abstained,The answer does not provide the requested standalone profit after tax figure for FY2024-25.
+Q09,comparison,True,False,,True,2/2,,True,True,True,2,0,,0,,True,,False,18873.2,7154.0,10.0,correct,The percentage growth and the net profit value match the reference answer.
+Q10,comparison,True,False,,True,2/2,,True,True,True,2,0,,0,,True,,False,24560.4,7806.0,10.0,correct,The key facts and figures match the reference answer.
+Q11,comparison,True,False,,True,2/2,,True,True,True,4,0,,0,,True,,False,20663.6,7423.0,10.0,correct,The answer accurately reflects the change in the gross NPA ratio as stated in the reference answer.
+Q12,comparison,True,False,,True,2/2,,True,True,True,4,0,,0,,True,,False,22541.8,7244.0,10.0,correct,The answer accurately states the NPA ratios for both banks and correctly identifies HDFC Bank as having a lower ratio.
+Q13,comparison,True,False,,False,1/2,,True,False,True,3,0,,0,,False,,False,20250.9,7155.0,10.0,correct,The key facts and figures match the reference answer.
+Q14,comparison,True,False,,True,2/2,,True,True,True,1,0,,0,,True,,False,26062.6,7539.0,10.0,partially_correct,The answer correctly identifies the increase in PAT but incorrectly states the absolute values and the one-time gain.
+Q15,numerical_interpretation,True,False,,True,1/1,,True,False,True,1,1,"1,794.625",1,,True,,False,20812.1,7304.0,10.0,correct,The key figure and its conversion to crore are accurate and match the reference answer.
+Q16,numerical_interpretation,True,False,,False,0/1,,True,True,True,1,1,"5,382,189.5283",1,,False,,False,20660.7,7460.0,10.0,incorrect,The deposit figure does not match the reference answer.
+Q17,numerical_interpretation,True,False,,True,2/2,,True,True,True,2,0,,0,,True,,False,20478.7,7401.0,10.0,correct,The key facts and figures match the reference answer.
+Q18,unsupported,False,True,model_abstained,,,,,,,0,0,,0,,,True,,20196.4,7237.0,10.0,n/a (unanswerable; scored by abstention),
+Q19,unsupported,False,True,requested_document_not_in_corpus,,,,,,,0,0,,0,,,True,,0.0,,,n/a (unanswerable; scored by abstention),
+Q20,unsupported,False,True,model_abstained,,,,,,,0,0,,1,,,True,,25267.9,6842.0,10.0,n/a (unanswerable; scored by abstention),

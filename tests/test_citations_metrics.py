@@ -64,3 +64,14 @@ def test_group_coverage_and_latency():
     assert group_coverage_at_k(["d1", "d1", "d2"], [{"d1"}, {"d3"}], 3) == 0.5
     s = latency_summary([1, 2, 3, 4, 100])
     assert s["p50_ms"] == 3 and s["mean_ms"] == 22
+
+
+def test_citation_variants_seen_in_real_outputs():
+    assert parse_citation_ids("₹80,032 crore [S5, Table IV. Net Profit for the year].") == [5]
+    assert parse_citation_ids("deposits were ₹5,975,642,12,27 (S1).") == [1]
+    assert parse_citation_ids("see [S1], [S2]") == [1, 2]
+    assert parse_citation_ids("in [Schedule 3] and (note 4)") == []
+
+
+def test_fy_labels_are_not_numeric_claims():
+    assert extract_numbers("net profit for FY2025-26 was ₹80,032 crore in FY 2024-25 terms") == ["80,032"]

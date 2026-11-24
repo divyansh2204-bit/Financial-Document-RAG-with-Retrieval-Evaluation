@@ -6,19 +6,19 @@ Resumable log for building the Bank Annual Report RAG system (spec: `docs/spec.m
 
 | # | Phase | Status |
 |---|-------|--------|
-| 0 | Setup: git, .gitignore, venv (py3.12), requirements, package skeleton, config/.env | done |
-| 1 | Corpus validation → `data/metadata/manifest.csv`, `VALIDATION_REPORT.md` | done (20/20 pass, 10,394 pages) |
-| 2 | Ingestion: page-wise extraction, header cleaning, table rows, ₹ glyph normalisation, flags | done |
-| 3 | Chunking: per-model tokenizer, 250/500/1000 tokens, 15% overlap, JSONL export | done |
-| 4 | Embeddings + FAISS (MiniLM, MPNet; MPS), cache, stats → `results/index_stats.csv` | MiniLM done; MPNet building |
-| 5 | RAG pipeline + `answer()` + Ollama + citations + number checks; BM25/hybrid modes | done |
-| 6 | Streamlit app (`app/streamlit_app.py`) | done (not yet launched in browser) |
-| 7 | Benchmark: 20 questions, 35 gold evidence items validated verbatim | done |
-| 8 | Retrieval evaluation | MiniLM preview done; full run after MPNet |
-| 9 | Answer evaluation (deterministic + disclosed LLM judge) | pending |
-| 10 | Tests (67 passing) | done |
-| 11 | Documentation | pending |
-| 12 | Leak check, private GitHub repo, push | pending |
+| 0 | Setup | done |
+| 1 | Corpus validation → manifest + validation report | done (20/20 pass, 10,394 pages) |
+| 2 | Extraction (tables, ₹ glyphs, headers, flags) | done |
+| 3 | Chunking 250/500/1000, per-model tokenizer, JSONL export | done |
+| 4 | Embeddings + FAISS for MiniLM & MPNet (6 indexes) | done |
+| 5 | RAG pipeline, `answer()`, citations, number checks, BM25/hybrid | done |
+| 6 | Streamlit app | done (AppTest smoke test; not viewed in a browser) |
+| 7 | Benchmark (20 Q, v2, 38 evidence items verified verbatim; NEEDS HUMAN VERIFICATION) | done |
+| 8 | Retrieval evaluation + plots | done |
+| 9 | Answer evaluation (6 configs, deterministic + disclosed LLM judge) | done |
+| 10 | Tests (70 passing) | done |
+| 11 | Documentation | done |
+| 12 | Leak check, private GitHub repo, push | in progress |
 
 ## Log
 
@@ -28,8 +28,12 @@ Resumable log for building the Bank Annual Report RAG system (spec: `docs/spec.m
 - Bug found by tests: "FY2025-26" was not parsed by the query filter (`\b` between FY and digits); fixed.
 - MiniLM dense retrieval preview: passage Hit@5 0.29–0.41 with filters; doc-level coverage ~0.97 → added BM25 + hybrid.
 
+- MPNet indexes built; full retrieval eval (1,530 rows) and answer eval (120 answers, 0 errors) done.
+- Benchmark v2 (3 gold answers accept more precise verbatim figures) + citation-parser fix; stored answers
+  re-scored without regeneration (scripts/rescore_answers.py). Both disclosed in IMPLEMENTATION_REPORT.md.
+- 12 macOS "Python quit unexpectedly" crashes (18:09–18:16) traced to duplicate libomp (torch/faiss/sklearn);
+  fixed; no results lost (see IMPLEMENTATION_REPORT.md §10).
+- Default config switched to MPNet / 1,000 tokens / dense / top-5 (best measured factual correctness).
+
 ### Next
-1. Wait for `scripts/build_indexes.py` (log: logs/build_indexes.log) to finish MPNet.
-2. `python scripts/build_benchmark.py && python scripts/run_retrieval_eval.py && python scripts/make_plots.py`
-3. Answer eval: `python scripts/run_answer_eval.py --configs <best>... --judge`
-4. Docs, leak check, push.
+- Owner: verify the 20 gold answers against the PDF pages; fill `source_url` in data/metadata/manifest.csv.

@@ -1,0 +1,7 @@
+chunk_set,model,chunk_size,overlap,model_max_seq_length,max_content_tokens,dim,n_params,model_fp32_mb,n_chunks,tokens_mean,tokens_p50,tokens_min,tokens_max,share_chunks_truncated,mean_embedded_fraction,corpus_token_share_embedded,chunking_seconds,embedding_seconds,embedding_from_cache,device,index_build_seconds,index_mb,embeddings_file_mb,process_rss_mb_after,process_rss_mb_before_embedding
+minilm_c250,sentence-transformers/all-MiniLM-L6-v2,250,38,256,254,384,22713216,86.6,32325,250.0,250,250,250,0.0,1.0,1.0,2.32,101.22,False,mps:0,0.011,47.4,47.4,1229.0,901.0
+minilm_c500,sentence-transformers/all-MiniLM-L6-v2,500,75,256,254,384,22713216,86.6,16128,500.0,500,500,500,1.0,0.508,0.508,2.75,60.64,False,mps:0,0.003,23.6,23.6,1116.0,1210.0
+minilm_c1000,sentence-transformers/all-MiniLM-L6-v2,1000,150,256,254,384,22713216,86.6,8068,1000.0,1000,1000,1000,1.0,0.254,0.254,2.73,31.13,False,mps:0,0.001,11.8,11.8,1176.0,1138.0
+mpnet_c250,sentence-transformers/all-mpnet-base-v2,250,38,384,382,768,109486464,417.7,32325,250.0,250,250,250,0.0,1.0,1.0,2.25,1014.55,False,mps:0,0.014,94.7,94.7,479.0,1520.0
+mpnet_c500,sentence-transformers/all-mpnet-base-v2,500,75,384,382,768,109486464,417.7,16128,500.0,500,500,500,1.0,0.764,0.764,3.07,773.22,False,mps:0,0.016,47.2,47.3,391.0,1085.0
+mpnet_c1000,sentence-transformers/all-mpnet-base-v2,1000,150,384,382,768,109486464,417.7,8068,1000.0,1000,1000,1000,1.0,0.382,0.382,2.91,385.65,False,mps:0,0.003,23.6,23.6,951.0,949.0

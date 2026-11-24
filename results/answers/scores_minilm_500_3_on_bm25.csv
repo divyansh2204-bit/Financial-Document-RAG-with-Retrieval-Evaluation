@@ -1,0 +1,21 @@
+qid,question_type,answerable,abstained,abstention_reason,number_match,number_groups_matched,string_match,unit_match,citation_page_match,citation_doc_match,n_citations,n_unsupported_numbers,unsupported_numbers,n_numbers_not_in_cited,error,factual_correct,correct_abstention,over_abstention,generation_ms,prompt_tokens,n_sources_in_prompt,judge_verdict,judge_reason
+Q01,direct_retrieval,True,False,,False,0/1,,False,False,True,1,0,,0,,False,,False,3381.2,2394.0,3.0,incorrect,The net profit value is incorrect and the formatting is unusual.
+Q02,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,3122.0,2605.0,3.0,correct,The key figure matches the reference answer.
+Q03,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,2887.1,2466.0,3.0,abstained,The answer indicates insufficient evidence to provide a CASA ratio for Kotak Mahindra Bank in FY2022-23.
+Q04,direct_retrieval,True,False,,True,1/1,,True,True,True,3,0,,0,,True,,False,3270.3,2395.0,3.0,correct,The dividend per equity share matches the reference answer.
+Q05,direct_retrieval,True,False,,True,1/1,,True,False,True,1,0,,0,,True,,False,2621.9,2285.0,3.0,correct,The capital adequacy ratio matches the reference answer.
+Q06,direct_retrieval,True,False,,,,True,,True,True,2,0,,0,,True,,False,2965.4,2246.0,3.0,correct,The date matches the reference answer.
+Q07,direct_retrieval,True,False,,,,True,,True,True,1,0,,0,,True,,False,2389.3,2186.0,3.0,correct,The date and formatting match the reference answer.
+Q08,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,3383.3,2449.0,3.0,abstained,The answer indicates that there is insufficient evidence to provide the requested standalone profit after tax figure for FY2024-25.
+Q09,comparison,True,False,,True,2/2,,True,True,True,1,0,,0,,True,,False,3901.1,2432.0,3.0,correct,The percentage growth and the net profit value match the reference answer.
+Q10,comparison,True,False,,True,2/2,,True,True,True,2,0,,0,,True,,False,6646.8,2678.0,3.0,correct,The key facts and figures match the reference answer.
+Q11,comparison,True,False,,True,2/2,,True,True,True,2,0,,0,,True,,False,3696.6,2461.0,3.0,correct,The key facts and figures match the reference answer.
+Q12,comparison,True,False,,True,2/2,,True,False,True,2,0,,0,,True,,False,4364.4,2353.0,3.0,correct,The answer correctly states the gross NPA ratios for both banks as per the reference.
+Q13,comparison,True,False,,False,0/2,,True,False,True,1,0,,1,,False,,False,3711.2,2271.0,3.0,incorrect,The provided figures for deposits and growth rate do not match the reference answer.
+Q14,comparison,True,False,,True,2/2,,True,True,True,1,0,,0,,True,,False,9902.3,2490.0,3.0,incorrect,"The answer states that the PAT for FY2025-26 was ₹14,007.70 crore, which is lower than the FY2024-25 PAT of ₹16,450.08 crore, and does not mention the one-time gain from ZKGI divestment."
+Q15,numerical_interpretation,True,False,,False,0/1,,False,False,True,1,1,645.69,1,,False,,False,3974.7,2422.0,3.0,incorrect,The provided figure for total deposits does not match the reference answer.
+Q16,numerical_interpretation,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,4990.1,2464.0,3.0,incorrect,The provided deposit figure is incorrect and does not match the reference answer.
+Q17,numerical_interpretation,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,2899.2,2459.0,3.0,abstained,The answer does not provide the required financial figures and instead states that the evidence is insufficient.
+Q18,unsupported,False,True,model_abstained,,,,,,,0,0,,0,,,True,,2615.8,2484.0,3.0,n/a (unanswerable; scored by abstention),
+Q19,unsupported,False,True,requested_document_not_in_corpus,,,,,,,0,0,,0,,,True,,0.0,,,n/a (unanswerable; scored by abstention),
+Q20,unsupported,False,True,model_abstained,,,,,,,0,1,5,1,,,True,,3430.0,2180.0,3.0,n/a (unanswerable; scored by abstention),

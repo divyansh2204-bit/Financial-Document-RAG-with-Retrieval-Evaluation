@@ -28,7 +28,7 @@ class PipelineConfig:
     top_k: int = 5
     use_filters: bool = True
     mode: str = "dense"          # dense | bm25 | hybrid
-    max_context_chars: int = 30000
+    max_context_chars: int = 24000
 
 
 class RAGPipeline:
@@ -77,26 +77,34 @@ class RAGPipeline:
             return base | {"answer": "", "abstained": False, "abstention_reason": None, "citations": [],
                            "number_checks": [], "warnings": [str(e)], "generation_ms": 0.0, "error": str(e)}
         gen_ms = (time.perf_counter() - t0) * 1000
-        text = raw.strip()
-        abstained = text.upper().startswith(ABSTAIN_TOKEN) or ABSTAIN_TOKEN in text[:200].upper()
-        cited_nums = parse_citation_ids(text)
-        warnings = []
-        invalid = [n for n in cited_nums if not 1 <= n <= len(used)]
-        if invalid:
-            warnings.append(f"Answer cites non-existent source(s): {', '.join(f'S{n}' for n in invalid)}")
-        valid = [n for n in cited_nums if 1 <= n <= len(used)]
-        citations = [citation_record(used[n - 1], n) for n in valid]
-        checks = check_numbers(text, [used[n - 1].chunk.text for n in valid], [h.chunk.text for h in used])
-        if not abstained and not valid:
-            warnings.append("Answer contains no valid source citation; treat it as unsupported.")
-        bad_nums = [c.number for c in checks if not c.in_cited_source]
-        if not abstained and bad_nums:
-            warnings.append("Numbers not found verbatim in the cited sources (may be computed, reformatted or "
-                            "unsupported — verify before use): " + ", ".join(bad_nums))
-        return base | {"answer": text, "abstained": abstained,
-                       "abstention_reason": "model_abstained" if abstained else None, "citations": citations,
-                       "number_checks": number_checks_as_dicts(checks), "warnings": warnings,
-                       "generation_ms": round(gen_ms, 1), "error": None}
+        usage = dict(getattr(self.llm, "last_usage", {}) or {})
+        post = postprocess_answer(raw, used)
+        if usage.get("prompt_tokens") and usage.get("num_ctx") and usage["prompt_tokens"] >= usage["num_ctx"]:
+            post["warnings"].insert(0, "Prompt filled the LLM context window; Ollama may have truncated it.")
+        return base | post | {"generation_ms": round(gen_ms, 1), "llm_usage": usage, "n_sources_in_prompt": len(used),
+                              "error": None}
+
+
+def postprocess_answer(raw: str, used: list) -> dict:
+    """Deterministic checks on a generated answer. `used` = the SearchHits shown to the LLM as [S1]..[Sn]."""
+    text = raw.strip()
+    abstained = text.upper().startswith(ABSTAIN_TOKEN) or ABSTAIN_TOKEN in text[:200].upper()
+    cited_nums = parse_citation_ids(text)
+    warnings = []
+    invalid = [n for n in cited_nums if not 1 <= n <= len(used)]
+    if invalid:
+        warnings.append(f"Answer cites non-existent source(s): {', '.join(f'S{n}' for n in invalid)}")
+    valid = [n for n in cited_nums if 1 <= n <= len(used)]
+    citations = [citation_record(used[n - 1], n) for n in valid]
+    checks = check_numbers(text, [used[n - 1].chunk.text for n in valid], [h.chunk.text for h in used])
+    if not abstained and not valid:
+        warnings.append("Answer contains no valid source citation; treat it as unsupported.")
+    bad_nums = [c.number for c in checks if not c.in_cited_source]
+    if not abstained and bad_nums:
+        warnings.append("Numbers not found verbatim in the cited sources (may be computed, reformatted or "
+                        "unsupported — verify before use): " + ", ".join(bad_nums))
+    return {"answer": text, "abstained": abstained, "abstention_reason": "model_abstained" if abstained else None,
+            "citations": citations, "number_checks": number_checks_as_dicts(checks), "warnings": warnings}
 
 
 _default_pipeline: RAGPipeline | None = None

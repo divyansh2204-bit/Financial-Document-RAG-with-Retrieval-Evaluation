@@ -1,0 +1,7 @@
+config,model,chunk_size,top_k,filters,mode,temperature,n_answerable,n_unanswerable,factual_correct_rate,number_match_rate,unit_match_rate,citation_page_match_rate,citation_doc_match_rate,over_abstention_rate,correct_abstention_rate,answers_with_unsupported_numbers,mean_generation_s,errors,max_prompt_tokens,judge_correct,judge_incorrect,judge_abstained,judge_partially_correct,judge_correct_rate
+minilm_250_5_on_dense,minilm,250,5,on,dense,0.0,17,3,0.4118,0.3333,0.6667,0.3529,0.6471,0.4706,1.0,1,8.6,0,2404,6,5,4.0,2.0,0.3529
+mpnet_1000_5_on_dense,mpnet,1000,5,on,dense,0.0,17,3,0.8235,0.8,0.8667,0.5294,0.8824,0.1176,1.0,2,24.2,0,7674,12,2,2.0,1.0,0.7059
+minilm_500_5_on_bm25,minilm,500,5,on,bm25,0.0,17,3,0.7059,0.6667,0.8667,0.7647,0.9412,0.1176,1.0,2,13.7,0,4170,11,3,2.0,1.0,0.6471
+mpnet_250_5_on_hybrid,mpnet,250,5,on,hybrid,0.0,17,3,0.7059,0.6667,0.9333,0.5882,1.0,0.0,1.0,2,9.1,0,2375,12,4,,1.0,0.7059
+minilm_500_3_on_bm25,minilm,500,3,on,bm25,0.0,17,3,0.6471,0.6,0.6667,0.5294,0.8235,0.1765,1.0,2,3.7,0,2678,9,5,3.0,,0.5294
+minilm_500_10_on_bm25,minilm,500,10,on,bm25,0.0,17,3,0.7059,0.6667,0.9333,0.7647,1.0,0.0588,1.0,2,19.6,0,7878,12,3,1.0,1.0,0.7059

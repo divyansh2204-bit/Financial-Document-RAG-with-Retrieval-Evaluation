@@ -10,12 +10,18 @@ Retrieval quality and answer quality are measured **separately**.
 * **Provenance of gold answers.** Gold answers were drafted by the AI coding assistant by searching the text
   extracted from the PDFs. Each answerable question lists one or more `gold_evidence` items: `doc_id`, 1-based
   physical PDF page, a verbatim `evidence_quote` and a short `anchor`. `scripts/build_benchmark.py` checks
-  that every quote and anchor occurs on the stated page of the extracted text (35/35 items pass;
+  that every quote and anchor occurs on the stated page of the extracted text (38/38 items pass in benchmark v2;
   `data/benchmark/evidence_validation.json`).
 * **Status.** Every question is marked `"verification_status": "NEEDS HUMAN VERIFICATION"`. The extracted-text
   check proves the text exists on that page. It does not prove that the extraction is faithful (e.g. table
   columns) or that the gold answer interprets it correctly. The project owner will check each item against
   the PDF page.
+* **Revision v1 → v2.** After the first answer run, three gold answers (Q03, Q05, Q09) were extended to accept a
+  more precise figure that occurs verbatim in the same report (19.71 % vs 19.7 %, 52.83 % vs 52.8 %,
+  ₹61,076.62 vs ₹61,077 crore), with the new evidence pages added. Retrieval was re-run with v2 labels. Stored
+  answers were re-scored without regeneration (`scripts/rescore_answers.py`), and v1 answer scores are kept in
+  `results/answers/*_benchmark_v1.csv`. The same script re-applied the fixed citation parser (see the
+  implementation report).
 * **Unsupported questions**: a bank not in the corpus (Bank of Baroda, which appears only incidentally), a year
   not in the corpus (SBI FY2027), and a fact absent from the named report (HDFC senior-citizen FD rate). Text
   searches confirming absence are recorded in `evidence_validation.json` (`absence_checks`).
