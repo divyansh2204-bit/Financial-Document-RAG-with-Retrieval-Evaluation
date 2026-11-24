@@ -6,7 +6,11 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Sequence
 
-import faiss
+try:  # torch must be loaded before faiss on macOS (both bundle libomp); see bankrag/__init__.py
+    import torch  # noqa: F401
+except ImportError:  # pragma: no cover
+    pass
+import faiss  # noqa: E402
 import numpy as np
 
 from .chunking import Chunk, read_chunks_jsonl

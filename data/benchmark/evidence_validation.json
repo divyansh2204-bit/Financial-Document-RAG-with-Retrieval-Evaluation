@@ -1,0 +1,382 @@
+{
+  "evidence": [
+    {
+      "id": "Q01",
+      "doc_id": "sbi_fy2026",
+      "page": 18,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q01",
+      "doc_id": "sbi_fy2026",
+      "page": 49,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q02",
+      "doc_id": "hdfc_fy2025",
+      "page": 228,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q02",
+      "doc_id": "hdfc_fy2025",
+      "page": 222,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q02",
+      "doc_id": "hdfc_fy2025",
+      "page": 70,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q03",
+      "doc_id": "kotak_fy2023",
+      "page": 43,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q04",
+      "doc_id": "icici_fy2023",
+      "page": 129,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q04",
+      "doc_id": "icici_fy2023",
+      "page": 279,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q04",
+      "doc_id": "icici_fy2023",
+      "page": 372,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q05",
+      "doc_id": "hdfc_fy2026",
+      "page": 69,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q05",
+      "doc_id": "hdfc_fy2026",
+      "page": 83,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q05",
+      "doc_id": "hdfc_fy2026",
+      "page": 34,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q05",
+      "doc_id": "hdfc_fy2026",
+      "page": 102,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q06",
+      "doc_id": "hdfc_fy2024",
+      "page": 296,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q06",
+      "doc_id": "hdfc_fy2024",
+      "page": 273,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q07",
+      "doc_id": "axis_fy2023",
+      "page": 84,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q07",
+      "doc_id": "axis_fy2023",
+      "page": 106,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q07",
+      "doc_id": "axis_fy2023",
+      "page": 243,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q08",
+      "doc_id": "kotak_fy2025",
+      "page": 296,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q09",
+      "doc_id": "sbi_fy2024",
+      "page": 16,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q10",
+      "doc_id": "axis_fy2026",
+      "page": 313,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q10",
+      "doc_id": "axis_fy2026",
+      "page": 318,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q10",
+      "doc_id": "axis_fy2026",
+      "page": 278,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q11",
+      "doc_id": "axis_fy2024",
+      "page": 216,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q12",
+      "doc_id": "hdfc_fy2026",
+      "page": 34,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q12",
+      "doc_id": "axis_fy2026",
+      "page": 150,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q13",
+      "doc_id": "sbi_fy2025",
+      "page": 43,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q14",
+      "doc_id": "kotak_fy2026",
+      "page": 224,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q14",
+      "doc_id": "kotak_fy2026",
+      "page": 279,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q15",
+      "doc_id": "icici_fy2026",
+      "page": 113,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q15",
+      "doc_id": "icici_fy2026",
+      "page": 247,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q16",
+      "doc_id": "sbi_fy2026",
+      "page": 201,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q17",
+      "doc_id": "icici_fy2026",
+      "page": 103,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q17",
+      "doc_id": "icici_fy2026",
+      "page": 234,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    },
+    {
+      "id": "Q17",
+      "doc_id": "icici_fy2026",
+      "page": 165,
+      "page_found": true,
+      "quote_found": true,
+      "anchor_found": true
+    }
+  ],
+  "absence_checks": {
+    "Q18": [],
+    "Q19": [
+      "axis_fy2026 p1: ...AXIS/CO/CS/199/2026-27 June 25, 2026 National Stock Exchange of India Limited Exch...",
+      "axis_fy2026 p358: ...577KTNBZZ5637 Mumbai, 25 April, 2026 Certificate No.: MMN/C/2026-27/Apr/045...",
+      "hdfc_fy2024 p2: ...three) years with effect from FY 2024-25 till and including FY 2026-27, subject to the approval of the RBI as and when required du...",
+      "hdfc_fy2024 p13: ...f 3 (three) years in relation to FY 2024-25, FY 2025-26 and FY 2026-27, for the purpose of audit including reporting on internal f...",
+      "hdfc_fy2024 p271: ...tors of the Bank in relation to the FY 2024-25, 2025-26 and 2026-27, subject to approval of the shareholders at the ensuing AGM...",
+      "hdfc_fy2025 p2: ...eriod of 3 (Three) years from FY 2025-26 till and including FY 2027-28, subject to the approval of the RBI as and when required...",
+      "hdfc_fy2025 p12: ... Auditors of the Bank, from FY 2024-25 till (and including) FY 2026-27, subject to them continuing to fulfill the applicable eligi...",
+      "hdfc_fy2025 p13: ...iod of 3 (Three) years from FY 2025-26 till (and including) FY 2027-28 for the purpose of audit including reporting on internal...",
+      "hdfc_fy2025 p260: ...iod of 3 (Three) years from FY 2024-25 till (and including) FY 2026-27. In view of the completion of term of PW, the Board of Dire...",
+      "hdfc_fy2025 p286: ...iod of 3 (three) years w.e.f. FY 2024-25 till and including FY 2026-27 and overall audit for FY 2024-25 aggregating to a fee of ₹ ...",
+      "hdfc_fy2026 p1: ...apat Marg, Lower Parel (West), Mumbai – 400 013 Ref. No. SE/2026-27/65 July 10, 2026 BSE Limited National Stock Exchange of Ind...",
+      "hdfc_fy2026 p2: ...ectively referred to as the “Joint Statutory Auditors”) for FY 2026-27 shall aggregate to ₹ 10,40,00,000 (Rupees Ten Crore Forty L...",
+      "hdfc_fy2026 p3: ...dred crore only) (notional value) during the financial year 2026-27 and increase in the aggregate amount for all transactions t...",
+      "hdfc_fy2026 p12: ... applicable. It is proposed that the overall audit fees for FY 2026-27, payable to the Joint Statutory Auditors be increased to ₹1...",
+      "hdfc_fy2026 p13: ...ivative transaction(s) to be entered into with HDFC Life in FY 2026-27, from ₹ 900 crore to ₹2,500 crore (notional value) will cro...",
+      "hdfc_fy2026 p16: ...ken for all derivative transactions to be undertaken during FY 2026-27. 4 Value of the proposed transaction ₹ 2,500 crore (Notiona...",
+      "hdfc_fy2026 p36: ...s and therefore improve foreign investments. Looking ahead, FY 2026-27 GDP growth is estimated at 6.6 per cent by the RBI while in...",
+      "hdfc_fy2026 p40: ...ns pose a risk for both the growth and inflation outlook in 2026-27. The RBI estimates India’s GDP growth at 6.6 per cent and i...",
+      "hdfc_fy2026 p123: ...nvestment. RBI has projected GDP growth of 6.6 per cent for FY 2026-27, while inflation is expected to gradually move higher towar...",
+      "hdfc_fy2026 p181: ...usted, frictionless, and intelligent financial institution. FY 2026-27 Responsible Business...",
+      "hdfc_fy2026 p207: ... 27 per cent gender diversity (share of women employees) by FY 2026-27. Our talent acquisition approach was based on building capa...",
+      "hdfc_fy2026 p279: ...ahead, the RBI has projected GDP growth of 6.6 per cent for FY 2026-27, while inflation is expected to gradually move higher towar...",
+      "hdfc_fy2026 p310: ...od of 3 (three) years from FY 2024- 25 till (and including) FY 2026-27. Further, the Members of the Bank at the 31st Annual Genera...",
+      "hdfc_fy2026 p317: ...ahead, the RBI has projected GDP growth of 6.6 per cent for FY 2026-27. While the outlook remains subject to evolving global and d...",
+      "hdfc_fy2026 p637: ...der unaudited financial results for first three quarters of FY 2026-27 Tentatively within 21 (twenty- one) days from end of the re...",
+      "hdfc_fy2026 p642: ...ended March 31, 2019 will be transferred to the IEPF during FY 2026-27. (iii) \u0007Initiatives undertaken by the Bank to reduce the qu...",
+      "icici_fy2025 p3: ...et (issued by related or unrelated parties) by the Bank for FY2027 Ordinary 16 Material Related Party Transactions for grantin...",
+      "icici_fy2025 p4: ...g insurance services by the Bank from the Related Party for FY2027 Ordinary 22 Material Related Party Transactions for providi...",
+      "icici_fy2025 p13: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p14: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p15: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p16: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p17: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p18: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p19: ...t of time during the financial year ending March 31, 2027 (\"FY2027\"), may exceed ₹ 10.00 billion or 10% of the annual consolid...",
+      "icici_fy2025 p28: ...eport, audit of foreign branches of the Bank for FY2026 and FY2027 and certain other verification and certification requiremen...",
+      "icici_fy2025 p29: ... and such other tax(es) as may be applicable for FY2026 and FY2027 and 10% increase in their remuneration for subsequent years...",
+      "icici_fy2025 p39: ...ngements, as stated in the resolution at Item No. 15 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p41: ...ngements, as stated in the resolution at Item No. 16 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p42: ...ue of the transaction Aggregate value of transaction during FY2027 not exceeding ₹ 30.00 billion. Material terms and particula...",
+      "icici_fy2025 p43: ...ngements, as stated in the resolution at Item No. 17 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p44: ...ngements, as stated in the resolution at Item No. 18 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p46: ...ngements, as stated in the resolution at Item No. 19 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p47: ...ngements, as stated in the resolution at Item No. 20 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p49: ...ngements, as stated in the resolution at Item No. 21 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p50: ...R projects. The CSR obligation as approved by the Board for FY2027 as per Section 135(5) of the Act will be granted to ICICI F...",
+      "icici_fy2025 p51: ...ngements, as stated in the resolution at Item No. 22 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p52: ...ing sought for such material related party transactions for FY2027....",
+      "icici_fy2025 p53: ...ngements, as stated in the resolution at Item No. 23 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p56: ...ngements, as stated in the resolution at Item No. 24 during FY2027, on an arm’s length basis and in the ordinary course of bus...",
+      "icici_fy2025 p64: ...ears) for previous year 2025-26 relevant to assessment year 2026-27 with valid PAN and provided that all the required eligibili...",
+      "icici_fy2026 p28: ... \u0007Subject to the RBI and Members approval, remuneration for FY2027....",
+      "icici_fy2026 p96: ... to any Person other than a company or a Firm) for tax year 2026-27 with valid PAN and provided that all the required eligibili...",
+      "icici_fy2026 p97: ...ted copy of Tax Residency Certificate (\"TRC\") (for tax year 2026-27) obtained from the tax authorities of the country of which ...",
+      "icici_fy2026 p98: ...ion in online filed Form 41 (earlier Form 10F) for tax year 2026-27 on the Income Tax portal. 4. \u0007Self-declaration by the Non-r...",
+      "icici_fy2026 p504: ...this approach, the reporting for FY2026 will be provided in FY2027. 4. \u0007Scope of reporting: Reporting is on standalone basis a...",
+      "kotak_fy2024 p265: ...ne and consolidated financial statements from FY 2024-25 to FY 2026-27. Deloitte has consented to act as one of the Joint Statutor...",
+      "kotak_fy2025 p314: ...ne and consolidated financial statements from FY 2025-26 to FY 2027-28. Nissim has consented to act as one of the Joint Statuto...",
+      "kotak_fy2025 p343: ...s of the Bank from financial year 2024-25 to financial year 2026-27, subject to the approval of the RBI, every year. 5. Alterat...",
+      "kotak_fy2025 p525: ...ne and consolidated financial statements from FY 2025-26 to FY 2027-28, subject to the approval of RBI, every year.” “RESOLVED ...",
+      "kotak_fy2025 p537: ...ne and consolidated financial statements from FY 2024-25 to FY 2026-27. The members of the Bank had, at the Annual General Meeting...",
+      "kotak_fy2025 p538: ...ne and consolidated financial statements from FY 2025-26 to FY 2027-28, with power to the Board (including the Audit Committee ...",
+      "kotak_fy2026 p35: ...ilding is under development and expected to be completed in FY 2026-27. Together, these partnerships strengthen institutional ecos...",
+      "kotak_fy2026 p97: ... contribute ₹89.58 crore to gratuity fund in financial year 2026-27. The above information is as certified by the actuaries of ...",
+      "kotak_fy2026 p239: ...ion of the appointment of the Joint Statutory Auditors, for FY 2026-27. At the Fortieth AGM of the Bank, the members had approved ...",
+      "kotak_fy2026 p273: ... Policy support remained constructive. The Union Budget for FY 2026-27 maintained fiscal discipline with central deficit budgeted ...",
+      "kotak_fy2026 p337: ...Independent Part-time Chairman) will be paid to them during FY 2026-27. * Fixed Remuneration as Non–Executive Independent Part–tim...",
+      "kotak_fy2026 p363: ...s/other Debt Securities on a private placement basis during FY 2026-27. Special 99.9980 0.0020 Note: All the above resolutions/pro...",
+      "kotak_fy2026 p464: ...umber of Board Meetings attended FY 2025-26: 12 (out of 13) FY 2026-27 (till date): 3 (out of 3) FY 2025-26: 13 (out of 13) FY 202...",
+      "sbi_fy2024 p75: ...e existing programme structure and preparing a roadmap till FY2027 to cover all SMGS – V & IV officials. In FY2024, 2,300+ SMG...",
+      "sbi_fy2025 p68: ...g economic outlook— projected to grow at 6.7% in FY2026 and FY2027 as per World Bank’s Global Economic Prospects (GEP) report ...",
+      "sbi_fy2025 p388: ...ave taken up the task of solarizing 4 million households by 2026-27. SBI has also raised USD 165 million Line of Credit from Wo...",
+      "sbi_fy2026 p1: ...0051 BSE SCRIP Code: 500112 NSE SCRIP Code: SBIN CC/S&B/AND/2026-27/187 26.05.2026 Madam/ Sir, Annual Report of the Bank for th...",
+      "sbi_fy2026 p18: ...nflict may lead to lower GDP growth and higher inflation in FY 2027. YOUR BANK’S PERFORMANCE The last financial year was a land...",
+      "sbi_fy2026 p32: ...office. The initiative will be rolled out across all FOs in FY 2026-27. Expanding YONO business The revamp of the YONO Business ap...",
+      "sbi_fy2026 p47: ...ntial impact of El-Nino on water availability. Union Budget 2026-27 continued to focus on reforms in agriculture, MSME, investm...",
+      "sbi_fy2026 p48: ...demand and continued momentum in fixed capital formation in FY 2027, supported by increased government capital expenditure. Acc...",
+      "sbi_fy2026 p54: ...ay, we expect the digitalisation journey to be completed in FY 2026-27. Company Overview Responsible Approach Governance Statutory...",
+      "sbi_fy2026 p78: ....6% and 6.9% YoY growth in India's real GDP for FY 2026 and FY 2027 respectively. 1. RUPEE MARKETS A. \u0007Interest Rate Markets: S...",
+      "sbi_fy2026 p81: ...jected at 7.3% for FY 2026 (2025-26), moderating to 6.4% in FY 2027 (2026-27), significantly higher than the projected global g...",
+      "sbi_fy2026 p84: ...–currently under development, is expected to be launched in FY 2027, enabling improved monitoring and administrative control. A...",
+      "sbi_fy2026 p90: ...olicy y Multi Year Health Cards rolled out from Policy year 2026-27, offering hassle-free healthcare for an extended duration y...",
+      "sbi_fy2026 p102: ...t FO and is expected to be rolled out across all FOs during FY 2026-27 YONO Business YONO Business, along with Corporate Internet ...",
+      "sbi_fy2026 p471: ... be conducting these programmes at different centres during FY 2026-27. Green Car Loan: Financing the Mobility Transition Through ...",
+      "sbi_fy2026 p477: ...elled by a coherent set of strategic priorities defined for FY 2027 to FY 2031, which collectively serve as the cornerstone of ...",
+      "sbi_fy2026 p478: ...SBI’s Strategy Document FY 2027-31 The Strategy Document is a medium-term rolling document ...",
+      "sbi_fy2026 p480: ...cheme, the Bank expects to book substantial business during FY 2027-31. • Corporate Credit and International Business \u0007The Bank...",
+      "sbi_fy2026 p483: ...index. Enhanced Access and Service Excellence (EASE) 9.0 In FY 2026-27, the Bank is transitioning to EASE 9.0, which retains an ov...",
+      "sbi_fy2026 p564: ...(CS) functions. It is expected to be operational within the FY 2026-27. Incident Management Lifecycle SBI operates a structured, e...",
+      "sbi_fy2026 p599: ...licy • \u0007Multi Year Health Cards rolled out from Policy year 2026-27, offering hassle-free healthcare for an extended duration •...",
+      "sbi_fy2026 p698: ...ases under process will be resolved in the first quarter of FY 2026-27 36 9 All pending cases have been closed in the first quarte...",
+      "sbi_fy2026 p713: ...he Bank, which is expected to be operationalized during the FY 2026-27. Various digital journeys have also been rolled out for end..."
+    ],
+    "Q20": []
+  }
+}

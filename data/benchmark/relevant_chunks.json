@@ -1,0 +1,806 @@
+{
+ "minilm_c1000": {
+  "Q01": {
+   "passage": [
+    "sbi_fy2026|minilm|c1000|00006",
+    "sbi_fy2026|minilm|c1000|00020",
+    "sbi_fy2026|minilm|c1000|00021"
+   ],
+   "page": [
+    "sbi_fy2026|minilm|c1000|00005",
+    "sbi_fy2026|minilm|c1000|00006",
+    "sbi_fy2026|minilm|c1000|00020",
+    "sbi_fy2026|minilm|c1000|00021",
+    "sbi_fy2026|minilm|c1000|00022"
+   ]
+  },
+  "Q02": {
+   "passage": [
+    "hdfc_fy2025|minilm|c1000|00049",
+    "hdfc_fy2025|minilm|c1000|00050",
+    "hdfc_fy2025|minilm|c1000|00139",
+    "hdfc_fy2025|minilm|c1000|00145"
+   ],
+   "page": [
+    "hdfc_fy2025|minilm|c1000|00049",
+    "hdfc_fy2025|minilm|c1000|00050",
+    "hdfc_fy2025|minilm|c1000|00051",
+    "hdfc_fy2025|minilm|c1000|00139",
+    "hdfc_fy2025|minilm|c1000|00144",
+    "hdfc_fy2025|minilm|c1000|00145"
+   ]
+  },
+  "Q03": {
+   "passage": [
+    "kotak_fy2023|minilm|c1000|00022",
+    "kotak_fy2023|minilm|c1000|00023"
+   ],
+   "page": [
+    "kotak_fy2023|minilm|c1000|00022",
+    "kotak_fy2023|minilm|c1000|00023"
+   ]
+  },
+  "Q04": {
+   "passage": [
+    "icici_fy2023|minilm|c1000|00089",
+    "icici_fy2023|minilm|c1000|00216",
+    "icici_fy2023|minilm|c1000|00289"
+   ],
+   "page": [
+    "icici_fy2023|minilm|c1000|00088",
+    "icici_fy2023|minilm|c1000|00089",
+    "icici_fy2023|minilm|c1000|00216",
+    "icici_fy2023|minilm|c1000|00217",
+    "icici_fy2023|minilm|c1000|00289",
+    "icici_fy2023|minilm|c1000|00290"
+   ]
+  },
+  "Q05": {
+   "passage": [
+    "hdfc_fy2026|minilm|c1000|00026",
+    "hdfc_fy2026|minilm|c1000|00054",
+    "hdfc_fy2026|minilm|c1000|00061",
+    "hdfc_fy2026|minilm|c1000|00069"
+   ],
+   "page": [
+    "hdfc_fy2026|minilm|c1000|00026",
+    "hdfc_fy2026|minilm|c1000|00054",
+    "hdfc_fy2026|minilm|c1000|00055",
+    "hdfc_fy2026|minilm|c1000|00060",
+    "hdfc_fy2026|minilm|c1000|00061",
+    "hdfc_fy2026|minilm|c1000|00062",
+    "hdfc_fy2026|minilm|c1000|00069",
+    "hdfc_fy2026|minilm|c1000|00070"
+   ]
+  },
+  "Q06": {
+   "passage": [
+    "hdfc_fy2024|minilm|c1000|00178",
+    "hdfc_fy2024|minilm|c1000|00179",
+    "hdfc_fy2024|minilm|c1000|00200"
+   ],
+   "page": [
+    "hdfc_fy2024|minilm|c1000|00178",
+    "hdfc_fy2024|minilm|c1000|00179",
+    "hdfc_fy2024|minilm|c1000|00199",
+    "hdfc_fy2024|minilm|c1000|00200"
+   ]
+  },
+  "Q07": {
+   "passage": [
+    "axis_fy2023|minilm|c1000|00039",
+    "axis_fy2023|minilm|c1000|00058",
+    "axis_fy2023|minilm|c1000|00059",
+    "axis_fy2023|minilm|c1000|00185",
+    "axis_fy2023|minilm|c1000|00186",
+    "axis_fy2023|minilm|c1000|00187"
+   ],
+   "page": [
+    "axis_fy2023|minilm|c1000|00038",
+    "axis_fy2023|minilm|c1000|00039",
+    "axis_fy2023|minilm|c1000|00057",
+    "axis_fy2023|minilm|c1000|00058",
+    "axis_fy2023|minilm|c1000|00059",
+    "axis_fy2023|minilm|c1000|00185",
+    "axis_fy2023|minilm|c1000|00186",
+    "axis_fy2023|minilm|c1000|00187"
+   ]
+  },
+  "Q08": {
+   "passage": [
+    "kotak_fy2025|minilm|c1000|00231",
+    "kotak_fy2025|minilm|c1000|00232"
+   ],
+   "page": [
+    "kotak_fy2025|minilm|c1000|00231",
+    "kotak_fy2025|minilm|c1000|00232"
+   ]
+  },
+  "Q09": {
+   "passage": [],
+   "page": [
+    "sbi_fy2024|minilm|c1000|00006",
+    "sbi_fy2024|minilm|c1000|00007",
+    "sbi_fy2024|minilm|c1000|00008"
+   ]
+  },
+  "Q10": {
+   "passage": [
+    "axis_fy2026|minilm|c1000|00153",
+    "axis_fy2026|minilm|c1000|00183",
+    "axis_fy2026|minilm|c1000|00184",
+    "axis_fy2026|minilm|c1000|00188"
+   ],
+   "page": [
+    "axis_fy2026|minilm|c1000|00153",
+    "axis_fy2026|minilm|c1000|00154",
+    "axis_fy2026|minilm|c1000|00182",
+    "axis_fy2026|minilm|c1000|00183",
+    "axis_fy2026|minilm|c1000|00184",
+    "axis_fy2026|minilm|c1000|00188",
+    "axis_fy2026|minilm|c1000|00189"
+   ]
+  },
+  "Q11": {
+   "passage": [
+    "axis_fy2024|minilm|c1000|00116"
+   ],
+   "page": [
+    "axis_fy2024|minilm|c1000|00115",
+    "axis_fy2024|minilm|c1000|00116"
+   ]
+  },
+  "Q12": {
+   "passage": [
+    "axis_fy2026|minilm|c1000|00091",
+    "axis_fy2026|minilm|c1000|00092",
+    "hdfc_fy2026|minilm|c1000|00026"
+   ],
+   "page": [
+    "axis_fy2026|minilm|c1000|00091",
+    "axis_fy2026|minilm|c1000|00092",
+    "hdfc_fy2026|minilm|c1000|00026"
+   ]
+  },
+  "Q13": {
+   "passage": [],
+   "page": [
+    "sbi_fy2025|minilm|c1000|00018",
+    "sbi_fy2025|minilm|c1000|00019",
+    "sbi_fy2025|minilm|c1000|00020"
+   ]
+  },
+  "Q14": {
+   "passage": [
+    "kotak_fy2026|minilm|c1000|00187",
+    "kotak_fy2026|minilm|c1000|00234"
+   ],
+   "page": [
+    "kotak_fy2026|minilm|c1000|00187",
+    "kotak_fy2026|minilm|c1000|00188",
+    "kotak_fy2026|minilm|c1000|00189",
+    "kotak_fy2026|minilm|c1000|00233",
+    "kotak_fy2026|minilm|c1000|00234"
+   ]
+  },
+  "Q15": {
+   "passage": [
+    "icici_fy2026|minilm|c1000|00069",
+    "icici_fy2026|minilm|c1000|00070",
+    "icici_fy2026|minilm|c1000|00173"
+   ],
+   "page": [
+    "icici_fy2026|minilm|c1000|00069",
+    "icici_fy2026|minilm|c1000|00070",
+    "icici_fy2026|minilm|c1000|00173",
+    "icici_fy2026|minilm|c1000|00174"
+   ]
+  },
+  "Q16": {
+   "passage": [
+    "sbi_fy2026|minilm|c1000|00136",
+    "sbi_fy2026|minilm|c1000|00137"
+   ],
+   "page": [
+    "sbi_fy2026|minilm|c1000|00136",
+    "sbi_fy2026|minilm|c1000|00137"
+   ]
+  },
+  "Q17": {
+   "passage": [
+    "icici_fy2026|minilm|c1000|00064",
+    "icici_fy2026|minilm|c1000|00103",
+    "icici_fy2026|minilm|c1000|00104",
+    "icici_fy2026|minilm|c1000|00162",
+    "icici_fy2026|minilm|c1000|00163"
+   ],
+   "page": [
+    "icici_fy2026|minilm|c1000|00064",
+    "icici_fy2026|minilm|c1000|00103",
+    "icici_fy2026|minilm|c1000|00104",
+    "icici_fy2026|minilm|c1000|00162",
+    "icici_fy2026|minilm|c1000|00163",
+    "icici_fy2026|minilm|c1000|00164"
+   ]
+  }
+ },
+ "minilm_c250": {
+  "Q01": {
+   "passage": [
+    "sbi_fy2026|minilm|c250|00026",
+    "sbi_fy2026|minilm|c250|00084"
+   ],
+   "page": [
+    "sbi_fy2026|minilm|c250|00023",
+    "sbi_fy2026|minilm|c250|00024",
+    "sbi_fy2026|minilm|c250|00025",
+    "sbi_fy2026|minilm|c250|00026",
+    "sbi_fy2026|minilm|c250|00027",
+    "sbi_fy2026|minilm|c250|00084",
+    "sbi_fy2026|minilm|c250|00085",
+    "sbi_fy2026|minilm|c250|00086",
+    "sbi_fy2026|minilm|c250|00087",
+    "sbi_fy2026|minilm|c250|00088"
+   ]
+  },
+  "Q02": {
+   "passage": [
+    "hdfc_fy2025|minilm|c250|00200",
+    "hdfc_fy2025|minilm|c250|00201",
+    "hdfc_fy2025|minilm|c250|00559",
+    "hdfc_fy2025|minilm|c250|00582"
+   ],
+   "page": [
+    "hdfc_fy2025|minilm|c250|00199",
+    "hdfc_fy2025|minilm|c250|00200",
+    "hdfc_fy2025|minilm|c250|00201",
+    "hdfc_fy2025|minilm|c250|00202",
+    "hdfc_fy2025|minilm|c250|00203",
+    "hdfc_fy2025|minilm|c250|00204",
+    "hdfc_fy2025|minilm|c250|00205",
+    "hdfc_fy2025|minilm|c250|00558",
+    "hdfc_fy2025|minilm|c250|00559",
+    "hdfc_fy2025|minilm|c250|00560",
+    "hdfc_fy2025|minilm|c250|00578",
+    "hdfc_fy2025|minilm|c250|00579",
+    "hdfc_fy2025|minilm|c250|00580",
+    "hdfc_fy2025|minilm|c250|00581",
+    "hdfc_fy2025|minilm|c250|00582",
+    "hdfc_fy2025|minilm|c250|00583"
+   ]
+  },
+  "Q03": {
+   "passage": [
+    "kotak_fy2023|minilm|c250|00092"
+   ],
+   "page": [
+    "kotak_fy2023|minilm|c250|00090",
+    "kotak_fy2023|minilm|c250|00091",
+    "kotak_fy2023|minilm|c250|00092",
+    "kotak_fy2023|minilm|c250|00093"
+   ]
+  },
+  "Q04": {
+   "passage": [
+    "icici_fy2023|minilm|c250|00357",
+    "icici_fy2023|minilm|c250|00358",
+    "icici_fy2023|minilm|c250|00868",
+    "icici_fy2023|minilm|c250|00869",
+    "icici_fy2023|minilm|c250|01161",
+    "icici_fy2023|minilm|c250|01162"
+   ],
+   "page": [
+    "icici_fy2023|minilm|c250|00356",
+    "icici_fy2023|minilm|c250|00357",
+    "icici_fy2023|minilm|c250|00358",
+    "icici_fy2023|minilm|c250|00359",
+    "icici_fy2023|minilm|c250|00868",
+    "icici_fy2023|minilm|c250|00869",
+    "icici_fy2023|minilm|c250|00870",
+    "icici_fy2023|minilm|c250|01160",
+    "icici_fy2023|minilm|c250|01161",
+    "icici_fy2023|minilm|c250|01162",
+    "icici_fy2023|minilm|c250|01163",
+    "icici_fy2023|minilm|c250|01164"
+   ]
+  },
+  "Q05": {
+   "passage": [
+    "hdfc_fy2026|minilm|c250|00106",
+    "hdfc_fy2026|minilm|c250|00219",
+    "hdfc_fy2026|minilm|c250|00245",
+    "hdfc_fy2026|minilm|c250|00280"
+   ],
+   "page": [
+    "hdfc_fy2026|minilm|c250|00106",
+    "hdfc_fy2026|minilm|c250|00107",
+    "hdfc_fy2026|minilm|c250|00218",
+    "hdfc_fy2026|minilm|c250|00219",
+    "hdfc_fy2026|minilm|c250|00220",
+    "hdfc_fy2026|minilm|c250|00244",
+    "hdfc_fy2026|minilm|c250|00245",
+    "hdfc_fy2026|minilm|c250|00246",
+    "hdfc_fy2026|minilm|c250|00247",
+    "hdfc_fy2026|minilm|c250|00248",
+    "hdfc_fy2026|minilm|c250|00249",
+    "hdfc_fy2026|minilm|c250|00250",
+    "hdfc_fy2026|minilm|c250|00279",
+    "hdfc_fy2026|minilm|c250|00280",
+    "hdfc_fy2026|minilm|c250|00281"
+   ]
+  },
+  "Q06": {
+   "passage": [
+    "hdfc_fy2024|minilm|c250|00714",
+    "hdfc_fy2024|minilm|c250|00715",
+    "hdfc_fy2024|minilm|c250|00718",
+    "hdfc_fy2024|minilm|c250|00803"
+   ],
+   "page": [
+    "hdfc_fy2024|minilm|c250|00714",
+    "hdfc_fy2024|minilm|c250|00715",
+    "hdfc_fy2024|minilm|c250|00716",
+    "hdfc_fy2024|minilm|c250|00717",
+    "hdfc_fy2024|minilm|c250|00718",
+    "hdfc_fy2024|minilm|c250|00719",
+    "hdfc_fy2024|minilm|c250|00799",
+    "hdfc_fy2024|minilm|c250|00800",
+    "hdfc_fy2024|minilm|c250|00801",
+    "hdfc_fy2024|minilm|c250|00802",
+    "hdfc_fy2024|minilm|c250|00803"
+   ]
+  },
+  "Q07": {
+   "passage": [
+    "axis_fy2023|minilm|c250|00157",
+    "axis_fy2023|minilm|c250|00159",
+    "axis_fy2023|minilm|c250|00160",
+    "axis_fy2023|minilm|c250|00237",
+    "axis_fy2023|minilm|c250|00745",
+    "axis_fy2023|minilm|c250|00746",
+    "axis_fy2023|minilm|c250|00747",
+    "axis_fy2023|minilm|c250|00749",
+    "axis_fy2023|minilm|c250|00750"
+   ],
+   "page": [
+    "axis_fy2023|minilm|c250|00155",
+    "axis_fy2023|minilm|c250|00156",
+    "axis_fy2023|minilm|c250|00157",
+    "axis_fy2023|minilm|c250|00158",
+    "axis_fy2023|minilm|c250|00159",
+    "axis_fy2023|minilm|c250|00160",
+    "axis_fy2023|minilm|c250|00233",
+    "axis_fy2023|minilm|c250|00234",
+    "axis_fy2023|minilm|c250|00235",
+    "axis_fy2023|minilm|c250|00236",
+    "axis_fy2023|minilm|c250|00237",
+    "axis_fy2023|minilm|c250|00238",
+    "axis_fy2023|minilm|c250|00745",
+    "axis_fy2023|minilm|c250|00746",
+    "axis_fy2023|minilm|c250|00747",
+    "axis_fy2023|minilm|c250|00748",
+    "axis_fy2023|minilm|c250|00749",
+    "axis_fy2023|minilm|c250|00750"
+   ]
+  },
+  "Q08": {
+   "passage": [
+    "kotak_fy2025|minilm|c250|00930"
+   ],
+   "page": [
+    "kotak_fy2025|minilm|c250|00928",
+    "kotak_fy2025|minilm|c250|00929",
+    "kotak_fy2025|minilm|c250|00930",
+    "kotak_fy2025|minilm|c250|00931",
+    "kotak_fy2025|minilm|c250|00932",
+    "kotak_fy2025|minilm|c250|00933",
+    "kotak_fy2025|minilm|c250|00934"
+   ]
+  },
+  "Q09": {
+   "passage": [
+    "sbi_fy2024|minilm|c250|00031"
+   ],
+   "page": [
+    "sbi_fy2024|minilm|c250|00027",
+    "sbi_fy2024|minilm|c250|00028",
+    "sbi_fy2024|minilm|c250|00029",
+    "sbi_fy2024|minilm|c250|00030",
+    "sbi_fy2024|minilm|c250|00031",
+    "sbi_fy2024|minilm|c250|00032"
+   ]
+  },
+  "Q10": {
+   "passage": [
+    "axis_fy2026|minilm|c250|00617",
+    "axis_fy2026|minilm|c250|00737",
+    "axis_fy2026|minilm|c250|00738",
+    "axis_fy2026|minilm|c250|00757"
+   ],
+   "page": [
+    "axis_fy2026|minilm|c250|00616",
+    "axis_fy2026|minilm|c250|00617",
+    "axis_fy2026|minilm|c250|00618",
+    "axis_fy2026|minilm|c250|00619",
+    "axis_fy2026|minilm|c250|00620",
+    "axis_fy2026|minilm|c250|00733",
+    "axis_fy2026|minilm|c250|00734",
+    "axis_fy2026|minilm|c250|00735",
+    "axis_fy2026|minilm|c250|00736",
+    "axis_fy2026|minilm|c250|00737",
+    "axis_fy2026|minilm|c250|00738",
+    "axis_fy2026|minilm|c250|00755",
+    "axis_fy2026|minilm|c250|00756",
+    "axis_fy2026|minilm|c250|00757",
+    "axis_fy2026|minilm|c250|00758",
+    "axis_fy2026|minilm|c250|00759"
+   ]
+  },
+  "Q11": {
+   "passage": [
+    "axis_fy2024|minilm|c250|00465"
+   ],
+   "page": [
+    "axis_fy2024|minilm|c250|00462",
+    "axis_fy2024|minilm|c250|00463",
+    "axis_fy2024|minilm|c250|00464",
+    "axis_fy2024|minilm|c250|00465",
+    "axis_fy2024|minilm|c250|00466"
+   ]
+  },
+  "Q12": {
+   "passage": [
+    "axis_fy2026|minilm|c250|00368",
+    "axis_fy2026|minilm|c250|00369",
+    "hdfc_fy2026|minilm|c250|00106"
+   ],
+   "page": [
+    "axis_fy2026|minilm|c250|00366",
+    "axis_fy2026|minilm|c250|00367",
+    "axis_fy2026|minilm|c250|00368",
+    "axis_fy2026|minilm|c250|00369",
+    "hdfc_fy2026|minilm|c250|00106",
+    "hdfc_fy2026|minilm|c250|00107"
+   ]
+  },
+  "Q13": {
+   "passage": [
+    "sbi_fy2025|minilm|c250|00078"
+   ],
+   "page": [
+    "sbi_fy2025|minilm|c250|00076",
+    "sbi_fy2025|minilm|c250|00077",
+    "sbi_fy2025|minilm|c250|00078",
+    "sbi_fy2025|minilm|c250|00079",
+    "sbi_fy2025|minilm|c250|00080",
+    "sbi_fy2025|minilm|c250|00081"
+   ]
+  },
+  "Q14": {
+   "passage": [
+    "kotak_fy2026|minilm|c250|00752",
+    "kotak_fy2026|minilm|c250|00940"
+   ],
+   "page": [
+    "kotak_fy2026|minilm|c250|00752",
+    "kotak_fy2026|minilm|c250|00753",
+    "kotak_fy2026|minilm|c250|00754",
+    "kotak_fy2026|minilm|c250|00755",
+    "kotak_fy2026|minilm|c250|00756",
+    "kotak_fy2026|minilm|c250|00757",
+    "kotak_fy2026|minilm|c250|00758",
+    "kotak_fy2026|minilm|c250|00937",
+    "kotak_fy2026|minilm|c250|00938",
+    "kotak_fy2026|minilm|c250|00939",
+    "kotak_fy2026|minilm|c250|00940",
+    "kotak_fy2026|minilm|c250|00941"
+   ]
+  },
+  "Q15": {
+   "passage": [
+    "icici_fy2026|minilm|c250|00280",
+    "icici_fy2026|minilm|c250|00281",
+    "icici_fy2026|minilm|c250|00695"
+   ],
+   "page": [
+    "icici_fy2026|minilm|c250|00279",
+    "icici_fy2026|minilm|c250|00280",
+    "icici_fy2026|minilm|c250|00281",
+    "icici_fy2026|minilm|c250|00695",
+    "icici_fy2026|minilm|c250|00696",
+    "icici_fy2026|minilm|c250|00697",
+    "icici_fy2026|minilm|c250|00698"
+   ]
+  },
+  "Q16": {
+   "passage": [
+    "sbi_fy2026|minilm|c250|00549"
+   ],
+   "page": [
+    "sbi_fy2026|minilm|c250|00548",
+    "sbi_fy2026|minilm|c250|00549",
+    "sbi_fy2026|minilm|c250|00550",
+    "sbi_fy2026|minilm|c250|00551"
+   ]
+  },
+  "Q17": {
+   "passage": [
+    "icici_fy2026|minilm|c250|00259",
+    "icici_fy2026|minilm|c250|00416",
+    "icici_fy2026|minilm|c250|00417",
+    "icici_fy2026|minilm|c250|00654"
+   ],
+   "page": [
+    "icici_fy2026|minilm|c250|00259",
+    "icici_fy2026|minilm|c250|00415",
+    "icici_fy2026|minilm|c250|00416",
+    "icici_fy2026|minilm|c250|00417",
+    "icici_fy2026|minilm|c250|00418",
+    "icici_fy2026|minilm|c250|00653",
+    "icici_fy2026|minilm|c250|00654",
+    "icici_fy2026|minilm|c250|00655",
+    "icici_fy2026|minilm|c250|00656",
+    "icici_fy2026|minilm|c250|00657",
+    "icici_fy2026|minilm|c250|00658",
+    "icici_fy2026|minilm|c250|00659"
+   ]
+  }
+ },
+ "minilm_c500": {
+  "Q01": {
+   "passage": [
+    "sbi_fy2026|minilm|c500|00013",
+    "sbi_fy2026|minilm|c500|00042"
+   ],
+   "page": [
+    "sbi_fy2026|minilm|c500|00011",
+    "sbi_fy2026|minilm|c500|00012",
+    "sbi_fy2026|minilm|c500|00013",
+    "sbi_fy2026|minilm|c500|00041",
+    "sbi_fy2026|minilm|c500|00042",
+    "sbi_fy2026|minilm|c500|00043",
+    "sbi_fy2026|minilm|c500|00044"
+   ]
+  },
+  "Q02": {
+   "passage": [
+    "hdfc_fy2025|minilm|c500|00100",
+    "hdfc_fy2025|minilm|c500|00279",
+    "hdfc_fy2025|minilm|c500|00290"
+   ],
+   "page": [
+    "hdfc_fy2025|minilm|c500|00099",
+    "hdfc_fy2025|minilm|c500|00100",
+    "hdfc_fy2025|minilm|c500|00101",
+    "hdfc_fy2025|minilm|c500|00102",
+    "hdfc_fy2025|minilm|c500|00278",
+    "hdfc_fy2025|minilm|c500|00279",
+    "hdfc_fy2025|minilm|c500|00288",
+    "hdfc_fy2025|minilm|c500|00289",
+    "hdfc_fy2025|minilm|c500|00290"
+   ]
+  },
+  "Q03": {
+   "passage": [
+    "kotak_fy2023|minilm|c500|00045",
+    "kotak_fy2023|minilm|c500|00046"
+   ],
+   "page": [
+    "kotak_fy2023|minilm|c500|00045",
+    "kotak_fy2023|minilm|c500|00046"
+   ]
+  },
+  "Q04": {
+   "passage": [
+    "icici_fy2023|minilm|c500|00178",
+    "icici_fy2023|minilm|c500|00433",
+    "icici_fy2023|minilm|c500|00579"
+   ],
+   "page": [
+    "icici_fy2023|minilm|c500|00177",
+    "icici_fy2023|minilm|c500|00178",
+    "icici_fy2023|minilm|c500|00179",
+    "icici_fy2023|minilm|c500|00432",
+    "icici_fy2023|minilm|c500|00433",
+    "icici_fy2023|minilm|c500|00434",
+    "icici_fy2023|minilm|c500|00578",
+    "icici_fy2023|minilm|c500|00579",
+    "icici_fy2023|minilm|c500|00580",
+    "icici_fy2023|minilm|c500|00581"
+   ]
+  },
+  "Q05": {
+   "passage": [
+    "hdfc_fy2026|minilm|c500|00052",
+    "hdfc_fy2026|minilm|c500|00053",
+    "hdfc_fy2026|minilm|c500|00109",
+    "hdfc_fy2026|minilm|c500|00122",
+    "hdfc_fy2026|minilm|c500|00139"
+   ],
+   "page": [
+    "hdfc_fy2026|minilm|c500|00052",
+    "hdfc_fy2026|minilm|c500|00053",
+    "hdfc_fy2026|minilm|c500|00108",
+    "hdfc_fy2026|minilm|c500|00109",
+    "hdfc_fy2026|minilm|c500|00110",
+    "hdfc_fy2026|minilm|c500|00121",
+    "hdfc_fy2026|minilm|c500|00122",
+    "hdfc_fy2026|minilm|c500|00123",
+    "hdfc_fy2026|minilm|c500|00124",
+    "hdfc_fy2026|minilm|c500|00139",
+    "hdfc_fy2026|minilm|c500|00140"
+   ]
+  },
+  "Q06": {
+   "passage": [
+    "hdfc_fy2024|minilm|c500|00356",
+    "hdfc_fy2024|minilm|c500|00358",
+    "hdfc_fy2024|minilm|c500|00400"
+   ],
+   "page": [
+    "hdfc_fy2024|minilm|c500|00356",
+    "hdfc_fy2024|minilm|c500|00357",
+    "hdfc_fy2024|minilm|c500|00358",
+    "hdfc_fy2024|minilm|c500|00398",
+    "hdfc_fy2024|minilm|c500|00399",
+    "hdfc_fy2024|minilm|c500|00400"
+   ]
+  },
+  "Q07": {
+   "passage": [
+    "axis_fy2023|minilm|c500|00078",
+    "axis_fy2023|minilm|c500|00079",
+    "axis_fy2023|minilm|c500|00118",
+    "axis_fy2023|minilm|c500|00371",
+    "axis_fy2023|minilm|c500|00372",
+    "axis_fy2023|minilm|c500|00373",
+    "axis_fy2023|minilm|c500|00374"
+   ],
+   "page": [
+    "axis_fy2023|minilm|c500|00077",
+    "axis_fy2023|minilm|c500|00078",
+    "axis_fy2023|minilm|c500|00079",
+    "axis_fy2023|minilm|c500|00116",
+    "axis_fy2023|minilm|c500|00117",
+    "axis_fy2023|minilm|c500|00118",
+    "axis_fy2023|minilm|c500|00371",
+    "axis_fy2023|minilm|c500|00372",
+    "axis_fy2023|minilm|c500|00373",
+    "axis_fy2023|minilm|c500|00374"
+   ]
+  },
+  "Q08": {
+   "passage": [
+    "kotak_fy2025|minilm|c500|00464"
+   ],
+   "page": [
+    "kotak_fy2025|minilm|c500|00463",
+    "kotak_fy2025|minilm|c500|00464",
+    "kotak_fy2025|minilm|c500|00465"
+   ]
+  },
+  "Q09": {
+   "passage": [
+    "sbi_fy2024|minilm|c500|00015"
+   ],
+   "page": [
+    "sbi_fy2024|minilm|c500|00013",
+    "sbi_fy2024|minilm|c500|00014",
+    "sbi_fy2024|minilm|c500|00015",
+    "sbi_fy2024|minilm|c500|00016"
+   ]
+  },
+  "Q10": {
+   "passage": [
+    "axis_fy2026|minilm|c500|00307",
+    "axis_fy2026|minilm|c500|00367",
+    "axis_fy2026|minilm|c500|00368",
+    "axis_fy2026|minilm|c500|00377"
+   ],
+   "page": [
+    "axis_fy2026|minilm|c500|00307",
+    "axis_fy2026|minilm|c500|00308",
+    "axis_fy2026|minilm|c500|00309",
+    "axis_fy2026|minilm|c500|00365",
+    "axis_fy2026|minilm|c500|00366",
+    "axis_fy2026|minilm|c500|00367",
+    "axis_fy2026|minilm|c500|00368",
+    "axis_fy2026|minilm|c500|00376",
+    "axis_fy2026|minilm|c500|00377",
+    "axis_fy2026|minilm|c500|00378"
+   ]
+  },
+  "Q11": {
+   "passage": [
+    "axis_fy2024|minilm|c500|00232"
+   ],
+   "page": [
+    "axis_fy2024|minilm|c500|00230",
+    "axis_fy2024|minilm|c500|00231",
+    "axis_fy2024|minilm|c500|00232"
+   ]
+  },
+  "Q12": {
+   "passage": [
+    "axis_fy2026|minilm|c500|00183",
+    "axis_fy2026|minilm|c500|00184",
+    "hdfc_fy2026|minilm|c500|00052",
+    "hdfc_fy2026|minilm|c500|00053"
+   ],
+   "page": [
+    "axis_fy2026|minilm|c500|00182",
+    "axis_fy2026|minilm|c500|00183",
+    "axis_fy2026|minilm|c500|00184",
+    "hdfc_fy2026|minilm|c500|00052",
+    "hdfc_fy2026|minilm|c500|00053"
+   ]
+  },
+  "Q13": {
+   "passage": [
+    "sbi_fy2025|minilm|c500|00038"
+   ],
+   "page": [
+    "sbi_fy2025|minilm|c500|00038",
+    "sbi_fy2025|minilm|c500|00039",
+    "sbi_fy2025|minilm|c500|00040"
+   ]
+  },
+  "Q14": {
+   "passage": [
+    "kotak_fy2026|minilm|c500|00375",
+    "kotak_fy2026|minilm|c500|00469"
+   ],
+   "page": [
+    "kotak_fy2026|minilm|c500|00375",
+    "kotak_fy2026|minilm|c500|00376",
+    "kotak_fy2026|minilm|c500|00377",
+    "kotak_fy2026|minilm|c500|00378",
+    "kotak_fy2026|minilm|c500|00467",
+    "kotak_fy2026|minilm|c500|00468",
+    "kotak_fy2026|minilm|c500|00469"
+   ]
+  },
+  "Q15": {
+   "passage": [
+    "icici_fy2026|minilm|c500|00140",
+    "icici_fy2026|minilm|c500|00346",
+    "icici_fy2026|minilm|c500|00347"
+   ],
+   "page": [
+    "icici_fy2026|minilm|c500|00139",
+    "icici_fy2026|minilm|c500|00140",
+    "icici_fy2026|minilm|c500|00346",
+    "icici_fy2026|minilm|c500|00347",
+    "icici_fy2026|minilm|c500|00348"
+   ]
+  },
+  "Q16": {
+   "passage": [
+    "sbi_fy2026|minilm|c500|00273",
+    "sbi_fy2026|minilm|c500|00274"
+   ],
+   "page": [
+    "sbi_fy2026|minilm|c500|00273",
+    "sbi_fy2026|minilm|c500|00274",
+    "sbi_fy2026|minilm|c500|00275"
+   ]
+  },
+  "Q17": {
+   "passage": [
+    "icici_fy2026|minilm|c500|00129",
+    "icici_fy2026|minilm|c500|00207",
+    "icici_fy2026|minilm|c500|00208",
+    "icici_fy2026|minilm|c500|00326"
+   ],
+   "page": [
+    "icici_fy2026|minilm|c500|00129",
+    "icici_fy2026|minilm|c500|00207",
+    "icici_fy2026|minilm|c500|00208",
+    "icici_fy2026|minilm|c500|00326",
+    "icici_fy2026|minilm|c500|00327",
+    "icici_fy2026|minilm|c500|00328",
+    "icici_fy2026|minilm|c500|00329"
+   ]
+  }
+ }
+}

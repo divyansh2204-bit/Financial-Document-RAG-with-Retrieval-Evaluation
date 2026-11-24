@@ -24,9 +24,11 @@ _FY_PATTERNS = [
     # FY2026, FY 2026, FY-2026
     (re.compile(r"\bFY\s*[-']?\s*(20\d{2})(?!\s*[-–]\s*\d)", re.I), lambda m: int(m.group(1))),
     # 2025-26, FY 2025-26, 2025–2026
-    (re.compile(r"\b(20\d{2})\s*[-–/]\s*(\d{2}|20\d{2})\b"), lambda m: _end_year(m.group(1), m.group(2))),
+    (re.compile(r"(?<!\d)(20\d{2})\s*[-–/]\s*(\d{2}|20\d{2})(?!\d)"), lambda m: _end_year(m.group(1), m.group(2))),
     # FY26, FY'26
     (re.compile(r"\bFY\s*'?(\d{2})\b", re.I), lambda m: 2000 + int(m.group(1))),
+    # fiscal 2026 / fiscal year 2026 (ICICI Bank's own convention)
+    (re.compile(r"\bfiscal\s+(?:year\s+)?(20\d{2})(?!\s*[-–]\s*\d)", re.I), lambda m: int(m.group(1))),
     # year ended / as at March 31, 2026 / 31st March, 2026 / March 2026
     (re.compile(r"march\s*(?:31(?:st)?)?,?\s*(20\d{2})", re.I), lambda m: int(m.group(1))),
     (re.compile(r"31(?:st)?\s+march,?\s*(20\d{2})", re.I), lambda m: int(m.group(1))),

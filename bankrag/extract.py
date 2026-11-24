@@ -57,7 +57,7 @@ def normalise_rupee(text: str) -> str:
     text = re.sub(rf"(?<![A-Za-z0-9.])[A-Z](?={grouped}\s*{unit})", "₹", text)
     text = re.sub(rf"(?<![A-Za-z0-9.])H(?={grouped}\b)", "₹", text)
     text = re.sub(rf"(?<![A-Za-z0-9])H(?=\s*(?i:in)\s+{unit})", "₹", text)
-    text = re.sub(rf"(?<![A-Za-z0-9.])H(?=\s?\d+(?:\.\d+)?\s*{unit})", "₹", text)
+    text = re.sub(rf"(?<![A-Za-z0-9.])H(?=\s?(?:{grouped}|\d+(?:\.\d+)?)\s*{unit})", "₹", text)
     return text
 
 
