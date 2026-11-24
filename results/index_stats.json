@@ -82,5 +82,33 @@
     "embeddings_file_mb": 11.8,
     "process_rss_mb_after": 1176.0,
     "process_rss_mb_before_embedding": 1138.0
+  },
+  "mpnet_c250": {
+    "chunk_set": "mpnet_c250",
+    "model": "sentence-transformers/all-mpnet-base-v2",
+    "chunk_size": 250,
+    "overlap": 38,
+    "model_max_seq_length": 384,
+    "max_content_tokens": 382,
+    "dim": 768,
+    "n_params": 109486464,
+    "model_fp32_mb": 417.7,
+    "n_chunks": 32325,
+    "tokens_mean": 250.0,
+    "tokens_p50": 250,
+    "tokens_min": 250,
+    "tokens_max": 250,
+    "share_chunks_truncated": 0.0,
+    "mean_embedded_fraction": 1.0,
+    "corpus_token_share_embedded": 1.0,
+    "chunking_seconds": 2.25,
+    "embedding_seconds": 1014.55,
+    "embedding_from_cache": false,
+    "device": "mps:0",
+    "index_build_seconds": 0.014,
+    "index_mb": 94.7,
+    "embeddings_file_mb": 94.7,
+    "process_rss_mb_after": 479.0,
+    "process_rss_mb_before_embedding": 1520.0
   }
 }
