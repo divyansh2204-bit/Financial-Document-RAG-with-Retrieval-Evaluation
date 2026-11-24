@@ -1,0 +1,19 @@
+# Never commit source PDFs, derived text, embeddings, indexes, models, secrets
+data/raw/
+data/processed/
+data/cache/
+*.pdf
+*.faiss
+*.index
+*.npy
+*.npz
+*.pkl
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+models/
+.streamlit/secrets.toml
+# Allow the tiny synthetic demo corpus PDF to be generated at test time (not committed)

@@ -1,0 +1,21 @@
+doc_id,company,bank_code,financial_year,fy_label,document_type,filename,page_count,sha256,source_url
+axis_fy2023,Axis Bank,axis,FY2023,2022-23,Annual Report (BSE filing incl. exchange cover letter),axis_fy2023.pdf,410,2b11f4056fbab79302cdf342fa08963767414f22534d396c0af9f289d31de5b5,TO BE FILLED BY OWNER
+axis_fy2024,Axis Bank,axis,FY2024,2023-24,Annual Report (BSE filing incl. exchange cover letter),axis_fy2024.pdf,517,da21de351524368d87dd801a2c97b86de799bd3d6fde21c94a57686e41e8196d,TO BE FILLED BY OWNER
+axis_fy2025,Axis Bank,axis,FY2025,2024-25,Annual Report (BSE filing incl. exchange cover letter),axis_fy2025.pdf,554,894a3dee2ac529ee6f16c22001d07d736616d906fe2950358d6821207679339c,TO BE FILLED BY OWNER
+axis_fy2026,Axis Bank,axis,FY2026,2025-26,Annual Report (BSE filing incl. exchange cover letter),axis_fy2026.pdf,590,979af812b14b5e65debef4cc97ab1e02d9e38e9b46e68cfb6e2a1364d02e3a9d,TO BE FILLED BY OWNER
+hdfc_fy2023,HDFC Bank,hdfc,FY2023,2022-23,Annual Report (BSE filing incl. exchange cover letter),hdfc_fy2023.pdf,470,6e008a43c6fd4576e2f2e1e5b42dcff343dfa76bda5c9d6518f5027be576810d,TO BE FILLED BY OWNER
+hdfc_fy2024,HDFC Bank,hdfc,FY2024,2023-24,Annual Report (BSE filing incl. exchange cover letter),hdfc_fy2024.pdf,610,fcd7ef37de26997fed3bcf2b7cfb9eb90f08d4e2617f5f3f967a1ac621c2a73e,TO BE FILLED BY OWNER
+hdfc_fy2025,HDFC Bank,hdfc,FY2025,2024-25,Annual Report (BSE filing incl. exchange cover letter),hdfc_fy2025.pdf,609,1942c05354866122b911cac4522d8ef30df692451171451bcc3612774bf856f3,TO BE FILLED BY OWNER
+hdfc_fy2026,HDFC Bank,hdfc,FY2026,2025-26,Annual Report (BSE filing incl. exchange cover letter),hdfc_fy2026.pdf,678,92de3c75b6fc05afe8731e97705c9d3534cc192e677af02f4b325e3d82eafca6,TO BE FILLED BY OWNER
+icici_fy2023,ICICI Bank,icici,FY2023,2022-23,Annual Report (BSE filing incl. exchange cover letter),icici_fy2023.pdf,420,1b2f7a0fc503918c19ac01ee29f2da16ac5ee0e04869d7b968cdac75d2600379,TO BE FILLED BY OWNER
+icici_fy2024,ICICI Bank,icici,FY2024,2023-24,Annual Report (BSE filing incl. exchange cover letter),icici_fy2024.pdf,463,4a62858135454fc5f6e09b018102cba98813928d2b2e72023e86194c0087cd09,TO BE FILLED BY OWNER
+icici_fy2025,ICICI Bank,icici,FY2025,2024-25,Annual Report (BSE filing incl. exchange cover letter),icici_fy2025.pdf,459,d02870ea5a9c2edbf2da21adacc4aaafdaab29016a047be764361231d951b9d9,TO BE FILLED BY OWNER
+icici_fy2026,ICICI Bank,icici,FY2026,2025-26,Annual Report (BSE filing incl. exchange cover letter),icici_fy2026.pdf,510,01dda1c4d4031f4ed2c2032aabdcf8398e6c6a2a85525ac1f1fe29ad394b56b4,TO BE FILLED BY OWNER
+kotak_fy2023,Kotak Mahindra Bank,kotak,FY2023,2022-23,Annual Report (BSE filing incl. exchange cover letter),kotak_fy2023.pdf,406,ea21e25405bc8c9badb4085b42eade96559f4b915a2f383b4fee33a151d47602,TO BE FILLED BY OWNER
+kotak_fy2024,Kotak Mahindra Bank,kotak,FY2024,2023-24,Annual Report (BSE filing incl. exchange cover letter),kotak_fy2024.pdf,451,f16438c8f4033deee6f76c95b15db6531e27f7772008b1adce281c54c81b5f24,TO BE FILLED BY OWNER
+kotak_fy2025,Kotak Mahindra Bank,kotak,FY2025,2024-25,Annual Report (BSE filing incl. exchange cover letter),kotak_fy2025.pdf,547,f880579bd2416b4b82df7057fcbbad3934b35e0b6d649b8da99997522995f1f4,TO BE FILLED BY OWNER
+kotak_fy2026,Kotak Mahindra Bank,kotak,FY2026,2025-26,Annual Report (BSE filing incl. exchange cover letter),kotak_fy2026.pdf,466,dba7a31989352e716b10b7bc2bfe9d1542d973f19bc1726a97f923347f37c37e,TO BE FILLED BY OWNER
+sbi_fy2023,State Bank of India,sbi,FY2023,2022-23,Annual Report (BSE filing incl. exchange cover letter),sbi_fy2023.pdf,474,e58e0fbabd73228a7e2e5d2d4bb4589a4baa3373a0fbef1dde1bc13fee0b895e,TO BE FILLED BY OWNER
+sbi_fy2024,State Bank of India,sbi,FY2024,2023-24,Annual Report (BSE filing incl. exchange cover letter),sbi_fy2024.pdf,486,4aacda3744fdcc9aea893c0c0cd35c22e5f30a93513e37f86da29f30770961dc,TO BE FILLED BY OWNER
+sbi_fy2025,State Bank of India,sbi,FY2025,2024-25,Annual Report (BSE filing incl. exchange cover letter),sbi_fy2025.pdf,518,baf84c1ff89d673f36755960e9d18d8ada78ab47e4fed0ce35ec5d8237551843,TO BE FILLED BY OWNER
+sbi_fy2026,State Bank of India,sbi,FY2026,2025-26,Annual Report (BSE filing incl. exchange cover letter),sbi_fy2026.pdf,756,4fbd0429ebb851cb8d1de52018266ed9555c5773c6116b42a6f096750e3614d0,TO BE FILLED BY OWNER

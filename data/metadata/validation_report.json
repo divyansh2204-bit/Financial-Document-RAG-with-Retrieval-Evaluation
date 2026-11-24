@@ -1,0 +1,956 @@
+[
+  {
+    "doc_id": "axis_fy2023",
+    "filename": "axis_fy2023.pdf",
+    "bank_code": "axis",
+    "company": "Axis Bank",
+    "financial_year": 2023,
+    "fy_label": "2022-23",
+    "page_count": 410,
+    "sha256": "2b11f4056fbab79302cdf342fa08963767414f22534d396c0af9f289d31de5b5",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 16,
+    "other_fy_mentions_first20": {
+      "2018-19": 8,
+      "2023-24": 2
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      5,
+      38,
+      409
+    ],
+    "low_text_pages": [
+      2,
+      37
+    ],
+    "image_only_pages": [
+      5,
+      38
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "3 page(s) with no extractable text"
+    ],
+    "evidence": "15 Dear Sir(s), SUB.: THE NOTICE OF 29TH ANNUAL GENERAL MEETING (\u201cAGM\u201d) AND THE ANNUAL REPORT OF AXIS BANK LIMITED (\u201cBANK\u201d) FOR FISCAL 2023. REF.: REGULATION 34(1) OF THE SECURITIES AND EXCHANG",
+    "ok": true
+  },
+  {
+    "doc_id": "axis_fy2024",
+    "filename": "axis_fy2024.pdf",
+    "bank_code": "axis",
+    "company": "Axis Bank",
+    "financial_year": 2024,
+    "fy_label": "2023-24",
+    "page_count": 517,
+    "sha256": "da21de351524368d87dd801a2c97b86de799bd3d6fde21c94a57686e41e8196d",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 8,
+    "other_fy_mentions_first20": {
+      "2024-25": 2
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      5,
+      42,
+      74,
+      89,
+      123,
+      465,
+      466,
+      467
+    ],
+    "low_text_pages": [
+      4,
+      35,
+      36,
+      468
+    ],
+    "image_only_pages": [
+      5,
+      42,
+      74,
+      89,
+      123
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "8 page(s) with no extractable text"
+    ],
+    "evidence": ", SUB: NOTICE OF THE 30TH ANNUAL GENERAL MEETING (THE \u201cAGM\u201d) AND THE INTEGRATED ANNUAL REPORT OF AXIS BANK LIMITED (THE \u201cBANK\u201d) REF: REGULATIONS 30 AND 34 OF THE SEBI (LISTING OBLIGATIONS AND D",
+    "ok": true
+  },
+  {
+    "doc_id": "axis_fy2025",
+    "filename": "axis_fy2025.pdf",
+    "bank_code": "axis",
+    "company": "Axis Bank",
+    "financial_year": 2025,
+    "fy_label": "2024-25",
+    "page_count": 554,
+    "sha256": "894a3dee2ac529ee6f16c22001d07d736616d906fe2950358d6821207679339c",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 9,
+    "other_fy_mentions_first20": {
+      "2025-26": 2
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      553
+    ],
+    "low_text_pages": [
+      51,
+      60,
+      82,
+      83,
+      84,
+      94,
+      119,
+      169,
+      227
+    ],
+    "image_only_pages": [],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "1 page(s) with no extractable text"
+    ],
+    "evidence": ", SUB: NOTICE OF THE 31ST ANNUAL GENERAL MEETING (THE \u201cAGM\u201d) AND THE INTEGRATED ANNUAL REPORT OF AXIS BANK LIMITED (THE \u201cBANK\u201d) REF: REGULATIONS 30 AND 34 OF THE SEBI (LISTING OBLIGATIONS AND D",
+    "ok": true
+  },
+  {
+    "doc_id": "axis_fy2026",
+    "filename": "axis_fy2026.pdf",
+    "bank_code": "axis",
+    "company": "Axis Bank",
+    "financial_year": 2026,
+    "fy_label": "2025-26",
+    "page_count": 590,
+    "sha256": "979af812b14b5e65debef4cc97ab1e02d9e38e9b46e68cfb6e2a1364d02e3a9d",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 8,
+    "other_fy_mentions_first20": {
+      "2026-27": 2
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      102,
+      589
+    ],
+    "low_text_pages": [
+      71,
+      75,
+      81,
+      101,
+      103,
+      114,
+      133,
+      185,
+      247
+    ],
+    "image_only_pages": [
+      102
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": ", SUB: NOTICE OF THE 32ND ANNUAL GENERAL MEETING (THE \u201cAGM\u201d) AND THE INTEGRATED ANNUAL REPORT OF AXIS BANK LIMITED (THE \u201cBANK\u201d) REF: REGULATIONS 30, 34 AND 53 OF THE SEBI (LISTING OBLIGATIONS A",
+    "ok": true
+  },
+  {
+    "doc_id": "hdfc_fy2023",
+    "filename": "hdfc_fy2023.pdf",
+    "bank_code": "hdfc",
+    "company": "HDFC Bank",
+    "financial_year": 2023,
+    "fy_label": "2022-23",
+    "page_count": 470,
+    "sha256": "6e008a43c6fd4576e2f2e1e5b42dcff343dfa76bda5c9d6518f5027be576810d",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 20,
+    "other_fy_mentions_first20": {
+      "2019-20": 1,
+      "2021-22": 3,
+      "2023-24": 14
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      178,
+      180,
+      470
+    ],
+    "low_text_pages": [
+      422
+    ],
+    "image_only_pages": [
+      178,
+      180
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "3 page(s) with no extractable text"
+    ],
+    "evidence": "through video-conferencing / other audio-visual means as well as the Integrated Annual Report for FY 2022-23. The Notice of the AGM and Integrated Annual Report for FY 2022-23 have also been ma",
+    "ok": true
+  },
+  {
+    "doc_id": "hdfc_fy2024",
+    "filename": "hdfc_fy2024.pdf",
+    "bank_code": "hdfc",
+    "company": "HDFC Bank",
+    "financial_year": 2024,
+    "fy_label": "2023-24",
+    "page_count": 610,
+    "sha256": "fcd7ef37de26997fed3bcf2b7cfb9eb90f08d4e2617f5f3f967a1ac621c2a73e",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 17,
+    "other_fy_mentions_first20": {
+      "2021-22": 1,
+      "2022-23": 1,
+      "2024-25": 10
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      610
+    ],
+    "low_text_pages": [
+      26,
+      225,
+      226,
+      227,
+      228,
+      229,
+      234,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604
+    ],
+    "image_only_pages": [],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "1 page(s) with no extractable text"
+    ],
+    "evidence": "through video-conferencing / other audio-visual means as well as the Integrated Annual Report for FY 2023-24. The Notice of the AGM and Integrated Annual Report for FY 2023-24 have also been ma",
+    "ok": true
+  },
+  {
+    "doc_id": "hdfc_fy2025",
+    "filename": "hdfc_fy2025.pdf",
+    "bank_code": "hdfc",
+    "company": "HDFC Bank",
+    "financial_year": 2025,
+    "fy_label": "2024-25",
+    "page_count": 609,
+    "sha256": "1942c05354866122b911cac4522d8ef30df692451171451bcc3612774bf856f3",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 21,
+    "other_fy_mentions_first20": {
+      "2022-23": 1,
+      "2025-26": 14
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      19,
+      608,
+      609
+    ],
+    "low_text_pages": [
+      61,
+      110,
+      214,
+      215,
+      216
+    ],
+    "image_only_pages": [
+      19,
+      609
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "3 page(s) with no extractable text"
+    ],
+    "evidence": "K Dear Sir/Madam, Sub: Notice of the 31st Annual General Meeting and Integrated Annual Report for FY 2024-25 In continuation of our intimation dated June 20, 2025 in relation to the date of the",
+    "ok": true
+  },
+  {
+    "doc_id": "hdfc_fy2026",
+    "filename": "hdfc_fy2026.pdf",
+    "bank_code": "hdfc",
+    "company": "HDFC Bank",
+    "financial_year": 2026,
+    "fy_label": "2025-26",
+    "page_count": 678,
+    "sha256": "92de3c75b6fc05afe8731e97705c9d3534cc192e677af02f4b325e3d82eafca6",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 25,
+    "other_fy_mentions_first20": {
+      "2026-27": 9
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      25,
+      650,
+      651,
+      652,
+      653,
+      654
+    ],
+    "low_text_pages": [
+      24,
+      26,
+      68
+    ],
+    "image_only_pages": [],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "6 page(s) with no extractable text"
+    ],
+    "evidence": "K Dear Sir/Madam, Sub: Notice of the 32nd Annual General Meeting and Integrated Annual Report for FY 2025-26 In continuation of our intimation dated June 18, 2026 and June 29, 2026, please find",
+    "ok": true
+  },
+  {
+    "doc_id": "icici_fy2023",
+    "filename": "icici_fy2023.pdf",
+    "bank_code": "icici",
+    "company": "ICICI Bank",
+    "financial_year": 2023,
+    "fy_label": "2022-23",
+    "page_count": 420,
+    "sha256": "1b2f7a0fc503918c19ac01ee29f2da16ac5ee0e04869d7b968cdac75d2600379",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 22,
+    "other_fy_mentions_first20": {},
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      4,
+      57
+    ],
+    "low_text_pages": [],
+    "image_only_pages": [],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "051 Dear Sir/Madam, Sub: Notice of the Twenty-Ninth Annual General Meeting and Annual Report 2022-23 This is with reference to our letter dated June 29, 2023, regarding convening of the Twenty",
+    "ok": true
+  },
+  {
+    "doc_id": "icici_fy2024",
+    "filename": "icici_fy2024.pdf",
+    "bank_code": "icici",
+    "company": "ICICI Bank",
+    "financial_year": 2024,
+    "fy_label": "2023-24",
+    "page_count": 463,
+    "sha256": "4a62858135454fc5f6e09b018102cba98813928d2b2e72023e86194c0087cd09",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 18,
+    "other_fy_mentions_first20": {},
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      5,
+      73
+    ],
+    "low_text_pages": [],
+    "image_only_pages": [
+      73
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "400 051 Dear Sir/Madam, Sub: Notice of the Thirtieth Annual General Meeting and Annual Report 2023-24 This is with reference to our letter dated June 29, 2024, regarding convening of the Thirti",
+    "ok": true
+  },
+  {
+    "doc_id": "icici_fy2025",
+    "filename": "icici_fy2025.pdf",
+    "bank_code": "icici",
+    "company": "ICICI Bank",
+    "financial_year": 2025,
+    "fy_label": "2024-25",
+    "page_count": 459,
+    "sha256": "d02870ea5a9c2edbf2da21adacc4aaafdaab29016a047be764361231d951b9d9",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 23,
+    "other_fy_mentions_first20": {},
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      5,
+      68
+    ],
+    "low_text_pages": [
+      69
+    ],
+    "image_only_pages": [],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "051 Dear Sir/Madam, Sub : Notice of the Thirty-First Annual General Meeting and Annual Report 2024-25 This is with reference to our letter dated June 27, 2025, regarding convening of the Thirty",
+    "ok": true
+  },
+  {
+    "doc_id": "icici_fy2026",
+    "filename": "icici_fy2026.pdf",
+    "bank_code": "icici",
+    "company": "ICICI Bank",
+    "financial_year": 2026,
+    "fy_label": "2025-26",
+    "page_count": 510,
+    "sha256": "01dda1c4d4031f4ed2c2032aabdcf8398e6c6a2a85525ac1f1fe29ad394b56b4",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 24,
+    "other_fy_mentions_first20": {},
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      4,
+      100
+    ],
+    "low_text_pages": [],
+    "image_only_pages": [
+      100
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "bai 400 051 Dear Sir/Madam, Sub.: Notice of the 32nd Annual General Meeting and Annual Report 2025-26 This is with reference to our letter dated June 29, 2026 and July 18, 2026, regarding conve",
+    "ok": true
+  },
+  {
+    "doc_id": "kotak_fy2023",
+    "filename": "kotak_fy2023.pdf",
+    "bank_code": "kotak",
+    "company": "Kotak Mahindra Bank",
+    "financial_year": 2023,
+    "fy_label": "2022-23",
+    "page_count": 406,
+    "sha256": "ea21e25405bc8c9badb4085b42eade96559f4b915a2f383b4fee33a151d47602",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 13,
+    "other_fy_mentions_first20": {
+      "2021-22": 3
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      92,
+      385,
+      387,
+      389
+    ],
+    "low_text_pages": [
+      2,
+      384,
+      386,
+      388,
+      390
+    ],
+    "image_only_pages": [
+      92,
+      385,
+      387,
+      389
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "4 page(s) with no extractable text"
+    ],
+    "evidence": "924 NSE Symbol: KOTAKBANK, KMBL, KMB26, KMB29, KMB30 Dear Sirs, Sub: Integrated Annual Report for FY 2022-23 We refer to our letter dated July 13, 2023, intimating you that the \u2018Thirty-Eighth A",
+    "ok": true
+  },
+  {
+    "doc_id": "kotak_fy2024",
+    "filename": "kotak_fy2024.pdf",
+    "bank_code": "kotak",
+    "company": "Kotak Mahindra Bank",
+    "financial_year": 2024,
+    "fy_label": "2023-24",
+    "page_count": 451,
+    "sha256": "f16438c8f4033deee6f76c95b15db6531e27f7772008b1adce281c54c81b5f24",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 32,
+    "other_fy_mentions_first20": {
+      "2022-23": 1,
+      "2024-25": 1
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      93,
+      448
+    ],
+    "low_text_pages": [
+      2,
+      3,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447
+    ],
+    "image_only_pages": [
+      93
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "cover letter is an 'Error Clarification' re-filing of the report",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "KOTAKBANK, KMB26, KMB29, KMB30 Dear Sirs, Sub: Error Clarification - Integrated Annual Report 2023-24 Dear Sirs, We refer to the Integrated Annual Report 2023-24 filed by the Bank with the stoc",
+    "ok": true
+  },
+  {
+    "doc_id": "kotak_fy2025",
+    "filename": "kotak_fy2025.pdf",
+    "bank_code": "kotak",
+    "company": "Kotak Mahindra Bank",
+    "financial_year": 2025,
+    "fy_label": "2024-25",
+    "page_count": 547,
+    "sha256": "f880579bd2416b4b82df7057fcbbad3934b35e0b6d649b8da99997522995f1f4",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 32,
+    "other_fy_mentions_first20": {},
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      121,
+      522
+    ],
+    "low_text_pages": [
+      2,
+      3
+    ],
+    "image_only_pages": [
+      121,
+      522
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "4, 975387 NSE Symbol: KOTAKBANK, KMB26, KMB29, KMB30 Dear Sirs, Sub: Integrated Annual Report 2024-25 and the Notice convening the Annual General Meeting We refer to our letter dated July 8, 20",
+    "ok": true
+  },
+  {
+    "doc_id": "kotak_fy2026",
+    "filename": "kotak_fy2026.pdf",
+    "bank_code": "kotak",
+    "company": "Kotak Mahindra Bank",
+    "financial_year": 2026,
+    "fy_label": "2025-26",
+    "page_count": 466,
+    "sha256": "dba7a31989352e716b10b7bc2bfe9d1542d973f19bc1726a97f923347f37c37e",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 27,
+    "other_fy_mentions_first20": {
+      "2023-24": 1,
+      "2024-25": 1
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      45,
+      447
+    ],
+    "low_text_pages": [
+      2,
+      9,
+      46
+    ],
+    "image_only_pages": [
+      45,
+      447
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": ", 974924, 975387 NSE Symbol: KOTAKBANK, KMB29, KMB30 Dear Sirs, Sub: Integrated Annual Report 2025-26 and the Notice convening the Annual General Meeting We refer to our letter dated July 7, 20",
+    "ok": true
+  },
+  {
+    "doc_id": "sbi_fy2023",
+    "filename": "sbi_fy2023.pdf",
+    "bank_code": "sbi",
+    "company": "State Bank of India",
+    "financial_year": 2023,
+    "fy_label": "2022-23",
+    "page_count": 474,
+    "sha256": "e58e0fbabd73228a7e2e5d2d4bb4589a4baa3373a0fbef1dde1bc13fee0b895e",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 12,
+    "other_fy_mentions_first20": {
+      "2018-19": 1,
+      "2019-20": 1,
+      "2020-21": 1,
+      "2021-22": 2
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      106,
+      346
+    ],
+    "low_text_pages": [
+      39,
+      347,
+      348
+    ],
+    "image_only_pages": [
+      106,
+      346
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "2 NSE SCRIP Code: SBIN CC/S&B/AD/2023/175 05.06.2023 Madam / Sir, Submission of Annual Report of the Bank for the FY 2022 - 23 in terms of Regulation 34 (1) of SEBI (LODR) Regulations, 2015 Pur",
+    "ok": true
+  },
+  {
+    "doc_id": "sbi_fy2024",
+    "filename": "sbi_fy2024.pdf",
+    "bank_code": "sbi",
+    "company": "State Bank of India",
+    "financial_year": 2024,
+    "fy_label": "2023-24",
+    "page_count": 486,
+    "sha256": "4aacda3744fdcc9aea893c0c0cd35c22e5f30a93513e37f86da29f30770961dc",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 16,
+    "other_fy_mentions_first20": {
+      "2019-20": 1,
+      "2020-21": 1,
+      "2021-22": 1,
+      "2022-23": 2,
+      "2024-25": 1
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      361,
+      362
+    ],
+    "low_text_pages": [
+      2,
+      26,
+      28,
+      37,
+      124,
+      363,
+      364,
+      471,
+      472,
+      473,
+      484,
+      485,
+      486
+    ],
+    "image_only_pages": [
+      362
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "closure under Regulation 34 (1) of SEBI (LODR) Regulations, 2015: Submission of Annual Report of the Bank for the financial year 2023-24 Pursuant to Regulation 34 (1) and other applicable provi",
+    "ok": true
+  },
+  {
+    "doc_id": "sbi_fy2025",
+    "filename": "sbi_fy2025.pdf",
+    "bank_code": "sbi",
+    "company": "State Bank of India",
+    "financial_year": 2025,
+    "fy_label": "2024-25",
+    "page_count": 518,
+    "sha256": "baf84c1ff89d673f36755960e9d18d8ada78ab47e4fed0ce35ec5d8237551843",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 17,
+    "other_fy_mentions_first20": {
+      "2020-21": 1,
+      "2021-22": 1,
+      "2022-23": 1,
+      "2023-24": 1,
+      "2025-26": 1
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      2,
+      372
+    ],
+    "low_text_pages": [
+      39,
+      93,
+      130,
+      168,
+      374,
+      516,
+      517,
+      518
+    ],
+    "image_only_pages": [
+      2,
+      372
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "2 page(s) with no extractable text"
+    ],
+    "evidence": "CC/S&B/AND/2025-26/123 21.05.2025 Madam/ Sir, Annual Report of the Bank for the Financial Year 2024-25 Pursuant to Regulation 34(1) and other applicable provis",
+    "ok": true
+  },
+  {
+    "doc_id": "sbi_fy2026",
+    "filename": "sbi_fy2026.pdf",
+    "bank_code": "sbi",
+    "company": "State Bank of India",
+    "financial_year": 2026,
+    "fy_label": "2025-26",
+    "page_count": 756,
+    "sha256": "4fbd0429ebb851cb8d1de52018266ed9555c5773c6116b42a6f096750e3614d0",
+    "opened": true,
+    "bank_confirmed": true,
+    "year_confirmed": true,
+    "is_annual_report": true,
+    "has_financial_statements": true,
+    "first_report_page": 2,
+    "cover_letter_pages": [
+      1
+    ],
+    "expected_fy_mentions_first20": 23,
+    "other_fy_mentions_first20": {
+      "2021-22": 1,
+      "2022-23": 1,
+      "2023-24": 1,
+      "2024-25": 1,
+      "2026-27": 1
+    },
+    "other_bank_mentions_first10": {},
+    "empty_text_pages": [
+      427,
+      456,
+      476,
+      536,
+      542,
+      568,
+      586,
+      726,
+      728,
+      730,
+      732,
+      734,
+      736,
+      755
+    ],
+    "low_text_pages": [
+      2,
+      45,
+      99,
+      200,
+      428,
+      429,
+      433,
+      455,
+      475,
+      488,
+      514,
+      541,
+      614,
+      654,
+      725,
+      727,
+      729,
+      731,
+      733,
+      735,
+      737,
+      756
+    ],
+    "image_only_pages": [
+      427,
+      456,
+      476,
+      536,
+      542,
+      568,
+      586,
+      726,
+      728,
+      730,
+      732,
+      734,
+      736
+    ],
+    "flags": [
+      "stock-exchange cover letter on PDF page(s) [1]",
+      "14 page(s) with no extractable text"
+    ],
+    "evidence": "Code: 500112 NSE SCRIP Code: SBIN CC/S&B/AND/2026-27/187 26.05.2026 Madam/ Sir, Annual Report of the Bank for the Financial Year 2025-26 Pursuant to Regulation 34(1) and other applicable provis",
+    "ok": true
+  }
+]
