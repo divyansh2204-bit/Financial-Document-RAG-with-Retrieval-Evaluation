@@ -25,7 +25,7 @@ EMBEDDING_MODELS = {
     "minilm": "sentence-transformers/all-MiniLM-L6-v2",
     "mpnet": "sentence-transformers/all-mpnet-base-v2",
 }
-CHUNK_SIZES = (256, 500, 1000)
+CHUNK_SIZES = (250, 500, 1000)  # 250 = control that fits both models' input limits
 TOP_KS = (3, 5, 10)
 
 BANK_NAMES = {
@@ -50,7 +50,7 @@ def resolve_model_name(name: str) -> str:
 
 
 def overlap_for(chunk_size: int) -> int:
-    """Documented overlap strategy: 15% of chunk size, rounded (256->38, 500->75, 1000->150)."""
+    """Documented overlap strategy: 15% of chunk size, rounded (250->38, 500->75, 1000->150)."""
     return round(chunk_size * 0.15)
 
 
@@ -64,7 +64,7 @@ class Settings:
     embedding_model: str = field(
         default_factory=lambda: resolve_model_name(os.getenv("EMBEDDING_MODEL", EMBEDDING_MODELS["minilm"]))
     )
-    chunk_size: int = field(default_factory=lambda: int(os.getenv("CHUNK_SIZE", "256")))
+    chunk_size: int = field(default_factory=lambda: int(os.getenv("CHUNK_SIZE", "250")))
     top_k: int = field(default_factory=lambda: int(os.getenv("TOP_K", "5")))
     device: str = field(default_factory=lambda: os.getenv("EMBEDDING_DEVICE", "auto"))
 

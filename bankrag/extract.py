@@ -41,14 +41,23 @@ BASIS_RE = re.compile(r"\b(standalone|consolidated)\b", re.I)
 def normalise_rupee(text: str) -> str:
     """Map font-substituted rupee glyphs to '₹'.
 
-    Rules (deliberately narrow to avoid corrupting ordinary text):
-    1. A backtick "`" is mapped to ₹ everywhere (it does not occur as punctuation in these reports).
-    2. A capital "H" is mapped to ₹ only when it stands alone and is followed by an amount or a unit
-       phrase, e.g. "(H in thousands)", "H 1,234 crore", "H in crore".
+    The reports draw ₹ with custom fonts; text extraction then yields "`" (most banks), "H" (SBI FY2024-25,
+    Kotak), and occasionally "C", "J", "K", "I", "D", "R" or "L". Rules (deliberately narrow, so that e.g.
+    "H1 2025" (first half) or "Tier I" are left alone):
+    1. "`" -> ₹ everywhere (it is not used as punctuation in these reports).
+    2. A standalone capital letter immediately followed by a comma-grouped amount and a unit word
+       with no space ("C19,020 Crore", "J29,37,166 crore") -> ₹ ("Tier I 1,234 crore" is untouched).
+    3. A standalone "H" immediately followed by a comma-grouped amount ("H61,79,694") -> ₹.
+    4. A standalone "H" before a unit phrase ("(H in thousands)", "H in crore") -> ₹.
+    Remaining stray glyphs are left unchanged and documented as an extraction limitation.
     """
+    unit = r"(?i:crores?|cr\b|lakhs?|billions?|bn\b|millions?|thousands?)"
+    grouped = r"\d{1,3}(?:,\d{2,3})+(?:\.\d+)?"
     text = text.replace("`", "₹")
-    text = re.sub(r"(?<![A-Za-z0-9])H(?=\s*(?:in\s+)?(?:crores?|lakhs?|thousands?|millions?|billions?|cr\b))", "₹", text)
-    text = re.sub(r"(?<![A-Za-z0-9.])H(?=\s?\d[\d,]*(?:\.\d+)?\s*(?:crores?|cr\b|lakhs?|billions?|millions?|bn\b))", "₹", text)
+    text = re.sub(rf"(?<![A-Za-z0-9.])[A-Z](?={grouped}\s*{unit})", "₹", text)
+    text = re.sub(rf"(?<![A-Za-z0-9.])H(?={grouped}\b)", "₹", text)
+    text = re.sub(rf"(?<![A-Za-z0-9])H(?=\s*(?i:in)\s+{unit})", "₹", text)
+    text = re.sub(rf"(?<![A-Za-z0-9.])H(?=\s?\d+(?:\.\d+)?\s*{unit})", "₹", text)
     return text
 
 

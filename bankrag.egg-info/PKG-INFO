@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: bankrag
+Version: 0.1.0
+Summary: RAG over Indian bank annual reports with retrieval evaluation
+Requires-Python: >=3.11

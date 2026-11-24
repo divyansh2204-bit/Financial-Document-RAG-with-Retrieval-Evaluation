@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankrag"
+version = "0.1.0"
+description = "RAG over Indian bank annual reports with retrieval evaluation"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["bankrag"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
+markers = ["corpus: requires the real corpus indexes in data/cache (skipped if missing)"]
