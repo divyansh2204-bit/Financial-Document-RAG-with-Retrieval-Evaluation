@@ -63,7 +63,7 @@ docs/               architecture, explanation, methodology, interview prep, impl
 ## Installation (macOS, Apple Silicon; tested)
 
 ```bash
-cd bank-annual-report-rag
+cd Financial-Document-RAG-with-Retrieval-Evaluation
 python3.12 -m venv .venv
 .venv/bin/pip install --upgrade pip
 .venv/bin/pip install -r requirements.txt          # or: -r requirements-lock.txt for exact versions

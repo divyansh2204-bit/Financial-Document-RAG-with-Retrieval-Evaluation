@@ -18,7 +18,7 @@ Resumable log for building the Bank Annual Report RAG system (spec: `docs/spec.m
 | 9 | Answer evaluation (6 configs, deterministic + disclosed LLM judge) | done |
 | 10 | Tests (70 passing) | done |
 | 11 | Documentation | done |
-| 12 | Leak check, private GitHub repo, push | done (private: github.com/divyansh2204-bit/bank-annual-report-rag) |
+| 12 | Leak check, private GitHub repo, push | done (private: github.com/divyansh2204-bit/Financial-Document-RAG-with-Retrieval-Evaluation) |
 
 ## Log
 
