@@ -8,7 +8,7 @@ MPS, LLM `qwen2.5:7b` (Q4_K_M) via Ollama.
 * **Corpus: 20 annual reports** (5 banks × FY2023–FY2026), a deliberate scoping decision by the project owner
   that replaces the 30–50-document target of the original spec. Nothing was downloaded. `source_url` in the
   manifest is "TO BE FILLED BY OWNER".
-* Repository folder/name: `Financial-Document-RAG-with-Retrieval-Evaluation` (owner's instruction), not `Financial-Document-RAG-with-Retrieval-Evaluation`.
+* Repository folder/name: `Financial-Document-RAG-with-Retrieval-Evaluation` (owner's instruction).
 * Nothing was subsampled. All 10,394 pages were extracted, and all chunks of all 6 chunk sets were embedded and
   indexed.
 
