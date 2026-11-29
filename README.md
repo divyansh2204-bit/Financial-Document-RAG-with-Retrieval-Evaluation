@@ -1,16 +1,15 @@
-# Bank Annual Report RAG
+# Financial Document RAG with Retrieval Evaluation
 
 Retrieval-Augmented Generation over **20 annual reports of five Indian banks** (SBI, HDFC Bank, ICICI Bank,
 Axis Bank, Kotak Mahindra Bank; FY2023–FY2026; 10,394 PDF pages). It answers financial questions with
-**source citations (document + PDF page)** and **abstains** when the reports don't contain the answer.
+**source citations (document + PDF page)** and is designed to abstain when the retrieved evidence does not support an answer.
 Everything runs locally and for free: PyMuPDF, Sentence-Transformers, FAISS, Ollama (`qwen2.5:7b`), Streamlit.
 
 The project includes a systematic evaluation: 2 embedding models × 3 chunk sizes × top-k ∈ {3, 5, 10} ×
 metadata filter on/off, plus BM25 and hybrid retrieval. It uses a 20-question benchmark whose gold answers are
 tied to verbatim evidence on specific pages.
 
-> **Status of the benchmark:** every gold answer is marked **NEEDS HUMAN VERIFICATION**. Answers were drafted
-> from the extracted text by the AI coding assistant, and the owner checks them against the PDFs.
+> The benchmark contains 20 questions with reference answers linked to evidence in the reports. These reference answers have not yet been independently verified against the original PDFs.
 
 ## Results at a glance (measured; details in [docs/IMPLEMENTATION_REPORT.md](docs/IMPLEMENTATION_REPORT.md))
 
@@ -23,8 +22,7 @@ Retrieval, passage-level Hit Rate@5 on 17 answerable questions, bank/FY metadata
 | BM25 (lexical) | 0.71 | **0.76** | 0.71 |
 | Hybrid RRF · MPNet | 0.59 | 0.59 | 0.71 |
 
-Without the metadata filter, dense MiniLM drops to 0.06–0.18. One question = 0.059, so small differences are
-noise.
+Without the metadata filter, dense MiniLM drops to 0.06–0.18. One question changes the score by approximately 0.059, so small differences should be interpreted cautiously.
 
 ### Answer quality
 
@@ -51,18 +49,19 @@ app/                Streamlit UI
 scripts/            validate_corpus, extract_corpus, build_indexes, build_benchmark,
                     run_retrieval_eval, run_answer_eval, make_plots
 tests/              pytest suite (synthetic demo corpus, mocked LLM)
-data/raw/           the 20 PDFs (owner-supplied; NOT committed)
+data/raw/           the 20 source PDFs (not committed)
 data/metadata/      manifest.csv (+ validation report)
 data/benchmark/     questions.json, evidence_validation.json, relevant_chunks.json
 data/processed/     extracted pages + chunk JSONL (generated; NOT committed)
 data/cache/         embeddings + FAISS indexes (generated; NOT committed)
 results/            index stats, retrieval + answer evaluation CSV/JSON, plots
-docs/               architecture, explanation, methodology, interview prep, implementation report, spec
+docs/               architecture, explanation, methodology and implementation report
 ```
 
 ## Installation (macOS, Apple Silicon; tested)
 
 ```bash
+git clone https://github.com/divyansh2204-bit/Financial-Document-RAG-with-Retrieval-Evaluation.git
 cd Financial-Document-RAG-with-Retrieval-Evaluation
 python3.12 -m venv .venv
 .venv/bin/pip install --upgrade pip
@@ -71,6 +70,7 @@ python3.12 -m venv .venv
 cp .env.example .env                               # adjust models / settings if needed
 
 # Local LLM (free): install Ollama from https://ollama.com, then
+
 ollama pull qwen2.5:7b
 ollama serve                                       # if not already running (http://localhost:11434)
 ```
@@ -88,6 +88,7 @@ Nothing is downloaded by this project.
 .venv/bin/python scripts/extract_corpus.py     # data/processed/pages.jsonl (≈20 s)
 .venv/bin/python scripts/build_indexes.py      # 6 chunk sets + embeddings + FAISS (MiniLM ≈3 min, MPNet ≈20–35 min on M-series)
 #   quicker start: .venv/bin/python scripts/build_indexes.py --models minilm --sizes 250
+
 .venv/bin/python scripts/build_benchmark.py    # validate gold evidence, derive relevance labels
 .venv/bin/python scripts/run_retrieval_eval.py # results/retrieval/
 .venv/bin/python scripts/run_answer_eval.py --judge \
@@ -96,16 +97,18 @@ Nothing is downloaded by this project.
 ```
 
 ### Web app
+
 ```bash
 .venv/bin/streamlit run app/streamlit_app.py
 ```
 Choose the embedding model, chunk size, top-k, retrieval method (dense / hybrid / BM25), metadata filter, LLM and
 temperature. The app shows the answer, cited sources (report + PDF page), each retrieved passage with its score
 and flags (e.g. "machine-extracted table"), and a warning for every figure that isn't found verbatim in the
-cited passages. Without Ollama it runs in retrieval-only mode. Screenshots are not included: capturing them
-would have required screen-recording permissions, so it was skipped.
+cited passages. Without Ollama it runs in retrieval-only mode.
 
-### Python interface (stable; used by the planned QLoRA project)
+### Python interface
+
+The [QLoRA fine-tuning project](https://github.com/divyansh2204-bit/QLoRA-Fine-Tuning-of-a-Financial-Domain-LLM) uses exports from this pipeline.
 ```python
 from bankrag.pipeline import answer
 r = answer("What was State Bank of India's standalone net profit for FY2025-26?")
@@ -117,6 +120,7 @@ Defaults come from `.env` (`EMBEDDING_MODEL`, `CHUNK_SIZE`, `TOP_K`, `RETRIEVAL_
 Chunk export with full metadata: `data/processed/chunks/<model>_c<size>.jsonl`.
 
 ### Tests
+
 ```bash
 .venv/bin/python -m pytest -q
 ```
@@ -126,15 +130,13 @@ corpus / index and skip if they're absent.
 
 ## Corpus
 
-20 annual reports (5 banks × FY2023–FY2026), supplied by the project owner (BSE filings via screener.in links
-or the banks' investor-relations pages). **The corpus was deliberately scoped to 20 documents by the owner**,
-in place of the 30–50 suggested in the original specification. `data/metadata/manifest.csv` records company, FY,
-document type, page count and SHA-256. `source_url` reads "TO BE FILLED BY OWNER" because URLs were not
-invented. Every PDF passed automated validation (bank name, FY label, "annual report", financial statements
+The corpus contains 20 annual reports from five banks across FY2023–FY2026, obtained through BSE filings linked from screener.in or bank investor-relations pages. `data/metadata/manifest.csv` records company, FY,
+document type, page count and SHA-256. Source URLs in the manifest remain incomplete and require review. Every PDF passed automated validation (bank name, FY label, "annual report", financial statements
 present); see `data/metadata/VALIDATION_REPORT.md`. Each file starts with a stock-exchange cover letter. The
 Kotak FY2024 file is the full report re-filed under an "Error Clarification" letter.
 
 ## Limitations (summary)
+
 * Table extraction is heuristic (row reconstruction from word positions). Column/year alignment can be wrong,
   so table pages are flagged.
 * No OCR: 65 pages have no extractable text in the PDFs (90 are empty after header/folio removal, 62 of them image-only). They are reported, not read.
@@ -143,9 +145,8 @@ Kotak FY2024 file is the full report re-filed under an "Error Clarification" let
 * See `docs/IMPLEMENTATION_REPORT.md` for the full list and what was and wasn't verified.
 
 ## Documentation
+
 * [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — components and design decisions
 * [docs/PROJECT_EXPLANATION.md](docs/PROJECT_EXPLANATION.md) — the RAG pipeline from first principles
 * [docs/EVALUATION_METHODOLOGY.md](docs/EVALUATION_METHODOLOGY.md) — benchmark, metrics, truncation effect
-* [docs/INTERVIEW_PREPARATION.md](docs/INTERVIEW_PREPARATION.md) — 25 technical interview questions
 * [docs/IMPLEMENTATION_REPORT.md](docs/IMPLEMENTATION_REPORT.md) — what was built, measured and verified
-* [docs/spec.md](docs/spec.md) — the original task specification
