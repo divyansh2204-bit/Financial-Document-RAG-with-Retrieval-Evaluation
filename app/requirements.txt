@@ -1,0 +1,20 @@
+# Streamlit Community Cloud reads this file (it sits next to the entry point); choose Python 3.12 there.
+# Local setup: ../requirements.txt. Versions match requirements-lock.txt.
+# On Linux, torch is PyTorch's official CPU-only wheel, linked directly: with --extra-index-url, uv (which Community
+# Cloud tries first) takes other packages from the PyTorch index too and can't find these versions there.
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.5.5
+plotly==7.1.0
+faiss-cpu==1.16.0
+requests==2.34.2
+python-dotenv==1.2.4
+sentence-transformers==6.3.0
+transformers==5.24.0
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+torch @ https://download.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux"
+torch==2.15.0 ; sys_platform != "linux"
