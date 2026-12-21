@@ -7,7 +7,10 @@
 | Recorded benchmark answers | Saved `qwen2.5:7b` answers (run locally with Ollama); reference answers NEED HUMAN VERIFICATION |
 | Results | Metrics from the saved result files. The Groq benchmark is listed separately |
 
-The recorded 14/17 belongs to `qwen2.5:7b` with 5 passages, not to the live model.
+The recorded 14/17 belongs to `qwen2.5:7b` with 5 passages, not to the live model. The live setup's own run
+(2026-12-21, 17 answerable questions, reference answers NEED HUMAN VERIFICATION) scored 5/17 as saved and 7/17 after a
+character clean-up that was added after that run (`scripts/run_groq_benchmark.py`). It abstained on all 3 unsupported
+questions and on 8 answerable ones.
 
 ## Deploy
 1. New app: this repository, branch `streamlit-cloud-demo`, main file `app/streamlit_app.py`.

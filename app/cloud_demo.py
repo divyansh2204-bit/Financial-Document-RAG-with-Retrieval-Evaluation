@@ -275,8 +275,13 @@ def tab_results() -> None:
     if GROQ_SUMMARY.exists():
         st.write("The model used by the live tab, on the same 20 questions. Not directly comparable with the table "
                  "above: both the model and the number of passages differ.")
+        st.write("Both rows score the same 20 answers. The character clean-up was **added after the first run**: the "
+                 "model wrote citations as 【S1】 and used special spaces and hyphens that the checks can't read. The "
+                 "clean-up turns them into plain characters; the wording, the checks and the scorer are unchanged. "
+                 "The live tab uses it.")
         st.dataframe(pd.DataFrame([{
             "Model": r["llm"], "Provider": r["provider"], "Top-k": r["top_k"], "Date": r["date"],
+            "Answers scored": r["answer_text"],
             "Correct": f"{round(r['factual_correct_rate'] * 17)}/17",
             "Cites a gold page": f"{round(r['citation_page_match_rate'] * 17)}/17",
             "Abstained wrongly": f"{round(r['over_abstention_rate'] * 17)}/17",

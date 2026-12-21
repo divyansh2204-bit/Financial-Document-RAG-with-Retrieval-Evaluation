@@ -1,0 +1,21 @@
+qid,question_type,answerable,abstained,abstention_reason,number_match,number_groups_matched,string_match,unit_match,citation_page_match,citation_doc_match,n_citations,n_unsupported_numbers,unsupported_numbers,n_numbers_not_in_cited,error,factual_correct,correct_abstention,over_abstention,generation_ms,prompt_tokens,output_tokens,n_sources_in_prompt
+Q01,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,755.2,3775.0,84.0,3.0
+Q02,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,574.3,3913.0,77.0,3.0
+Q03,direct_retrieval,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,707.6,3818.0,55.0,3.0
+Q04,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,706.6,3895.0,78.0,3.0
+Q05,direct_retrieval,True,False,,True,1/1,,True,False,True,1,0,,0,,True,,False,618.1,3756.0,62.0,3.0
+Q06,direct_retrieval,True,False,,,,True,,True,True,2,0,,0,,True,,False,755.7,3860.0,82.0,3.0
+Q07,direct_retrieval,True,False,,,,True,,True,True,1,0,,0,,True,,False,523.8,3795.0,52.0,3.0
+Q08,direct_retrieval,True,False,,True,1/1,,True,True,True,1,0,,0,,True,,False,908.8,3853.0,64.0,3.0
+Q09,comparison,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,575.1,3978.0,113.0,3.0
+Q10,comparison,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,754.9,3857.0,66.0,3.0
+Q11,comparison,True,False,,True,2/2,,True,True,True,1,1,0.59,1,,True,,False,524.9,3785.0,124.0,3.0
+Q12,comparison,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,707.1,3725.0,78.0,3.0
+Q13,comparison,True,True,model_abstained,False,0/2,,False,False,False,0,0,,1,,False,,True,691.7,3900.0,63.0,3.0
+Q14,comparison,True,False,,False,1/2,,True,True,True,1,0,,0,,False,,False,1181.3,3768.0,466.0,3.0
+Q15,numerical_interpretation,True,False,,False,0/1,,True,False,True,1,2,"614,736 100",2,,False,,False,1569.5,3813.0,244.0,3.0
+Q16,numerical_interpretation,True,True,model_abstained,False,0/1,,False,False,False,0,0,,0,,False,,True,614.5,3887.0,77.0,3.0
+Q17,numerical_interpretation,True,True,model_abstained,False,0/2,,False,False,False,0,0,,0,,False,,True,656.9,3894.0,89.0,3.0
+Q18,unsupported,False,True,model_abstained,,,,,,,0,0,,0,,,True,,664.2,3735.0,76.0,3.0
+Q19,unsupported,False,True,requested_document_not_in_corpus,,,,,,,0,0,,0,,,True,,0.0,,,
+Q20,unsupported,False,True,model_abstained,,,,,,,0,0,,1,,,True,,651.4,3765.0,61.0,3.0

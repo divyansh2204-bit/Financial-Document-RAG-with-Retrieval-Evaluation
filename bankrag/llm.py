@@ -65,6 +65,15 @@ GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MAX_OUTPUT_TOKENS = 800  # includes the model's (low-effort) reasoning tokens
 
 
+# gpt-oss often writes 【S1】, narrow/no-break spaces and non-breaking hyphens. Mapped to plain characters so that the
+# citation and figure checks can read the answer; the wording is not changed.
+_PLAIN = str.maketrans({"【": "[", "】": "]", "\u00a0": " ", "\u2007": " ", "\u2009": " ", "\u202f": " ", "\u2011": "-"})
+
+
+def clean_groq_text(text: str) -> str:
+    return text.translate(_PLAIN)
+
+
 class LLMRateLimitError(LLMError):
     """HTTP 429. `retry_after` is the wait in seconds when the provider states one."""
 
@@ -126,7 +135,7 @@ class GroqClient:
                            "total_tokens": usage.get("total_tokens")}
         if not content.strip():
             raise LLMError("The model used its output limit without giving an answer. Try a simpler question.")
-        return content
+        return clean_groq_text(content)
 
 
 def _retry_after_seconds(value: str | None) -> float | None:

@@ -101,6 +101,20 @@ def test_groq_errors_are_friendly_and_never_contain_the_key(groq, reply, needle,
         assert e.value.retry_after == (17 if reply.headers else None)
 
 
+def test_groq_output_characters_are_cleaned(groq):
+    raw = "It rose to 1\u202f234.5\u00a0crore in FY\u20092025\u201126【S1】【S3】 – see “notes”."
+    clean = "It rose to 1 234.5 crore in FY 2025-26[S1][S3] – see “notes”."
+    groq(ok(raw))
+    assert L.GroqClient().generate("s", "u") == clean
+    assert L.clean_groq_text(clean) == clean        # nothing else is touched
+
+
+def test_ollama_output_is_not_cleaned(monkeypatch):
+    raw = "x\u202f【S1】"
+    monkeypatch.setattr(L.requests, "post", lambda *a, **k: Resp(body={"message": {"content": raw}}))
+    assert L.OllamaClient().generate("s", "u") == raw
+
+
 def test_missing_key_makes_no_call():
     with pytest.raises(L.LLMError, match="not configured"):
         L.GroqClient().generate("s", "u")
@@ -232,6 +246,20 @@ def test_hit_at_k_equals_saved_summary():
         assert round(r["MRR@10"], 4) == g.loc[10, "mrr_passage"]
     d = t[(t["mode"] == "dense") & (t["model"] == "mpnet") & (t["chunk_size"] == 1000)].iloc[0]
     assert d["Hit@3"] == pytest.approx(9 / 17)
+
+
+def test_groq_results_keep_both_scores():
+    name = "groq_gpt-oss-20b_mpnet_1000_3_dense"
+    out = RESULTS_DIR / "answers"
+    raw, cleaned = ([json.loads(x) for x in open(out / f"{n}.jsonl")] for n in (name, f"{name}_cleaned"))
+    assert len(raw) == len(cleaned) == 20 and any("【" in r["answer"] for r in raw)
+    assert [c["answer"] for c in cleaned] == [L.clean_groq_text(r["answer"]) for r in raw]
+    s = pd.read_csv(out / "groq_summary.csv")
+    assert s["answer_text"].tolist() == ["as saved (first run)", "after character clean-up"]
+    for r, n in zip(s.to_dict("records"), (name, f"{name}_cleaned")):
+        d = pd.read_csv(out / f"scores_{n}.csv")
+        assert r["factual_correct_rate"] == round((d["factual_correct"] == True).sum() / 17, 4)  # noqa: E712
+    assert "groq" not in (out / "summary.csv").read_text().lower()
 
 
 # ---------------- the app ----------------
@@ -375,6 +403,9 @@ def test_results_tab_shows_saved_metrics(app):
     assert t["Correct"].tolist() == [f"{round(x * 17)}/17" for x in s["factual_correct_rate"]]
     assert t.loc[t["Configuration"].str.contains("default"), "Correct"].tolist() == ["14/17"]
     assert "Hit@3 0.53" in texts(at)
+    g = next(d.value for d in at.dataframe if "Provider" in d.value.columns)
+    assert g["Answers scored"].tolist() == ["as saved (first run)", "after character clean-up"]
+    assert g["Correct"].tolist() == ["5/17", "7/17"] and "added after the first run" in texts(at)
 
 
 def test_cloud_demo_off_is_the_local_app(monkeypatch):
