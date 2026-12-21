@@ -15,12 +15,19 @@ import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
 from bankrag.config import EMBEDDING_MODELS, Settings  # noqa: E402
-from bankrag.llm import OllamaClient, list_ollama_models  # noqa: E402
+from bankrag.llm import list_models, make_llm  # noqa: E402
 from bankrag.pipeline import PipelineConfig, RAGPipeline  # noqa: E402
 from bankrag.retrieval import Retriever, available_chunk_sets  # noqa: E402
 
 st.set_page_config(page_title="Bank Annual Report RAG", layout="wide")
 settings = Settings()
+
+if settings.cloud_demo:  # CLOUD_DEMO=1: the public demo (app/cloud_demo.py); otherwise the local app below
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from cloud_demo import render
+
+    render(settings)
+    st.stop()
 
 st.title("Bank Annual Report RAG")
 st.caption("Answers come only from retrieved passages of 20 annual reports (SBI, HDFC Bank, ICICI Bank, Axis Bank, "
@@ -50,12 +57,16 @@ with st.sidebar:
                         if settings.retrieval_mode in modes else 0,
                         help="dense = FAISS cosine; bm25 = keyword; hybrid = reciprocal-rank fusion of both")
     st.header("Generation settings")
-    available_llms = list_ollama_models(settings)
-    generate = st.checkbox("Generate an answer with the local LLM", value=bool(available_llms))
-    if not available_llms:
+    available_llms = list_models(settings)
+    groq = settings.llm_provider == "groq"
+    generate = st.checkbox(f"Generate an answer with {'Groq' if groq else 'the local LLM'}", value=bool(available_llms))
+    if not available_llms and groq:
+        st.warning("GROQ_API_KEY is not set. Retrieval still works.")
+    elif not available_llms:
         st.warning(f"Ollama is not reachable at {settings.ollama_base_url}. Retrieval still works; "
                    "start Ollama (`ollama serve`) and pull a model (`ollama pull qwen2.5:7b`) to enable answers.")
-    llm_name = st.selectbox("LLM (Ollama)", available_llms or [settings.ollama_model],
+    llm_name = st.selectbox(f"LLM ({'Groq' if groq else 'Ollama'})",
+                            available_llms or [settings.groq_model if groq else settings.ollama_model],
                             index=(available_llms.index(settings.ollama_model)
                                    if settings.ollama_model in available_llms else 0))
     temperature = st.slider("Temperature", 0.0, 1.0, float(settings.temperature), 0.1)
@@ -86,7 +97,7 @@ if go_btn:
     if not question.strip():
         st.error("Please enter a question.")
         st.stop()
-    llm = OllamaClient(settings, model=llm_name, temperature=temperature) if generate else None
+    llm = make_llm(settings, model=llm_name, temperature=temperature) if generate else None
     pipe = RAGPipeline(retriever, llm, PipelineConfig(top_k=top_k, use_filters=use_filters, mode=mode))
     with st.spinner("Retrieving" + (" and generating…" if llm else "…")):
         out = pipe.answer(question)
