@@ -13,7 +13,7 @@ from dataclasses import dataclass
 
 from .citations import check_numbers, citation_record, number_checks_as_dicts, parse_citation_ids
 from .config import Settings
-from .llm import LLMClient, LLMError, OllamaClient
+from .llm import LLMClient, LLMError, make_llm
 from .prompting import ABSTAIN_TOKEN, SYSTEM_PROMPT, build_context, build_user_prompt
 from .retrieval import Retriever
 
@@ -80,7 +80,7 @@ class RAGPipeline:
         usage = dict(getattr(self.llm, "last_usage", {}) or {})
         post = postprocess_answer(raw, used)
         if usage.get("prompt_tokens") and usage.get("num_ctx") and usage["prompt_tokens"] >= usage["num_ctx"]:
-            post["warnings"].insert(0, "Prompt filled the LLM context window; Ollama may have truncated it.")
+            post["warnings"].insert(0, "Prompt filled the LLM context window; the provider may have truncated it.")
         return base | post | {"generation_ms": round(gen_ms, 1), "llm_usage": usage, "n_sources_in_prompt": len(used),
                               "error": None}
 
@@ -115,7 +115,7 @@ def get_pipeline(settings: Settings | None = None) -> RAGPipeline:
     if _default_pipeline is None:
         s = settings or Settings()
         _default_pipeline = RAGPipeline(Retriever.from_disk(s.embedding_model, s.chunk_size, s.device),
-                                        OllamaClient(s), PipelineConfig(top_k=s.top_k, mode=s.retrieval_mode))
+                                        make_llm(s), PipelineConfig(top_k=s.top_k, mode=s.retrieval_mode))
     return _default_pipeline
 
 

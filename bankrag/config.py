@@ -54,6 +54,27 @@ def overlap_for(chunk_size: int) -> int:
     return round(chunk_size * 0.15)
 
 
+def get_option(name: str, default: str = "") -> str:
+    """Environment variable first, then Streamlit secrets (used on Streamlit Community Cloud), then `default`."""
+    value = os.getenv(name)
+    if value:
+        return value
+    secret_files = (ROOT / ".streamlit" / "secrets.toml", Path.home() / ".streamlit" / "secrets.toml")
+    if any(p.exists() for p in secret_files):
+        try:
+            import streamlit as st
+
+            return str(st.secrets.get(name, default))
+        except Exception:  # unreadable secrets: behave as if the option were not set
+            pass
+    return default
+
+
+def groq_api_key() -> str:
+    """The Groq key, or "". Deliberately not a Settings field, so it can't show up in a printed Settings object."""
+    return get_option("GROQ_API_KEY").strip()
+
+
 @dataclass
 class Settings:
     ollama_base_url: str = field(default_factory=lambda: os.getenv("OLLAMA_BASE_URL", "http://localhost:11434"))
@@ -68,6 +89,9 @@ class Settings:
     top_k: int = field(default_factory=lambda: int(os.getenv("TOP_K", "5")))
     retrieval_mode: str = field(default_factory=lambda: os.getenv("RETRIEVAL_MODE", "dense"))
     device: str = field(default_factory=lambda: os.getenv("EMBEDDING_DEVICE", "auto"))
+    llm_provider: str = field(default_factory=lambda: get_option("LLM_PROVIDER", "ollama").strip().lower())
+    groq_model: str = field(default_factory=lambda: get_option("GROQ_MODEL", "openai/gpt-oss-20b"))
+    cloud_demo: bool = field(default_factory=lambda: get_option("CLOUD_DEMO", "0").strip() == "1")
 
 
 def get_device(pref: str = "auto") -> str:

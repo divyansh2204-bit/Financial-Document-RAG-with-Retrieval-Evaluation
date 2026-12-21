@@ -22,7 +22,6 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Iterable
 
-import pymupdf
 
 NUM_TOKEN = re.compile(r"^\(?[-–]?[\d,]+(?:\.\d+)?\)?%?$")
 TABLE_NUMERIC_FRACTION = 0.15
@@ -117,6 +116,8 @@ def _norm_line(line: str) -> str:
 
 
 def _raw_pages(path: Path) -> list[dict]:
+    import pymupdf  # lazy: only extraction needs it, not the live app
+
     doc = pymupdf.open(path)
     pages = []
     for i, page in enumerate(doc, start=1):
