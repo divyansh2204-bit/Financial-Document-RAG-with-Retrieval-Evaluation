@@ -5,6 +5,15 @@ Axis Bank, Kotak Mahindra Bank; FY2023–FY2026; 10,394 PDF pages). It answers f
 **source citations (document + PDF page)** and is designed to abstain when the retrieved evidence does not support an answer.
 Everything runs locally and for free: PyMuPDF, Sentence-Transformers, FAISS, Ollama (`qwen2.5:7b`), Streamlit.
 
+## Live demo
+
+**[Open the live app](https://financial-document-rag-with-retrieval-evaluation.streamlit.app/)**:
+search the 20 annual reports (no LLM, unlimited), ask live questions answered by
+openai/gpt-oss-20b via Groq's free tier (top-3 passages, limited daily budget; this setup scored
+7/17 on the benchmark), and browse the recorded qwen2.5:7b answers (14/17) and all evaluation
+results. Source: branch `streamlit-cloud-demo` (see `deploy/README.md`). Locally the project
+still runs fully offline with Ollama.
+
 The project includes a systematic evaluation: 2 embedding models × 3 chunk sizes × top-k ∈ {3, 5, 10} ×
 metadata filter on/off, plus BM25 and hybrid retrieval. It uses a 20-question benchmark whose gold answers are
 tied to verbatim evidence on specific pages.
