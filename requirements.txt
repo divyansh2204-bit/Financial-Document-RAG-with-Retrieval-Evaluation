@@ -7,7 +7,7 @@ torch>=2.3
 faiss-cpu>=1.8
 streamlit>=1.36
 plotly>=5.22
-kaleido==0.2.1
+kaleido==1.5.2  # PNG export of plots needs >= 1
 requests>=2.32
 python-dotenv>=1.0
 psutil>=5.9

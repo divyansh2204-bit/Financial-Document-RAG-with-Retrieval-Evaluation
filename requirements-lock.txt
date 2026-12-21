@@ -23,7 +23,7 @@ Jinja2==3.1.6
 joblib==1.6.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
-kaleido==0.2.1
+kaleido==1.5.2  # PNG export of plots needs >= 1
 markdown-it-py==4.3.0
 MarkupSafe==3.0.4
 mdurl==0.1.2

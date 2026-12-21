@@ -101,7 +101,7 @@ Consequences:
 
 ## 5. Answer evaluation (`scripts/run_answer_eval.py`, `bankrag/answer_eval.py`)
 
-Each configuration answers all 20 questions with `qwen2.5:7b` (Ollama, temperature 0, seed 42, context 8,192
+Each configuration answers all 20 questions with `qwen2.5:7b` (Ollama, temperature 0, seed 42, context 16,384
 tokens). Results store answers, citations and chunk ids, but not passage text.
 
 ### Deterministic criteria (primary)

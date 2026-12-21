@@ -87,8 +87,9 @@ Latency per query (k=10, filter on; median of 3 runs, mean over questions): quer
 in total.
 
 **Findings** (one question = 0.059; treat differences ≤ 0.12 as noise):
-1. The **metadata filter** is the largest effect for dense retrieval. With it the correct report is in the top 10
-   for every question (doc coverage 1.0), but the correct page often isn't.
+1. The **metadata filter** is the largest effect for dense retrieval. With it, document coverage in the
+   dense top 10 is 1.0 for every index except MiniLM/250, where it is 0.97 (`doc_coverage` in
+   `results/retrieval/summary.csv`), but the correct page often isn't retrieved.
 2. **BM25 is the best single method** on this benchmark. The best BM25 configuration beats the best dense one
    at every k (Hit@3 0.71 vs 0.53, Hit@5 0.76 vs 0.65, Hit@10 0.82 vs 0.65). The questions contain exact
    financial terms, and much of the evidence is table text that sentence encoders represent poorly.
@@ -176,9 +177,9 @@ returning zero-score passages.
 **What crashed.** macOS recorded 12 crash reports for Python
 (`~/Library/Logs/DiagnosticReports/Python-2026-11-24-1809…1816*.ips`), all between 18:09 and 18:16. Every one
 has its faulting frames inside `libomp.dylib`:
-* 8 × `EXC_BAD_ACCESS (SIGSEGV)` in OpenMP barrier/suspend code (`__kmp_suspend_64`,
+* 7 × `EXC_BAD_ACCESS (SIGSEGV)` in OpenMP barrier/suspend code (`__kmp_suspend_64`,
   `__kmp_fork_barrier`, `__kmp_join_barrier`);
-* 4 × `SIGABRT` from `__kmp_register_library_startup` → `__kmp_fatal`, i.e. OpenMP's "Error #15:
+* 5 × `SIGABRT` from `__kmp_register_library_startup` → `__kmp_fatal`, i.e. OpenMP's "Error #15:
   Initializing libomp.dylib, but found libomp.dylib already initialized".
 
 The reports show two or three copies of `libomp.dylib` loaded in the same process. The virtual environment
@@ -200,7 +201,8 @@ other's state.
 1. `bankrag/__init__.py` sets `KMP_DUPLICATE_LIB_OK=TRUE` on macOS before torch/faiss load (stops the abort);
 2. `bankrag/index.py` imports torch before faiss;
 3. `faiss.omp_set_num_threads(1)`: faiss never starts its own OpenMP thread team. That stopped the remaining
-   segfaults. Exact single-query search over ≤ 32k vectors still takes < 0.2 ms.
+   segfaults. Exact single-query search over ≤ 32k vectors still takes < 0.2 ms on average with the
+   bank/FY filter on, and up to 1.35 ms without it (MPNet/250; `search_mean_ms` in `results/retrieval/summary.csv`).
 
 Because OpenMP documents duplicate runtimes as able to give wrong results, correctness is checked rather than
 assumed. `tests/test_embeddings_index.py::test_faiss_matches_numpy_bruteforce` compares FAISS with exact NumPy
