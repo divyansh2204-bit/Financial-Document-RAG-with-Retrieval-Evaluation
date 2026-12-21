@@ -1,0 +1,2 @@
+llm,provider,date,config,model,chunk_size,top_k,filters,mode,temperature,n_answerable,n_unanswerable,factual_correct_rate,number_match_rate,unit_match_rate,citation_page_match_rate,citation_doc_match_rate,over_abstention_rate,correct_abstention_rate,answers_with_unsupported_numbers,mean_generation_s,errors,max_prompt_tokens,requests,total_tokens
+openai/gpt-oss-20b,Groq,2026-12-21,groq_gpt-oss-20b_mpnet_1000_3_dense,mpnet,1000,3,on,dense,0.0,17,3,0.2941,0.3333,0.4667,0.1176,0.1765,0.4706,1.0,3,0.7,0,3978,19,74783
