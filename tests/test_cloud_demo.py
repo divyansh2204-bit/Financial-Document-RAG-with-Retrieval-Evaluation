@@ -333,7 +333,9 @@ def test_live_answer_cache_and_session_limits(app, groq):
     cloud_demo.get_budget().limits = B.Limits(requests_per_minute=99, tokens_per_minute=10**6)
     ask(a, Q)
     t = texts(a)
-    assert len(calls) == 1 and "Model: openai/gpt-oss-20b via Groq" in t and "14/17" in t
+    assert len(calls) == 1 and "Model: openai/gpt-oss-20b via Groq" in t
+    assert ("Live answer from openai/gpt-oss-20b via Groq (3 passages). This live setup scored 7/17 on the benchmark; "
+            "the recorded 14/17 is from qwen2.5:7b with 5 passages. See Results.") in [c.value for c in a.caption]
     assert calls[0]["json"]["messages"][1]["content"].count("PDF p") >= 3
     assert len(a.expander) == 3 and FAKE_KEY not in t
     ask(b, Q.lower() + "  ")                       # same question from another visitor: no call, no quota used

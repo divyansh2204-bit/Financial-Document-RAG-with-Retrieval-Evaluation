@@ -22,8 +22,8 @@ from bankrag.pipeline import PipelineConfig, RAGPipeline
 LIVE_TOP_K = 3
 RECORDED_DEFAULT = "mpnet_1000_5_on_dense"
 GROQ_SUMMARY = RESULTS_DIR / "answers" / "groq_summary.csv"
-LIVE_LABEL = ("Live answer from openai/gpt-oss-20b via Groq. The recorded benchmark score (14/17) is from qwen2.5:7b "
-              "with 5 passages; see Results.")
+LIVE_LABEL = ("Live answer from openai/gpt-oss-20b via Groq (3 passages). This live setup scored 7/17 on the benchmark; "
+              "the recorded 14/17 is from qwen2.5:7b with 5 passages. See Results.")
 EXCERPT_NOTICE = "Passages are short excerpts from banks' public annual reports, shown for demonstration."
 OTHER_TABS = "Meanwhile, **Search the reports** and **Recorded benchmark answers** have no limits."
 EXAMPLES = ["What was State Bank of India's standalone net profit for FY2025-26?",
