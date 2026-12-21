@@ -1,0 +1,21 @@
+doc_id,bank,financial_year,fy_label,filename,page_count
+axis_fy2023,Axis Bank,FY2023,2022-23,axis_fy2023.pdf,410
+axis_fy2024,Axis Bank,FY2024,2023-24,axis_fy2024.pdf,517
+axis_fy2025,Axis Bank,FY2025,2024-25,axis_fy2025.pdf,554
+axis_fy2026,Axis Bank,FY2026,2025-26,axis_fy2026.pdf,590
+hdfc_fy2023,HDFC Bank,FY2023,2022-23,hdfc_fy2023.pdf,470
+hdfc_fy2024,HDFC Bank,FY2024,2023-24,hdfc_fy2024.pdf,610
+hdfc_fy2025,HDFC Bank,FY2025,2024-25,hdfc_fy2025.pdf,609
+hdfc_fy2026,HDFC Bank,FY2026,2025-26,hdfc_fy2026.pdf,678
+icici_fy2023,ICICI Bank,FY2023,2022-23,icici_fy2023.pdf,420
+icici_fy2024,ICICI Bank,FY2024,2023-24,icici_fy2024.pdf,463
+icici_fy2025,ICICI Bank,FY2025,2024-25,icici_fy2025.pdf,459
+icici_fy2026,ICICI Bank,FY2026,2025-26,icici_fy2026.pdf,510
+kotak_fy2023,Kotak Mahindra Bank,FY2023,2022-23,kotak_fy2023.pdf,406
+kotak_fy2024,Kotak Mahindra Bank,FY2024,2023-24,kotak_fy2024.pdf,451
+kotak_fy2025,Kotak Mahindra Bank,FY2025,2024-25,kotak_fy2025.pdf,547
+kotak_fy2026,Kotak Mahindra Bank,FY2026,2025-26,kotak_fy2026.pdf,466
+sbi_fy2023,State Bank of India,FY2023,2022-23,sbi_fy2023.pdf,474
+sbi_fy2024,State Bank of India,FY2024,2023-24,sbi_fy2024.pdf,486
+sbi_fy2025,State Bank of India,FY2025,2024-25,sbi_fy2025.pdf,518
+sbi_fy2026,State Bank of India,FY2026,2025-26,sbi_fy2026.pdf,756

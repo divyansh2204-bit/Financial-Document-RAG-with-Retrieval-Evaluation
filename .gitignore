@@ -18,3 +18,5 @@ models/
 .streamlit/secrets.toml
 # Allow the tiny synthetic demo corpus PDF to be generated at test time (not committed)
 logs/
+# The one exception: the cloud demo's bundle (default chunk set + index only)
+!deploy/bundle/index.faiss
